@@ -11,7 +11,7 @@
     "3062679:Out",
     "3064440:Out",
     "3102531:Out",
-    "3133602:Out",
+    "3133602:Day-To-Day",
     "3133628:Out",
     "3138160:Day-To-Day",
     "3146557:Out",
@@ -100,9 +100,7 @@
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
-  "fix_offers": {
-    "4395628": "2026-11-29T22:10:29.675716+00:00"
-  },
+  "fix_offers": {},
   "ellis_drop_done": true,
   "stream_chain": {
     "2026-11-09": "Jaylen Wells",
@@ -582,7 +580,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
-      "return_date": "2026-12-01",
+      "return_date": "2027-01-18",
       "pre_alerted": true
     },
     "3133628": {
@@ -978,7 +976,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-      "return_date": "2026-12-03",
+      "return_date": "2026-12-04",
       "pre_alerted": true
     },
     "6450": {
@@ -1010,8 +1008,8 @@
       "team": "UTAH",
       "tid": "26",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
       "return_date": "2026-12-01"
     },
