@@ -56,8 +56,17 @@ def my_injuries():
         return "✅ 你的球員目前都健康"
     zh = {"OUT": "缺陣", "DAY_TO_DAY": "每日觀察", "QUESTIONABLE": "出賽成疑", "DOUBTFUL": "極可能缺陣",
           "INJURY_RESERVE": "傷兵名單", "SUSPENSION": "禁賽"}
-    return "\n".join(f"• {p.name}({p.proTeam}):{zh.get(p.injuryStatus, p.injuryStatus)}"
-                     f"{',在 IL 位' if p.lineupSlot == 'IR' else ''}" for p in hurt)
+    from nba_injury_alert import INJURY_URL, get_json, last_played, parse_injuries, severity
+    feed = {r["pid"]: r for r in parse_injuries(get_json(INJURY_URL) or {})}
+    out = []
+    for p in hurt:  # Tommy 11/30: say how serious it is (more than two weeks?), not just OUT
+        r = feed.get(str(p.playerId))
+        sev = severity(r, last_played(str(p.playerId)))[1] if r else ""
+        out.append(f"• {p.name}({p.proTeam}):{zh.get(p.injuryStatus, p.injuryStatus)}"
+                   f"{',在 IL 位' if p.lineupSlot == 'IR' else ''}"
+                   + (f"\n   {sev}" if sev else "")
+                   + (f"\n   {r['comment'][:140]}" if r and r.get("comment") else ""))
+    return "\n".join(out)
 
 
 def run_command(cfg, cmd):

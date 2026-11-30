@@ -28,7 +28,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 from blend import blended_stats, build_per_min
-from datetime import datetime
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -75,6 +75,11 @@ STAT_KEYS = {
     "avgRebounds": "reb", "avgAssists": "ast", "avgSteals": "stl", "avgBlocks": "blk",
     "avgTurnovers": "tov", "avgThreePointFieldGoalsMade": "fg3m",
 }
+GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{pid}/gamelog"
+LONG_DAYS = 14  # Tommy 11/30: flag absences of more than two weeks
+OUT_LIKE = ("Out", "Doubtful", "Suspension")
+LONG_WORDS = re.compile(r"(\d+)(?:\s*(?:-|to)\s*(\d+))?\s*weeks?|month|indefinite|rest of the season|season-ending|"
+                        r"surgery|torn|tear\b|ACL|Achilles|fracture", re.I)
 STATS_TTL = 12 * 3600
 ROSTER_TTL = 6 * 3600
 
@@ -221,6 +226,7 @@ def parse_injuries(data):
                 "comment": inj.get("shortComment") or inj.get("longComment") or "",
                 "date": inj.get("date", ""),
                 "detail": detail,
+                "return_date": (det.get("returnDate") or "")[:10],
             })
     return rows
 
@@ -293,13 +299,71 @@ def rep_line(s, new_min):
             f"{s.get('tpm', 0) * f:.1f}三 罰球{s.get('ftp', 0) * 100:.0f}%")
 
 
-def build_message(inj, stats, reps, cfg, mine_ids=frozenset(), free_agents_only=False):
+def last_played(pid):
+    """Date (YYYY-MM-DD, UTC) of the player's last game with minutes > 0 this season; '' if none; None on API error."""
+    try:
+        d = get_json(GAMELOG_URL.format(pid=pid)) or {}
+    except Exception:
+        return None
+    names, evs, best = d.get("names") or [], d.get("events", {}), ""
+    t = datetime.now(timezone.utc).date()
+    cutoff = f"{t.year if t.month >= 8 else t.year - 1}-09-01"  # this season only
+    for st in d.get("seasonTypes", []):
+        if "Preseason" in st.get("displayName", ""):
+            continue
+        for cat in st.get("categories", []):
+            for ev in cat.get("events", []):
+                gd = evs.get(ev["eventId"], {}).get("gameDate", "")[:10]
+                try:
+                    mins = float(dict(zip(names, ev.get("stats", []))).get("minutes") or 0)
+                except ValueError:
+                    mins = 0
+                if mins > 0 and gd > best and gd >= cutoff:  # ESPN falls back to last season for players with no game yet
+                    best = gd
+    return best
+
+
+def severity(inj, last, today=None):
+    """(is_long, text). Long = more than two weeks: already missed >= 14 days, ESPN return date >= 14 days away,
+    no game this season, or the report mentions weeks (>= 2) / months / surgery / tear / fracture etc."""
+    today = today or datetime.now(timezone.utc).date()
+    long_, parts = False, []
+    if last:
+        gone = (today - date.fromisoformat(last)).days
+        if gone >= 2:
+            parts.append(f"已缺 {gone} 天(上次出賽 {last[5:]})")
+        long_ |= gone >= LONG_DAYS
+    elif last == "":
+        parts.append("本季還沒出賽")
+        long_ = True
+    rd = inj.get("return_date")
+    if rd:
+        ahead = (date.fromisoformat(rd) - today).days
+        if ahead >= 2:
+            parts.append(f"ESPN 預計 {rd[5:]} 回(還要 {ahead} 天)")
+        long_ |= ahead >= LONG_DAYS
+    m = LONG_WORDS.search(f"{inj.get('comment', '')} {inj.get('detail', '')}")
+    if m:
+        wk = int(m.group(2) or m.group(1)) if m.group(1) else None
+        if wk is None or wk >= 2:
+            long_ = True
+            parts.append(f"報導:{m.group(0)}")
+    if long_:
+        return True, "🚨 嚴重傷病:缺席超過兩週 | " + ";".join(parts)
+    return False, ("短期:" + ";".join(parts)) if parts else "短期(剛列入傷病名單)"
+
+
+def build_message(inj, stats, reps, cfg, mine_ids=frozenset(), free_agents_only=False, sev=None):
     emoji, zh = STATUS_ZH.get(inj["status"], ("⚠️", inj["status"]))
     mine = "⭐你的球員 " if inj["pid"] in mine_ids or inj["name"] in cfg["my_players"] else ""
     gp = int(stats.get("gp", 0))
     role = f"先發 {int(stats.get('gs', 0))}/{gp}" if gp else "無出賽紀錄"
     head = f"{emoji} {mine}[{inj['team']}] {inj['name']} {zh}({inj['status']})"
     body = []
+    if sev:
+        if sev[0]:
+            head += " 🚨長期"
+        body.append(sev[1])
     if inj["detail"]:
         body.append(f"傷勢:{inj['detail']}")
     if inj["comment"]:
@@ -389,6 +453,10 @@ def check(cfg, cache, state, dry, alert_existing):
         stats_list = list(ex.map(lambda r: get_stats(cache, r["pid"], year, cfg), new))
 
     silent = first_run and not alert_existing
+    absence = state.setdefault("absence", {})
+    absence_before = json.dumps(absence, sort_keys=True)
+    absence_first = not absence  # first run of this feature: build the baseline, don't alert on old returns
+    track_absences(cfg, cache, state, absence, rows, year, dry, silent or absence_first)
     if first_run:
         log(f"首次執行:目前共 {len(rows)} 則傷病,"
             + ("僅列出不推播(加 --alert-existing 可一併推播)" if silent else "全部依規則推播"))
@@ -403,7 +471,9 @@ def check(cfg, cache, state, dry, alert_existing):
             league = league_sets()
         taken, mine = league or (frozenset(), frozenset())
         reps = suggest_replacements(cache, inj, s, year, hurt_ids, cfg, taken)
-        head, body, short = build_message(inj, s, reps, cfg, mine, bool(taken))
+        ab = absence.get(inj["pid"]) or {}
+        last = ab["last"] if ab.get("last") is not None else last_played(inj["pid"])
+        head, body, short = build_message(inj, s, reps, cfg, mine, bool(taken), severity(inj, last))
         print(f"\n{'=' * 60}\n{head}\n{body}", flush=True)
         if not dry and not silent:
             notify(cfg, head, body, short)
@@ -413,10 +483,118 @@ def check(cfg, cache, state, dry, alert_existing):
         log(f"{len(new)} 則新傷病,但都不是先發/場均超過 {cfg['min_minutes']} 分鐘的球員")
 
     new_seen = sorted(f"{r['pid']}:{r['status']}" for r in rows)
-    if first_run or new_seen != state.get("seen"):  # 沒變就不寫檔,雲端才不會每次都產生 commit
+    if first_run or new_seen != state.get("seen") or json.dumps(absence, sort_keys=True) != absence_before:  # 沒變就不寫檔,雲端才不會每次都產生 commit
         state["seen"] = new_seen
         save_json(STATE_PATH, state)
     cache.save()
+
+
+POS_IMPACT = {1.0: "同位置,影響大", 0.5: "相鄰位置,可能受影響"}
+
+
+ROLE_MIN = 20  # only returners who average 20+ min can squeeze a teammate's role
+PRE_DAYS = 7  # warn this many days before a long-absent teammate's ESPN return date
+
+
+def my_ids(state):
+    """My ESPN roster ids, cached 6 h in state so the 5-minute job doesn't log in to ESPN every run."""
+    c = state.get("mine_cache") or {}
+    if time.time() - c.get("t", 0) < 6 * 3600 and c.get("ids"):
+        return frozenset(c["ids"])
+    from espn_league import league_sets
+    _, mine = league_sets()
+    if mine:
+        state["mine_cache"] = {"t": time.time(), "ids": sorted(mine)}
+    return mine
+
+
+def role_lines(cache, year, cfg, a, mates):
+    g0 = POS_GROUP.get(a.get("pos"))
+    out = []
+    for p in mates:
+        ms = get_stats(cache, p["id"], year, cfg) or {}
+        fit = POS_FIT.get((g0, POS_GROUP.get(p["pos"])), 0.15) if g0 else 0.6
+        out.append(f"• {p['name']} ({p['pos']}) 場均 {ms.get('min', 0):.1f} 分鐘 → {POS_IMPACT.get(fit, '位置不同,影響較小')}")
+    return out
+
+
+def track_absences(cfg, cache, state, absence, rows, year, dry, silent):
+    """Tommy 11/30: when a teammate of one of my players comes back from an absence of more than two weeks,
+    warn first that my player's role/minutes may shrink.
+    absence = {pid: {name, team, tid, pos, last, status, alerted, ...}} for players listed Out/Doubtful/Suspended."""
+    if len(rows) < 20:  # a broken/empty injury feed would look like everyone "returned"
+        return
+    by = {r["pid"]: r for r in rows}
+    out_now = [r for r in rows if r["status"] in OUT_LIKE]
+    need = [r for r in out_now if r["pid"] not in absence or absence[r["pid"]].get("last") is None]
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        lasts = list(ex.map(lambda r: last_played(r["pid"]), need))
+    for r, last in zip(need, lasts):
+        absence.setdefault(r["pid"], {})["last"] = last
+    for r in out_now:
+        absence[r["pid"]].update(name=r["name"], team=r["team"], tid=r["tid"], pos=r["pos"], status=r["status"],
+                                 alerted=False, comment=r.get("comment", "")[:200], return_date=r.get("return_date", ""))
+    returning = []
+    for pid, a in list(absence.items()):
+        r = by.get(pid)
+        if r and r["status"] in OUT_LIKE:
+            continue
+        long_, _ = severity({"comment": a.get("comment", "")}, a.get("last"))
+        if long_ and not a.get("alerted"):
+            returning.append((pid, dict(a), r["status"] if r else "Available"))
+        if r:
+            a["status"], a["alerted"] = r["status"], True
+        else:
+            del absence[pid]  # off the injury report: cleared
+    today = datetime.now(timezone.utc).date()
+    soon = []
+    for pid, a in absence.items():
+        if a.get("status") not in OUT_LIKE or a.get("pre_alerted") or not a.get("return_date"):
+            continue
+        ahead = (date.fromisoformat(a["return_date"]) - today).days
+        if 0 <= ahead <= PRE_DAYS and severity({"comment": a.get("comment", "")}, a.get("last"))[0]:
+            soon.append((pid, a, ahead))
+    if silent:
+        returning = []  # baseline run: past returns are old news; upcoming returns (soon) are still worth a heads-up
+    if not (returning or soon):
+        return
+    mine = my_ids(state)
+    if not mine:
+        return  # couldn't read my roster; try again next run
+    for pid, a, ahead in soon:
+        a["pre_alerted"] = True
+        mates = [p for p in get_roster(cache, a["tid"]) if p["id"] in mine and p["id"] != pid] if a.get("tid") else []
+        if not mates:
+            continue
+        s = get_stats(cache, pid, year, cfg)
+        if (s or {}).get("min", 0) < ROLE_MIN:
+            continue  # bench player: his return won't squeeze anyone
+        gone = (today - date.fromisoformat(a["last"])).days if a.get("last") else None
+        head = f"⏳ [{a['team']}] {a['name']} 長期缺陣,ESPN 預計 {a['return_date'][5:]} 回來(還有 {ahead} 天)"
+        body = [f"已缺 {gone} 天(上次出賽 {a['last'][5:]})" if gone is not None else "本季還沒出賽",
+                f"{a['name']}:{line(s)}({season_label(s.get('season'))})" if s else a["name"],
+                "⚠️ 先提醒:他回來後,你同隊的球員角色可能被壓縮:"] + role_lines(cache, year, cfg, a, mates)
+        body.append("ESPN 預計回歸日常常不準;真的回來時會再通知一次。")
+        print(f"\n{'=' * 60}\n{head}\n" + "\n".join(body), flush=True)
+        if not dry:
+            notify(cfg, head, "\n".join(body), f"{a['name']} 快回來了,注意 " + "、".join(p["name"] for p in mates))
+    for pid, a, st in returning:
+        mates = [p for p in get_roster(cache, a["tid"]) if p["id"] in mine and p["id"] != pid] if a.get("tid") else []
+        if not mates:
+            continue
+        s = get_stats(cache, pid, year, cfg)
+        if (s or {}).get("min", 0) < ROLE_MIN:
+            continue
+        gone = (datetime.now(timezone.utc).date() - date.fromisoformat(a["last"])).days if a.get("last") else None
+        _, zh = STATUS_ZH.get(st, ("🟢", "可以出賽"))
+        head = f"🔄 [{a['team']}] {a['name']} 長期缺陣後要回來了:{zh}({st})"
+        body = [f"缺席 {gone} 天(上次出賽 {a['last'][5:]})" if gone is not None else "本季還沒出賽",
+                f"{a['name']}:{line(s)}({season_label(s.get('season'))})" if s else a["name"],
+                "⚠️ 你同隊的球員角色可能被壓縮:"] + role_lines(cache, year, cfg, a, mates)
+        body.append("建議:看他回來頭 2–3 場,你的球員分鐘數有沒有掉,再決定要不要換。")
+        print(f"\n{'=' * 60}\n{head}\n" + "\n".join(body), flush=True)
+        if not dry:
+            notify(cfg, head, "\n".join(body), f"{a['name']} 回歸,注意 " + "、".join(p["name"] for p in mates))
 
 
 def setup_telegram(cfg):
