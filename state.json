@@ -6,7 +6,6 @@
     "2990962:Out",
     "2991070:Out",
     "3032979:Out",
-    "3059318:Day-To-Day",
     "3062679:Day-To-Day",
     "3064290:Day-To-Day",
     "3064440:Out",
@@ -38,6 +37,7 @@
     "4395625:Out",
     "4395723:Day-To-Day",
     "4396818:Out",
+    "4396993:Out",
     "4397140:Day-To-Day",
     "4397688:Out",
     "4431767:Day-To-Day",
@@ -1158,6 +1158,18 @@
       "alerted": false,
       "comment": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports.",
       "return_date": "2026-12-02",
+      "pre_alerted": true
+    },
+    "4396993": {
+      "last": "2026-10-27",
+      "name": "Tyrese Haliburton",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Haliburton (hamstring) will play in Tuesday's game against the Cavaliers, Tony East of Forbes.com reports.",
+      "return_date": "2026-12-01",
       "pre_alerted": true
     }
   },
