@@ -1,6 +1,5 @@
 {
   "seen": [
-    "1966:Day-To-Day",
     "2490149:Out",
     "2595516:Out",
     "2990962:Out",
@@ -19,7 +18,7 @@
     "3907387:Out",
     "3907497:Out",
     "3912848:Day-To-Day",
-    "3917376:Day-To-Day",
+    "3917376:Out",
     "3934673:Out",
     "3936299:Day-To-Day",
     "3975:Out",
@@ -57,7 +56,6 @@
     "4433621:Out",
     "4578893:Out",
     "4592427:Out",
-    "4592829:Day-To-Day",
     "4592857:Out",
     "4593803:Out",
     "4594268:Out",
@@ -1169,9 +1167,20 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Haliburton (hamstring) will play in Tuesday's game against the Cavaliers, Tony East of Forbes.com reports.",
+      "comment": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
       "return_date": "2026-12-01",
       "pre_alerted": true
+    },
+    "3917376": {
+      "last": "2026-11-25",
+      "name": "Jaylen Brown",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Brown (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
+      "return_date": "2026-12-02"
     }
   },
   "mine_cache": {
