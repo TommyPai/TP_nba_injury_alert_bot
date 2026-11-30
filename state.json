@@ -38,7 +38,6 @@
     "4432158:Out",
     "4432166:Out",
     "4432171:Out",
-    "4432187:Out",
     "4432247:Out",
     "4432573:Out",
     "4432816:Day-To-Day",
@@ -1058,18 +1057,6 @@
       "return_date": "2026-12-03",
       "pre_alerted": true
     },
-    "4432187": {
-      "last": "2026-10-23",
-      "name": "Reece Beekman",
-      "team": "WSH",
-      "tid": "27",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "The Wizards announced Monday that Beekman sustained a right acromioclavicular joint injury and will be re-evaluated in approximately three weeks.",
-      "return_date": "2026-12-03",
-      "pre_alerted": true
-    },
     "4432907": {
       "last": "2026-10-26",
       "name": "Justin Champagnie",
@@ -1094,12 +1081,10 @@
     }
   },
   "mine_cache": {
-    "t": 1796023849.0468588,
+    "t": 1796058052.6621644,
     "ids": [
       "2991139",
       "2991350",
-      "3102529",
-      "3133603",
       "3934719",
       "4066328",
       "4277847",
@@ -1110,7 +1095,8 @@
       "4433249",
       "4683021",
       "5105565",
-      "5142718"
+      "5142718",
+      "5211175"
     ]
   }
 }
