@@ -36,7 +36,6 @@
     "4395625:Out",
     "4395628:Day-To-Day",
     "4396818:Out",
-    "4396993:Out",
     "4397140:Day-To-Day",
     "4431767:Day-To-Day",
     "4431785:Out",
@@ -452,17 +451,6 @@
       "alerted": false,
       "comment": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
       "return_date": "2026-12-13"
-    },
-    "4396993": {
-      "last": "2026-10-27",
-      "name": "Tyrese Haliburton",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
-      "return_date": ""
     },
     "4433076": {
       "last": "2026-10-22",
