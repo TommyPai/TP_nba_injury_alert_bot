@@ -35,6 +35,7 @@
     "4351852:Out",
     "4395625:Out",
     "4395628:Day-To-Day",
+    "4395723:Day-To-Day",
     "4396818:Out",
     "4397140:Day-To-Day",
     "4431767:Day-To-Day",
@@ -72,11 +73,13 @@
     "4873201:Out",
     "4914336:Out",
     "4997537:Out",
+    "5037871:Out",
     "5041935:Out",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
     "5101845:Out",
+    "5104157:Out",
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
@@ -1070,6 +1073,28 @@
       "alerted": false,
       "comment": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
       "return_date": "2026-12-01"
+    },
+    "5037871": {
+      "last": "2026-11-29",
+      "name": "Dylan Harper",
+      "team": "SA",
+      "tid": "24",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
+      "return_date": "2026-12-02"
+    },
+    "5104157": {
+      "last": "2026-11-29",
+      "name": "Victor Wembanyama",
+      "team": "SA",
+      "tid": "24",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
+      "return_date": "2026-12-02"
     }
   },
   "mine_cache": {
