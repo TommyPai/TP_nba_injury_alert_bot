@@ -79,7 +79,7 @@ GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nb
 LONG_DAYS = 14  # Tommy 11/30: flag absences of more than two weeks
 OUT_LIKE = ("Out", "Doubtful", "Suspension")
 LONG_WORDS = re.compile(r"(\d+)(?:\s*(?:-|to)\s*(\d+))?\s*weeks?|month|indefinite|rest of the season|season-ending|"
-                        r"surgery|torn|tear\b|ACL|Achilles|fracture", re.I)
+                        r"surgery|torn|tear\b|rupture|fracture", re.I)
 STATS_TTL = 12 * 3600
 ROSTER_TTL = 6 * 3600
 
@@ -324,12 +324,17 @@ def last_played(pid):
 
 
 def severity(inj, last, today=None):
-    """(is_long, text). Long = more than two weeks: already missed >= 14 days, ESPN return date >= 14 days away,
-    no game this season, or the report mentions weeks (>= 2) / months / surgery / tear / fracture etc."""
+    """(is_long, text). Long = more than two weeks: already missed >= 14 days or no game this season; or, while listed
+    Out/Doubtful/Suspended and not played in the last 3 days, an ESPN return date >= 14 days away or a report
+    saying weeks (>= 2) / months / surgery / tear / fracture.
+    12/01 fix (Giannis false alarm: Day-To-Day, scored 36, injury tagged "Achilles"): body-part names are not severity,
+    and report keywords / return dates never make a playing or Day-To-Day player "long"."""
     today = today or datetime.now(timezone.utc).date()
+    out_like = inj.get("status", "Out") in OUT_LIKE
+    gone = (today - date.fromisoformat(last)).days if last else None
+    recent = gone is not None and gone <= 3
     long_, parts = False, []
-    if last:
-        gone = (today - date.fromisoformat(last)).days
+    if gone is not None:
         if gone >= 2:
             parts.append(f"已缺 {gone} 天(上次出賽 {last[5:]})")
         long_ |= gone >= LONG_DAYS
@@ -341,8 +346,9 @@ def severity(inj, last, today=None):
         ahead = (date.fromisoformat(rd) - today).days
         if ahead >= 2:
             parts.append(f"ESPN 預計 {rd[5:]} 回(還要 {ahead} 天)")
-        long_ |= ahead >= LONG_DAYS
-    m = LONG_WORDS.search(f"{inj.get('comment', '')} {inj.get('detail', '')}")
+        if out_like and not recent:
+            long_ |= ahead >= LONG_DAYS
+    m = LONG_WORDS.search(inj.get("comment", "")) if out_like and not recent else None
     if m:
         wk = int(m.group(2) or m.group(1)) if m.group(1) else None
         if wk is None or wk >= 2:
@@ -445,10 +451,30 @@ def check(cfg, cache, state, dry, alert_existing):
     year = data["season"]["year"]
     rows = [r for r in parse_injuries(data) if r["status"] not in cfg["ignore_statuses"]]
     first_run = "seen" not in state
+    episodes_before = json.dumps(state.get("episodes"), sort_keys=True)
     seen = set(state.get("seen", []))
     hurt_ids = {r["pid"] for r in rows if r["status"] in ("Out", "Doubtful", "Day-To-Day", "Suspension")}
 
-    new = [r for r in rows if f"{r['pid']}:{r['status']}" not in seen]
+    # Tommy 12/01: one alert per injury episode, not every Out <-> Day-To-Day flip.
+    # An episode starts when a player appears on the report after being off it for 3+ days.
+    # Status changes inside an episode alert only for MY players (they matter for my lineup).
+    today_s = datetime.now(timezone.utc).date().isoformat()
+    episodes = state.get("episodes")
+    baseline = episodes is None
+    episodes = state.setdefault("episodes", {})
+    fresh = set()
+    for r in rows:
+        prev = episodes.get(r["pid"])
+        if not baseline and (prev is None or (date.fromisoformat(today_s) - date.fromisoformat(prev)).days > 2):
+            fresh.add(r["pid"])
+        episodes[r["pid"]] = today_s
+    for pid in [k for k, v in episodes.items() if (date.fromisoformat(today_s) - date.fromisoformat(v)).days > 7]:
+        del episodes[pid]
+    changed = [r for r in rows if f"{r['pid']}:{r['status']}" not in seen]
+    mine_now = frozenset()
+    if any(r["pid"] not in fresh for r in changed):
+        mine_now = my_ids(state)
+    new = [r for r in changed if r["pid"] in fresh or r["pid"] in mine_now or r["name"] in cfg["my_players"]]
     with ThreadPoolExecutor(max_workers=8) as ex:  # 先平行抓新傷兵的數據
         stats_list = list(ex.map(lambda r: get_stats(cache, r["pid"], year, cfg), new))
 
@@ -483,7 +509,8 @@ def check(cfg, cache, state, dry, alert_existing):
         log(f"{len(new)} 則新傷病,但都不是先發/場均超過 {cfg['min_minutes']} 分鐘的球員")
 
     new_seen = sorted(f"{r['pid']}:{r['status']}" for r in rows)
-    if first_run or new_seen != state.get("seen") or json.dumps(absence, sort_keys=True) != absence_before:  # 沒變就不寫檔,雲端才不會每次都產生 commit
+    if first_run or new_seen != state.get("seen") or json.dumps(absence, sort_keys=True) != absence_before \
+            or episodes_before != json.dumps(episodes, sort_keys=True):  # 沒變就不寫檔,雲端才不會每次都產生 commit
         state["seen"] = new_seen
         save_json(STATE_PATH, state)
     cache.save()
@@ -539,7 +566,7 @@ def track_absences(cfg, cache, state, absence, rows, year, dry, silent):
         r = by.get(pid)
         if r and r["status"] in OUT_LIKE:
             continue
-        long_, _ = severity({"comment": a.get("comment", "")}, a.get("last"))
+        long_, _ = severity({"comment": a.get("comment", ""), "status": "Out"}, a.get("last"))
         if long_ and not a.get("alerted"):
             returning.append((pid, dict(a), r["status"] if r else "Available"))
         if r:
@@ -552,7 +579,7 @@ def track_absences(cfg, cache, state, absence, rows, year, dry, silent):
         if a.get("status") not in OUT_LIKE or a.get("pre_alerted") or not a.get("return_date"):
             continue
         ahead = (date.fromisoformat(a["return_date"]) - today).days
-        if 0 <= ahead <= PRE_DAYS and severity({"comment": a.get("comment", "")}, a.get("last"))[0]:
+        if 0 <= ahead <= PRE_DAYS and severity({"comment": a.get("comment", ""), "status": "Out"}, a.get("last"))[0]:
             soon.append((pid, a, ahead))
     if silent:
         returning = []  # baseline run: past returns are old news; upcoming returns (soon) are still worth a heads-up
