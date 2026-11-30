@@ -1,9 +1,11 @@
 {
   "seen": [
     "2490149:Out",
+    "2530530:Day-To-Day",
     "2595516:Out",
     "2990962:Out",
     "2991070:Out",
+    "3032977:Day-To-Day",
     "3032979:Out",
     "3062679:Day-To-Day",
     "3064290:Day-To-Day",
@@ -60,6 +62,7 @@
     "4593803:Out",
     "4594268:Out",
     "4600663:Day-To-Day",
+    "4601025:Day-To-Day",
     "4606840:Out",
     "4683021:Day-To-Day",
     "4683634:Out",
@@ -153,8 +156,8 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Landale (toe) has been ruled out for Sunday's game against the Knicks.",
-      "return_date": "2026-12-01",
+      "comment": "Landale (toe) is out for Tuesday's game against Miami.",
+      "return_date": "2026-12-04",
       "pre_alerted": true
     },
     "4873201": {
@@ -1179,7 +1182,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
+      "comment": "Brown (hamstring) won't play Tuesday against Memphis.",
       "return_date": "2026-12-02"
     }
   },
