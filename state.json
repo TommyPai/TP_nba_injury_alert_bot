@@ -50,7 +50,7 @@
     "4432247:Out",
     "4432573:Out",
     "4432810:Day-To-Day",
-    "4432816:Day-To-Day",
+    "4432816:Out",
     "4432823:Out",
     "4432848:Day-To-Day",
     "4432907:Out",
@@ -102,7 +102,6 @@
     "5148538:Out",
     "5149115:Day-To-Day",
     "5157066:Out",
-    "5157587:Day-To-Day",
     "5159925:Out",
     "5174983:Out",
     "5214637:Out",
@@ -610,10 +609,10 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Ball (ankle) is out for Sunday's game against the Kings.",
-      "return_date": "2026-12-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ball (ankle) is out for Tuesday's game against Portland.",
+      "return_date": "2026-12-02"
     },
     "3934673": {
       "last": "",
@@ -1220,7 +1219,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Gordon (knee/rest) is questionable for Monday's game against the Pistons.",
+      "comment": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
       "return_date": "2026-12-02"
     },
     "3978": {
@@ -1231,7 +1230,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "DeRozan (back) is listed as questionable for Monday's game against Detroit.",
+      "comment": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
       "return_date": "2026-12-02"
     },
     "4431767": {
@@ -1242,7 +1241,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Braun is questionable for Monday's game against the Pistons due to an illness.",
+      "comment": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
       "return_date": "2026-12-02"
     }
   },
