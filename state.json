@@ -9,7 +9,7 @@
     "3059318:Day-To-Day",
     "3062679:Day-To-Day",
     "3064290:Day-To-Day",
-    "3064440:Day-To-Day",
+    "3064440:Out",
     "3102531:Out",
     "3133602:Day-To-Day",
     "3133628:Out",
@@ -74,6 +74,7 @@
     "4871141:Out",
     "4871145:Day-To-Day",
     "4873201:Out",
+    "4898371:Out",
     "4914336:Out",
     "4997537:Out",
     "5037871:Out",
@@ -906,10 +907,10 @@
       "team": "SAC",
       "tid": "23",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
-      "return_date": "2026-11-30"
+      "status": "Out",
+      "alerted": false,
+      "comment": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
+      "return_date": "2026-12-02"
     },
     "3907387": {
       "last": "",
@@ -1145,6 +1146,18 @@
       "alerted": false,
       "comment": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
       "return_date": "2026-12-02"
+    },
+    "4898371": {
+      "last": "",
+      "name": "Maxime Raynaud",
+      "team": "SAC",
+      "tid": "23",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports.",
+      "return_date": "2026-12-02",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
