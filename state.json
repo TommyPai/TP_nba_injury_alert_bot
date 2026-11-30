@@ -30,7 +30,6 @@
     "4066336:Out",
     "4066372:Day-To-Day",
     "4251:Out",
-    "4277813:Out",
     "4277961:Out",
     "4278049:Day-To-Day",
     "4278562:Day-To-Day",
@@ -79,7 +78,6 @@
     "5037871:Out",
     "5041935:Out",
     "5061575:Out",
-    "5061589:Out",
     "5061603:Out",
     "5095151:Out",
     "5101845:Out",
@@ -1112,28 +1110,6 @@
       "comment": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
       "return_date": "2026-12-02"
     },
-    "4277813": {
-      "last": "2026-11-29",
-      "name": "Herbert Jones",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Jones finished Friday's 126-120 loss to the Thunder with 14 points (4-9 FG, 4-7 3Pt, 2-2 FT), two rebounds, three assists and one steal across 33 minutes.",
-      "return_date": "2026-12-02"
-    },
-    "5061589": {
-      "last": "2026-11-29",
-      "name": "Yves Missi",
-      "team": "NO",
-      "tid": "3",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Missi produced two points (1-6 FG), 12 rebounds, four assists and one block across 31 minutes during Friday's 105-104 victory over the Clippers.",
-      "return_date": "2026-12-02"
-    },
     "4397688": {
       "last": "2026-11-29",
       "name": "Trey Murphy III",
@@ -1142,7 +1118,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
+      "comment": "Murphy produced 30 points (9-16 FG, 4-8 3Pt, 8-8 FT), five rebounds, three assists and one steal in 35 minutes during Sunday's 112-109 loss to Portland.",
       "return_date": "2026-12-02"
     }
   },
