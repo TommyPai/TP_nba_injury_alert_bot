@@ -13,7 +13,7 @@
     "3102531:Out",
     "3133602:Day-To-Day",
     "3133628:Out",
-    "3138160:Day-To-Day",
+    "3138160:Out",
     "3146557:Out",
     "3150844:Out",
     "3157465:Out",
@@ -33,7 +33,6 @@
     "4251:Out",
     "4277813:Out",
     "4277961:Out",
-    "4278049:Day-To-Day",
     "4278562:Day-To-Day",
     "4351852:Out",
     "4395625:Out",
@@ -1243,10 +1242,21 @@
       "alerted": false,
       "comment": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
       "return_date": "2026-12-02"
+    },
+    "3138160": {
+      "last": "2026-11-28",
+      "name": "Caleb Martin",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Martin (ankle) won't play Monday against the Celtics.",
+      "return_date": "2026-12-02"
     }
   },
   "mine_cache": {
-    "t": 1796058052.6621644,
+    "t": 1796080830.8231933,
     "ids": [
       "2991139",
       "2991350",
