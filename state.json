@@ -61,7 +61,7 @@
     "4592857:Out",
     "4593803:Out",
     "4594268:Out",
-    "4600663:Day-To-Day",
+    "4600663:Out",
     "4601025:Day-To-Day",
     "4606840:Out",
     "4683021:Day-To-Day",
@@ -516,10 +516,10 @@
       "team": "MEM",
       "tid": "29",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
-      "return_date": "2026-12-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
+      "return_date": "2026-12-02"
     },
     "4431785": {
       "last": "2026-10-30",
