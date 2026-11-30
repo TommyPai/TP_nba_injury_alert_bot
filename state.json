@@ -33,7 +33,7 @@
     "4395628:Out",
     "4396818:Out",
     "4396993:Out",
-    "4397140:Out",
+    "4397140:Day-To-Day",
     "4431785:Out",
     "4432158:Out",
     "4432166:Out",
@@ -424,7 +424,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-      "return_date": "2026-12-01",
+      "return_date": "2026-12-14",
       "pre_alerted": true
     },
     "6430": {
@@ -826,8 +826,8 @@
       "team": "ORL",
       "tid": "19",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
       "return_date": "2026-12-02",
       "pre_alerted": true
