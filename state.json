@@ -263,7 +263,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Powell (hamstring) is \"getting better\" but did not participate in Monday's practice, K.C. Johnson of Chicago Sports Network reports.",
-      "return_date": "2026-12-01"
+      "return_date": "2026-12-03"
     },
     "5095151": {
       "last": "2026-11-12",
@@ -411,7 +411,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.",
+      "comment": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
       "return_date": "2026-12-07",
       "pre_alerted": true
     },
@@ -635,7 +635,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Mathurin (foot) has been ruled out for Sunday's game against Portland.",
+      "comment": "Mathurin (foot) is probable for Monday's game against the Kings.",
       "return_date": "2026-11-30",
       "pre_alerted": true
     },
@@ -1131,7 +1131,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jones finished Friday's 126-120 loss to the Thunder with 14 points (4-9 FG, 4-7 3Pt, 2-2 FT), two rebounds, three assists and one steal across 33 minutes.",
+      "comment": "Jones (knee) has been ruled out for Monday's game against the Kings.",
       "return_date": "2026-12-02"
     },
     "5061589": {
@@ -1142,7 +1142,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Missi produced two points (1-6 FG), 12 rebounds, four assists and one block across 31 minutes during Friday's 105-104 victory over the Clippers.",
+      "comment": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
       "return_date": "2026-12-02"
     }
   },
