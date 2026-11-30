@@ -22,7 +22,7 @@
     "3912848:Out",
     "3917376:Out",
     "3934673:Out",
-    "3936299:Day-To-Day",
+    "3936299:Out",
     "3975:Out",
     "3978:Day-To-Day",
     "4065654:Out",
@@ -119,7 +119,9 @@
     "6606:Day-To-Day"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
-  "fix_offers": {},
+  "fix_offers": {
+    "4431767": "2026-11-30T22:45:49.473607+00:00"
+  },
   "ellis_drop_done": true,
   "stream_chain": {
     "2026-11-09": "Jaylen Wells",
@@ -1197,6 +1199,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
+      "return_date": "2026-12-02"
+    },
+    "3936299": {
+      "last": "2026-11-29",
+      "name": "Jamal Murray",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray (knee) is questionable for Monday's game against Detroit due to left knee injury management.",
       "return_date": "2026-12-02"
     }
   },
