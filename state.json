@@ -63,7 +63,6 @@
     "4601025:Day-To-Day",
     "4606840:Out",
     "4683021:Day-To-Day",
-    "4683634:Out",
     "4683688:Out",
     "4683692:Out",
     "4683742:Day-To-Day",
@@ -609,18 +608,6 @@
       "alerted": false,
       "comment": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
       "return_date": "2026-12-21"
-    },
-    "4683634": {
-      "last": "2026-11-14",
-      "name": "Bennedict Mathurin",
-      "team": "NO",
-      "tid": "3",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Mathurin (foot) is probable for Monday's game against the Kings.",
-      "return_date": "2026-11-30",
-      "pre_alerted": true
     },
     "3907497": {
       "last": "2026-11-12",
