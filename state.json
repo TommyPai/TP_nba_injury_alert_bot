@@ -23,9 +23,9 @@
     "3912848:Out",
     "3917376:Out",
     "3934673:Out",
-    "3936299:Day-To-Day",
     "3975:Out",
     "3978:Day-To-Day",
+    "3992:Day-To-Day",
     "4065654:Out",
     "4066211:Out",
     "4066336:Out",
@@ -56,7 +56,7 @@
     "4433255:Out",
     "4433621:Out",
     "4578893:Out",
-    "4592427:Day-To-Day",
+    "4592427:Out",
     "4592857:Out",
     "4593803:Out",
     "4594268:Out",
@@ -1009,10 +1009,10 @@
       "team": "DEN",
       "tid": "7",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
-      "return_date": "2026-12-02"
+      "return_date": "2026-12-06"
     },
     "4592857": {
       "last": "2026-11-29",
@@ -1146,17 +1146,6 @@
       "status": "Out",
       "alerted": false,
       "comment": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
-      "return_date": "2026-12-02"
-    },
-    "3936299": {
-      "last": "2026-11-29",
-      "name": "Jamal Murray",
-      "team": "DEN",
-      "tid": "7",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
       "return_date": "2026-12-02"
     },
     "3064290": {
@@ -1410,6 +1399,7 @@
     "2528426": "2026-12-01",
     "2991230": "2026-12-01",
     "4278039": "2026-12-01",
-    "4702134": "2026-12-01"
+    "4702134": "2026-12-01",
+    "3992": "2026-12-01"
   }
 }
