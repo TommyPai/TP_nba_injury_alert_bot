@@ -27,7 +27,7 @@
     "3975:Out",
     "3978:Day-To-Day",
     "4065654:Out",
-    "4066211:Day-To-Day",
+    "4066211:Out",
     "4066336:Out",
     "4066372:Day-To-Day",
     "4066436:Day-To-Day",
@@ -808,10 +808,10 @@
       "team": "POR",
       "tid": "22",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Williams (illness) is out for Sunday's game against the Pelicans.",
-      "return_date": "2026-12-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+      "return_date": "2026-12-03"
     },
     "4706557": {
       "last": "2026-11-11",
@@ -1284,7 +1284,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796136925.6777008,
+    "t": 1796159430.7631547,
     "ids": [
       "2991139",
       "2991350",
