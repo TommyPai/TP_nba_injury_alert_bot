@@ -6,7 +6,7 @@
     "2595516:Out",
     "2990962:Out",
     "2991070:Out",
-    "2991230:Day-To-Day",
+    "2991230:Out",
     "3032977:Day-To-Day",
     "3032979:Out",
     "3062679:Out",
@@ -58,7 +58,7 @@
     "4433621:Out",
     "4578893:Out",
     "4592427:Day-To-Day",
-    "4592857:Day-To-Day",
+    "4592857:Out",
     "4593803:Out",
     "4594268:Out",
     "4600663:Out",
@@ -69,7 +69,6 @@
     "4683692:Out",
     "4683742:Day-To-Day",
     "4701232:Out",
-    "4702134:Out",
     "4706557:Out",
     "4709138:Day-To-Day",
     "4712863:Out",
@@ -1033,10 +1032,10 @@
       "team": "HOU",
       "tid": "10",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
-      "return_date": "2026-12-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+      "return_date": "2026-12-06"
     },
     "5037871": {
       "last": "2026-11-29",
@@ -1260,16 +1259,16 @@
       "comment": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
       "return_date": "2026-12-02"
     },
-    "4702134": {
-      "last": "2026-11-24",
-      "name": "Norchad Omier",
-      "team": "CLE",
-      "tid": "5",
-      "pos": "C",
+    "2991230": {
+      "last": "2026-12-01",
+      "name": "Fred VanVleet",
+      "team": "HOU",
+      "tid": "10",
+      "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
-      "return_date": "2027-01-12"
+      "comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+      "return_date": "2026-12-06"
     }
   },
   "mine_cache": {
