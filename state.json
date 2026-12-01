@@ -49,7 +49,7 @@
     "4432810:Day-To-Day",
     "4432816:Out",
     "4432823:Out",
-    "4432848:Day-To-Day",
+    "4432848:Out",
     "4432907:Out",
     "4433076:Out",
     "4433255:Out",
@@ -1260,6 +1260,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
+      "return_date": "2026-12-02"
+    },
+    "4432848": {
+      "last": "2026-11-28",
+      "name": "Jaime Jaquez Jr.",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
       "return_date": "2026-12-02"
     }
   },
