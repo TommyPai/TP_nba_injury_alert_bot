@@ -56,7 +56,7 @@
     "4433621:Out",
     "4578893:Out",
     "4592427:Out",
-    "4592857:Out",
+    "4592857:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
     "4600663:Out",
@@ -1031,8 +1031,8 @@
       "team": "HOU",
       "tid": "10",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
       "return_date": "2026-12-01"
     },
@@ -1249,7 +1249,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796080830.8231933,
+    "t": 1796106028.8793674,
     "ids": [
       "2991139",
       "2991350",
