@@ -50,6 +50,7 @@
     "4433621:Out",
     "4578893:Out",
     "4592427:Out",
+    "4592479:Day-To-Day",
     "4592857:Out",
     "4593803:Out",
     "4594268:Out",
@@ -65,13 +66,13 @@
     "4706557:Out",
     "4709138:Day-To-Day",
     "4712863:Out",
+    "4845367:Out",
     "4871141:Out",
     "4873201:Out",
     "4898371:Out",
     "4914336:Out",
     "4997536:Day-To-Day",
     "4997537:Out",
-    "5037871:Day-To-Day",
     "5041935:Out",
     "5044385:Out",
     "5061575:Out",
@@ -641,7 +642,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Williams (back) has been ruled out for Monday's game against the Nets.",
-      "return_date": "2026-12-02"
+      "return_date": "2026-12-09"
     },
     "5174983": {
       "last": "2026-11-21",
@@ -1015,17 +1016,6 @@
       "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
       "return_date": "2026-12-06"
     },
-    "5037871": {
-      "last": "2026-11-29",
-      "name": "Dylan Harper",
-      "team": "SA",
-      "tid": "24",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
-      "return_date": "2026-12-02"
-    },
     "4397688": {
       "last": "2026-11-29",
       "name": "Trey Murphy III",
@@ -1202,6 +1192,17 @@
       "alerted": false,
       "comment": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
       "return_date": "2026-12-03"
+    },
+    "4845367": {
+      "last": "2026-12-01",
+      "name": "Stephon Castle",
+      "team": "SA",
+      "tid": "24",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
+      "return_date": "2026-12-04"
     }
   },
   "mine_cache": {
@@ -1346,6 +1347,7 @@
     "4278039": "2026-12-01",
     "4702134": "2026-12-01",
     "3992": "2026-12-01",
-    "4845367": "2026-12-01"
+    "4845367": "2026-12-01",
+    "4592479": "2026-12-01"
   }
 }
