@@ -10,7 +10,6 @@
     "3032977:Day-To-Day",
     "3032979:Out",
     "3062679:Out",
-    "3064290:Day-To-Day",
     "3064440:Out",
     "3102531:Out",
     "3133602:Out",
@@ -24,7 +23,6 @@
     "3917376:Out",
     "3934673:Out",
     "3975:Out",
-    "3978:Day-To-Day",
     "3992:Day-To-Day",
     "4065654:Out",
     "4066211:Out",
@@ -1011,7 +1009,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
+      "comment": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
       "return_date": "2026-12-06"
     },
     "4592857": {
@@ -1146,28 +1144,6 @@
       "status": "Out",
       "alerted": false,
       "comment": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
-      "return_date": "2026-12-02"
-    },
-    "3064290": {
-      "last": "2026-11-29",
-      "name": "Aaron Gordon",
-      "team": "DEN",
-      "tid": "7",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
-      "return_date": "2026-12-02"
-    },
-    "3978": {
-      "last": "2026-11-29",
-      "name": "DeMar DeRozan",
-      "team": "DEN",
-      "tid": "7",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
       "return_date": "2026-12-02"
     },
     "4431767": {
