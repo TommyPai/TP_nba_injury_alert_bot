@@ -17,6 +17,7 @@
     "3150844:Out",
     "3907387:Out",
     "3907497:Out",
+    "3907498:Day-To-Day",
     "3912848:Out",
     "3917376:Out",
     "3934673:Out",
@@ -35,12 +36,12 @@
     "4397688:Day-To-Day",
     "4431767:Day-To-Day",
     "4431785:Out",
+    "4432107:Out",
     "4432158:Out",
     "4432166:Out",
     "4432171:Out",
     "4432247:Out",
     "4432573:Out",
-    "4432810:Day-To-Day",
     "4432816:Out",
     "4432823:Out",
     "4432848:Day-To-Day",
@@ -92,7 +93,6 @@
     "5149115:Day-To-Day",
     "5157066:Out",
     "5159925:Out",
-    "5174983:Out",
     "5214637:Out",
     "5217746:Out",
     "5258459:Out",
@@ -291,8 +291,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Lawal (groin) has been ruled out for Monday's game against the Celtics.",
-      "return_date": "2026-12-02",
+      "comment": "Lawal (groin) won't play Wednesday versus the Magic.",
+      "return_date": "2026-12-14",
       "pre_alerted": true
     },
     "4683688": {
@@ -304,7 +304,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Lively (foot) has been ruled out for Monday's game against Boston.",
-      "return_date": "2026-12-02",
+      "return_date": "2026-12-14",
       "pre_alerted": true
     },
     "5279129": {
@@ -326,8 +326,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Biberovic (heel) is out for Friday's game against the Suns.",
-      "return_date": "2026-12-04",
+      "comment": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
+      "return_date": "2026-12-19",
       "pre_alerted": true
     },
     "4433621": {
@@ -643,17 +643,6 @@
       "alerted": false,
       "comment": "Williams (back) has been ruled out for Monday's game against the Nets.",
       "return_date": "2026-12-09"
-    },
-    "5174983": {
-      "last": "2026-11-21",
-      "name": "Aday Mara",
-      "team": "OKC",
-      "tid": "25",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Mara (shin) has been ruled out for Monday's game against the Nets.",
-      "return_date": ""
     },
     "5159925": {
       "last": "2026-11-19",
@@ -1179,7 +1168,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
+      "comment": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
       "return_date": "2026-12-03"
     },
     "3992": {
@@ -1190,7 +1179,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+      "comment": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
       "return_date": "2026-12-03"
     },
     "4845367": {
@@ -1202,6 +1191,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
+      "return_date": "2026-12-04"
+    },
+    "4432107": {
+      "last": "2026-12-01",
+      "name": "Marcus Sasser",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
       "return_date": "2026-12-04"
     }
   },
@@ -1348,6 +1348,8 @@
     "4702134": "2026-12-01",
     "3992": "2026-12-01",
     "4845367": "2026-12-01",
-    "4592479": "2026-12-01"
+    "4592479": "2026-12-01",
+    "4432107": "2026-12-01",
+    "3907498": "2026-12-01"
   }
 }
