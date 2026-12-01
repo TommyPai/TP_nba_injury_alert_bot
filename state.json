@@ -21,7 +21,7 @@
     "3917376:Out",
     "3934673:Out",
     "3975:Out",
-    "3992:Day-To-Day",
+    "3992:Out",
     "4065654:Out",
     "4066211:Out",
     "4066336:Out",
@@ -65,8 +65,6 @@
     "4706557:Out",
     "4709138:Day-To-Day",
     "4712863:Out",
-    "4845367:Out",
-    "4870562:Day-To-Day",
     "4871141:Out",
     "4873201:Out",
     "4898371:Out",
@@ -75,7 +73,7 @@
     "4997537:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
-    "5044385:Day-To-Day",
+    "5044385:Out",
     "5061575:Out",
     "5061589:Day-To-Day",
     "5061603:Out",
@@ -95,7 +93,6 @@
     "5159925:Out",
     "5174983:Out",
     "5214637:Out",
-    "5214640:Out",
     "5217746:Out",
     "5258459:Out",
     "5279129:Out",
@@ -1029,17 +1026,6 @@
       "comment": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
       "return_date": "2026-12-02"
     },
-    "5214640": {
-      "last": "2026-11-26",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
-      "return_date": ""
-    },
     "4397688": {
       "last": "2026-11-29",
       "name": "Trey Murphy III",
@@ -1195,16 +1181,27 @@
       "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
       "return_date": "2027-01-13"
     },
-    "4845367": {
-      "last": "2026-12-01",
-      "name": "Stephon Castle",
-      "team": "SA",
-      "tid": "24",
+    "5044385": {
+      "last": "2026-11-19",
+      "name": "Leonard Miller",
+      "team": "CHI",
+      "tid": "4",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
+      "return_date": "2026-12-03"
+    },
+    "3992": {
+      "last": "2026-11-29",
+      "name": "James Harden",
+      "team": "CLE",
+      "tid": "5",
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Castle tallied 27 points (10-22 FG, 5-13 3Pt, 2-3 FT), 11 rebounds, eight assists, one steal and two blocks in 36 minutes during Monday's 132-125 loss to Milwaukee.",
-      "return_date": "2026-12-04"
+      "comment": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+      "return_date": "2026-12-03"
     }
   },
   "mine_cache": {
