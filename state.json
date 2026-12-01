@@ -29,7 +29,6 @@
     "4066336:Out",
     "4066372:Day-To-Day",
     "4066436:Day-To-Day",
-    "4251:Day-To-Day",
     "4277813:Day-To-Day",
     "4277961:Out",
     "4278039:Day-To-Day",
@@ -346,7 +345,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
-      "return_date": "2026-12-02",
+      "return_date": "2026-12-05",
       "pre_alerted": true
     },
     "4432166": {
@@ -1043,17 +1042,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
-      "return_date": "2026-12-02"
-    },
-    "4251": {
-      "last": "2026-11-29",
-      "name": "Paul George",
-      "team": "BOS",
-      "tid": "2",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
       "return_date": "2026-12-02"
     },
     "5214640": {
