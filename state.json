@@ -102,7 +102,7 @@
     "5174983:Out",
     "5214637:Out",
     "5214640:Out",
-    "5217746:Day-To-Day",
+    "5217746:Out",
     "5258459:Out",
     "5279129:Out",
     "5279130:Out",
@@ -833,7 +833,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans.",
+      "comment": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
       "return_date": "2026-12-01",
       "pre_alerted": true
     },
@@ -843,10 +843,10 @@
       "team": "POR",
       "tid": "22",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
-      "return_date": "2026-12-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
+      "return_date": "2026-12-03"
     },
     "6606": {
       "last": "2026-11-26",
@@ -856,7 +856,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Lillard (calf) is out for Sunday's game against the Pelicans.",
+      "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
       "return_date": "2026-12-03"
     },
     "4578893": {
