@@ -29,7 +29,6 @@
     "4066436:Day-To-Day",
     "4277813:Day-To-Day",
     "4277961:Out",
-    "4278039:Day-To-Day",
     "4278562:Day-To-Day",
     "4395625:Out",
     "4396818:Out",
@@ -66,6 +65,8 @@
     "4706557:Out",
     "4709138:Day-To-Day",
     "4712863:Out",
+    "4845367:Out",
+    "4870562:Day-To-Day",
     "4871141:Out",
     "4873201:Out",
     "4898371:Out",
@@ -1193,6 +1194,17 @@
       "alerted": false,
       "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
       "return_date": "2027-01-13"
+    },
+    "4845367": {
+      "last": "2026-12-01",
+      "name": "Stephon Castle",
+      "team": "SA",
+      "tid": "24",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Castle tallied 27 points (10-22 FG, 5-13 3Pt, 2-3 FT), 11 rebounds, eight assists, one steal and two blocks in 36 minutes during Monday's 132-125 loss to Milwaukee.",
+      "return_date": "2026-12-04"
     }
   },
   "mine_cache": {
@@ -1336,6 +1348,7 @@
     "2991230": "2026-12-01",
     "4278039": "2026-12-01",
     "4702134": "2026-12-01",
-    "3992": "2026-12-01"
+    "3992": "2026-12-01",
+    "4845367": "2026-12-01"
   }
 }
