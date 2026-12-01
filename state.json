@@ -39,7 +39,6 @@
     "4395625:Out",
     "4396818:Out",
     "4396993:Out",
-    "4397140:Day-To-Day",
     "4397688:Day-To-Day",
     "4431767:Day-To-Day",
     "4431785:Out",
@@ -766,18 +765,6 @@
       "alerted": false,
       "comment": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
       "return_date": "2026-12-06",
-      "pre_alerted": true
-    },
-    "4397140": {
-      "last": "",
-      "name": "Kevin Porter Jr.",
-      "team": "ORL",
-      "tid": "19",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
-      "return_date": "2026-12-02",
       "pre_alerted": true
     },
     "4871141": {
