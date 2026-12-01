@@ -95,7 +95,7 @@
     "5106040:Out",
     "5106268:Out",
     "5107251:Out",
-    "5108024:Day-To-Day",
+    "5108024:Out",
     "5148538:Out",
     "5149115:Day-To-Day",
     "5157066:Out",
@@ -458,10 +458,10 @@
       "team": "LAC",
       "tid": "12",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports.",
-      "return_date": "2026-12-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
+      "return_date": "2026-12-02"
     },
     "6580": {
       "last": "",
