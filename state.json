@@ -1,7 +1,7 @@
 {
   "seen": [
     "2490149:Out",
-    "2528426:Day-To-Day",
+    "2528426:Out",
     "2530530:Day-To-Day",
     "2595516:Out",
     "2990962:Out",
@@ -9,7 +9,7 @@
     "2991230:Day-To-Day",
     "3032977:Day-To-Day",
     "3032979:Out",
-    "3062679:Day-To-Day",
+    "3062679:Out",
     "3064290:Day-To-Day",
     "3064440:Out",
     "3102531:Out",
@@ -626,10 +626,10 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Hart (calf) won't play in Sunday's game against the Hawks.",
-      "return_date": "2026-12-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
+      "return_date": "2026-12-02"
     },
     "6585": {
       "last": "2026-11-26",
@@ -1246,6 +1246,17 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Jaquez (ankle) won't play Monday against San Antonio.",
+      "return_date": "2026-12-02"
+    },
+    "2528426": {
+      "last": "2026-11-29",
+      "name": "Jordan Clarkson",
+      "team": "NY",
+      "tid": "18",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
       "return_date": "2026-12-02"
     }
   },
