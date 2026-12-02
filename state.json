@@ -29,11 +29,9 @@
     "4065654:Out",
     "4066211:Day-To-Day",
     "4066336:Out",
-    "4066372:Day-To-Day",
     "4066648:Day-To-Day",
     "4277813:Out",
     "4277961:Out",
-    "4278562:Day-To-Day",
     "4395625:Out",
     "4395724:Out",
     "4396818:Out",
@@ -1041,28 +1039,6 @@
       "alerted": false,
       "comment": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
       "return_date": "2026-12-04"
-    },
-    "4278562": {
-      "last": "2026-11-29",
-      "name": "Paul Reed",
-      "team": "DET",
-      "tid": "8",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
-      "return_date": "2026-12-02"
-    },
-    "4066372": {
-      "last": "2026-11-29",
-      "name": "Kevin Huerter",
-      "team": "DET",
-      "tid": "8",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
-      "return_date": "2026-12-02"
     },
     "4432848": {
       "last": "2026-11-28",
