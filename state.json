@@ -1,6 +1,6 @@
 {
   "seen": [
-    "1966:Day-To-Day",
+    "1966:Out",
     "2490149:Out",
     "2528426:Out",
     "2530530:Out",
@@ -1286,6 +1286,17 @@
       "alerted": false,
       "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
       "return_date": "2026-12-06"
+    },
+    "1966": {
+      "last": "2026-12-02",
+      "name": "LeBron James",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "James (back) is doubtful for Wednesday's game against Denver.",
+      "return_date": "2026-12-04"
     }
   },
   "mine_cache": {
