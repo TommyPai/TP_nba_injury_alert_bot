@@ -2,7 +2,7 @@
   "seen": [
     "1966:Day-To-Day",
     "2490149:Out",
-    "2528426:Day-To-Day",
+    "2528426:Out",
     "2530530:Out",
     "2595516:Out",
     "2990962:Out",
@@ -20,7 +20,6 @@
     "3150844:Out",
     "3907387:Out",
     "3907497:Out",
-    "3907498:Day-To-Day",
     "3912848:Out",
     "3917376:Out",
     "3934673:Out",
@@ -97,6 +96,7 @@
     "5148538:Out",
     "5157066:Out",
     "5214637:Out",
+    "5214640:Out",
     "5217746:Day-To-Day",
     "5258459:Out",
     "5279129:Out",
@@ -624,7 +624,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
+      "comment": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
       "return_date": "2026-12-06"
     },
     "4432823": {
@@ -1104,10 +1104,10 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
-      "return_date": "2026-12-02"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
+      "return_date": "2026-12-06"
     },
     "2991230": {
       "last": "2026-12-01",
@@ -1262,6 +1262,17 @@
       "alerted": false,
       "comment": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
       "return_date": "2026-12-07"
+    },
+    "5214640": {
+      "last": "2026-11-26",
+      "name": "Kasparas Jakucionis",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
+      "return_date": "2026-12-02"
     }
   },
   "mine_cache": {
