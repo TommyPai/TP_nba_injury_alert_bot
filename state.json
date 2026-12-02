@@ -11,7 +11,6 @@
     "3032976:Day-To-Day",
     "3032979:Out",
     "3059318:Out",
-    "3062679:Day-To-Day",
     "3064440:Out",
     "3102531:Out",
     "3133602:Day-To-Day",
@@ -591,17 +590,6 @@
       "return_date": "2026-12-07",
       "pre_alerted": true
     },
-    "3062679": {
-      "last": "2026-11-28",
-      "name": "Josh Hart",
-      "team": "NY",
-      "tid": "18",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Hart (calf) is out for Tuesday's game against the Bulls.",
-      "return_date": "2026-12-02"
-    },
     "6585": {
       "last": "2026-11-26",
       "name": "Andre Drummond",
@@ -1037,7 +1025,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
+      "comment": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
       "return_date": "2026-12-04"
     },
     "4432848": {
