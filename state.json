@@ -41,7 +41,6 @@
     "4396993:Out",
     "4397114:Day-To-Day",
     "4397688:Day-To-Day",
-    "4431767:Day-To-Day",
     "4431785:Out",
     "4432107:Out",
     "4432158:Out",
@@ -154,7 +153,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Landale (toe) is listed as questionable for Wednesday's game against Indiana.",
-      "return_date": "2026-12-02",
+      "return_date": "",
       "pre_alerted": true
     },
     "4873201": {
@@ -1044,17 +1043,6 @@
       "alerted": false,
       "comment": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
       "return_date": "2026-12-04"
-    },
-    "4431767": {
-      "last": "2026-11-29",
-      "name": "Christian Braun",
-      "team": "DEN",
-      "tid": "7",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
-      "return_date": "2026-12-02"
     },
     "3138160": {
       "last": "2026-11-28",
