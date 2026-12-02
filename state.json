@@ -17,7 +17,6 @@
     "3133602:Day-To-Day",
     "3133628:Out",
     "3138160:Day-To-Day",
-    "3146557:Out",
     "3150844:Out",
     "3907387:Out",
     "3907497:Out",
@@ -41,6 +40,7 @@
     "4396993:Out",
     "4397114:Day-To-Day",
     "4397688:Day-To-Day",
+    "4431767:Day-To-Day",
     "4431785:Out",
     "4432107:Out",
     "4432158:Out",
@@ -144,18 +144,6 @@
   "reaves_back_done": true,
   "traore_add_done": true,
   "absence": {
-    "3146557": {
-      "last": "2026-11-14",
-      "name": "Jock Landale",
-      "team": "ATL",
-      "tid": "1",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Landale (toe) is listed as questionable for Wednesday's game against Indiana.",
-      "return_date": "",
-      "pre_alerted": true
-    },
     "4873201": {
       "last": "2026-11-05",
       "name": "Asa Newell",
