@@ -33,6 +33,7 @@
     "4277961:Out",
     "4278562:Day-To-Day",
     "4395625:Out",
+    "4395724:Out",
     "4396818:Out",
     "4396993:Out",
     "4397114:Day-To-Day",
@@ -60,7 +61,6 @@
     "4592857:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
-    "4600663:Day-To-Day",
     "4606840:Out",
     "4683634:Day-To-Day",
     "4683688:Out",
@@ -72,6 +72,7 @@
     "4712862:Day-To-Day",
     "4712863:Out",
     "4845367:Out",
+    "4870562:Out",
     "4871141:Out",
     "4873201:Out",
     "4914336:Out",
@@ -81,6 +82,7 @@
     "5061575:Out",
     "5061589:Day-To-Day",
     "5061603:Out",
+    "5093267:Out",
     "5095151:Out",
     "5101845:Out",
     "5105462:Out",
@@ -478,17 +480,6 @@
       "alerted": false,
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
       "return_date": "2027-03-02"
-    },
-    "4600663": {
-      "last": "2026-11-28",
-      "name": "Zach Edey",
-      "team": "MEM",
-      "tid": "29",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
-      "return_date": "2026-12-02"
     },
     "4431785": {
       "last": "2026-10-30",
@@ -1037,7 +1028,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown (hamstring) won't play Tuesday against Memphis.",
+      "comment": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
       "return_date": "2026-12-04"
     },
     "3912848": {
@@ -1048,7 +1039,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
+      "comment": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
       "return_date": "2026-12-04"
     },
     "4431767": {
@@ -1192,7 +1183,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
-      "return_date": "2026-12-02"
+      "return_date": "2026-12-07"
     },
     "4432811": {
       "last": "2026-11-29",
@@ -1213,8 +1204,41 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Embiid registered 14 points (4-12 FG, 0-2 3Pt, 6-7 FT), 11 rebounds, eight assists and three blocks over 35 minutes in Tuesday's 103-97 win over the Grizzlies.",
+      "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
       "return_date": "2026-12-04"
+    },
+    "4870562": {
+      "last": "2026-12-02",
+      "name": "Dominick Barlow",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Barlow recorded 16 points (8-12 FG), nine rebounds, one assist, one block and two steals across 30 minutes during Tuesday's 103-97 win over the Grizzlies.",
+      "return_date": "2026-12-04"
+    },
+    "5093267": {
+      "last": "2026-12-02",
+      "name": "Collin Murray-Boyles",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
+      "return_date": "2026-12-07"
+    },
+    "4395724": {
+      "last": "2026-12-02",
+      "name": "Immanuel Quickley",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
+      "return_date": "2026-12-07"
     }
   },
   "mine_cache": {
@@ -1367,6 +1391,8 @@
     "4712862": "2026-12-02",
     "4397114": "2026-12-02",
     "3059318": "2026-12-02",
-    "1966": "2026-12-02"
+    "1966": "2026-12-02",
+    "5093267": "2026-12-02",
+    "4395724": "2026-12-02"
   }
 }
