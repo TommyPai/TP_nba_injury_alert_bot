@@ -1,5 +1,6 @@
 {
   "seen": [
+    "1966:Day-To-Day",
     "2490149:Out",
     "2528426:Day-To-Day",
     "2595516:Out",
@@ -7,6 +8,7 @@
     "2991070:Out",
     "2991230:Day-To-Day",
     "3032979:Out",
+    "3059318:Out",
     "3062679:Day-To-Day",
     "3064440:Out",
     "3102531:Out",
@@ -69,6 +71,7 @@
     "4712862:Day-To-Day",
     "4712863:Out",
     "4845367:Out",
+    "4870562:Out",
     "4871141:Out",
     "4873201:Out",
     "4914336:Out",
@@ -145,7 +148,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Landale (toe) is out for Tuesday's game against Miami.",
+      "comment": "Landale (toe) is listed as questionable for Wednesday's game against Indiana.",
       "return_date": "2026-12-02",
       "pre_alerted": true
     },
@@ -350,7 +353,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
-      "return_date": "2026-12-02"
+      "return_date": "2026-12-05"
     },
     "5258459": {
       "last": "2026-11-10",
@@ -1034,8 +1037,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown (hamstring) won't play Tuesday against Memphis.",
-      "return_date": "2026-12-02"
+      "comment": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
+      "return_date": "2026-12-04"
     },
     "3912848": {
       "last": "2026-11-25",
@@ -1045,8 +1048,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
-      "return_date": "2026-12-02"
+      "comment": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
+      "return_date": "2026-12-04"
     },
     "4431767": {
       "last": "2026-11-29",
@@ -1201,6 +1204,28 @@
       "alerted": true,
       "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
       "return_date": "2026-12-03"
+    },
+    "4870562": {
+      "last": "2026-12-02",
+      "name": "Dominick Barlow",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Barlow recorded 16 points (8-12 FG), nine rebounds, one assist, one block and two steals across 30 minutes during Tuesday's 103-97 win over the Grizzlies.",
+      "return_date": "2026-12-04"
+    },
+    "3059318": {
+      "last": "2026-12-02",
+      "name": "Joel Embiid",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
+      "return_date": "2026-12-04"
     }
   },
   "mine_cache": {
@@ -1310,7 +1335,7 @@
     "4065654": "2026-12-02",
     "5214637": "2026-12-02",
     "3912848": "2026-12-02",
-    "4870562": "2026-12-01",
+    "4870562": "2026-12-02",
     "3917376": "2026-12-02",
     "4871141": "2026-12-02",
     "4701232": "2026-12-02",
@@ -1351,6 +1376,8 @@
     "4433134": "2026-12-02",
     "4432811": "2026-12-02",
     "4712862": "2026-12-02",
-    "4397114": "2026-12-02"
+    "4397114": "2026-12-02",
+    "3059318": "2026-12-02",
+    "1966": "2026-12-02"
   }
 }
