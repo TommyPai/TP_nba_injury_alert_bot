@@ -92,8 +92,8 @@
     "5148538:Out",
     "5149115:Day-To-Day",
     "5157066:Out",
-    "5159925:Out",
     "5214637:Out",
+    "5214640:Out",
     "5217746:Out",
     "5258459:Out",
     "5279129:Out",
@@ -644,17 +644,6 @@
       "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
       "return_date": "2026-12-09"
     },
-    "5159925": {
-      "last": "2026-11-19",
-      "name": "Nikola Topic",
-      "team": "OKC",
-      "tid": "25",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
-      "return_date": ""
-    },
     "4593803": {
       "last": "2026-10-25",
       "name": "Jalen Williams",
@@ -1203,6 +1192,17 @@
       "alerted": false,
       "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
       "return_date": "2026-12-04"
+    },
+    "5214640": {
+      "last": "2026-11-26",
+      "name": "Kasparas Jakucionis",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
+      "return_date": "2026-12-06"
     }
   },
   "mine_cache": {
@@ -1284,7 +1284,7 @@
     "5105462": "2026-12-02",
     "4601025": "2026-12-01",
     "3032977": "2026-12-01",
-    "5214640": "2026-12-01",
+    "5214640": "2026-12-02",
     "4432848": "2026-12-02",
     "3133628": "2026-12-02",
     "5157587": "2026-11-30",
