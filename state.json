@@ -22,6 +22,7 @@
     "3907387:Out",
     "3907497:Out",
     "3912848:Out",
+    "3913176:Out",
     "3917376:Out",
     "3934673:Out",
     "3975:Out",
@@ -30,6 +31,7 @@
     "4066211:Day-To-Day",
     "4066336:Out",
     "4066372:Day-To-Day",
+    "4066648:Day-To-Day",
     "4277813:Out",
     "4277961:Out",
     "4278562:Day-To-Day",
@@ -1273,6 +1275,17 @@
       "alerted": false,
       "comment": "Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
       "return_date": "2026-12-06"
+    },
+    "3913176": {
+      "last": "2026-12-02",
+      "name": "Brandon Ingram",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ingram logged 18 points (6-16 FG, 4-6 3Pt, 2-3 FT), six rebounds, nine assists, two blocks and four steals over 34 minutes during Tuesday's 104-94 win over the Suns.",
+      "return_date": "2026-12-06"
     }
   },
   "mine_cache": {
@@ -1429,6 +1442,8 @@
     "5093267": "2026-12-02",
     "4395724": "2026-12-02",
     "4437244": "2026-12-02",
-    "3032976": "2026-12-02"
+    "3032976": "2026-12-02",
+    "3913176": "2026-12-02",
+    "4066648": "2026-12-02"
   }
 }
