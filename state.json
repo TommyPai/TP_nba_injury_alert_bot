@@ -56,7 +56,6 @@
     "4594268:Out",
     "4600663:Out",
     "4606840:Out",
-    "4683021:Day-To-Day",
     "4683634:Day-To-Day",
     "4683688:Out",
     "4683692:Out",
@@ -772,8 +771,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
-      "return_date": "2026-12-01",
+      "comment": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
+      "return_date": "2026-12-03",
       "pre_alerted": true
     },
     "5217746": {
