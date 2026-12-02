@@ -89,7 +89,6 @@
     "5148538:Out",
     "5157066:Out",
     "5214637:Out",
-    "5214640:Out",
     "5217746:Day-To-Day",
     "5258459:Out",
     "5279129:Out",
@@ -1178,17 +1177,6 @@
       "alerted": false,
       "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
       "return_date": "2026-12-04"
-    },
-    "5214640": {
-      "last": "2026-11-26",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
-      "return_date": ""
     },
     "4396993": {
       "last": "2026-12-02",
