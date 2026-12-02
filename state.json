@@ -42,6 +42,7 @@
     "4432171:Out",
     "4432247:Out",
     "4432573:Out",
+    "4432811:Out",
     "4432816:Out",
     "4432823:Out",
     "4432848:Day-To-Day",
@@ -1198,6 +1199,17 @@
       "alerted": false,
       "comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
       "return_date": "2026-12-02"
+    },
+    "4432811": {
+      "last": "2026-11-29",
+      "name": "Josh Green",
+      "team": "UTAH",
+      "tid": "26",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Green fouled out of Monday's 109-94 loss to the Lakers after recording eight points (3-4 FG, 2-3 3Pt), two rebounds and one assist in 19 minutes.",
+      "return_date": "2026-12-03"
     }
   },
   "mine_cache": {
@@ -1346,6 +1358,7 @@
     "4592479": "2026-12-02",
     "4432107": "2026-12-02",
     "3907498": "2026-12-02",
-    "4433134": "2026-12-02"
+    "4433134": "2026-12-02",
+    "4432811": "2026-12-02"
   }
 }
