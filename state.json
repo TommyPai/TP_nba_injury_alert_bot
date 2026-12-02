@@ -16,7 +16,7 @@
     "3102531:Out",
     "3133602:Day-To-Day",
     "3133628:Out",
-    "3138160:Day-To-Day",
+    "3138160:Out",
     "3150844:Out",
     "3907387:Out",
     "3907497:Out",
@@ -40,7 +40,6 @@
     "4396993:Out",
     "4397114:Day-To-Day",
     "4397688:Day-To-Day",
-    "4431767:Day-To-Day",
     "4431785:Out",
     "4432107:Out",
     "4432158:Out",
@@ -1038,10 +1037,10 @@
       "team": "DAL",
       "tid": "6",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Martin (ankle) won't play Monday against the Celtics.",
-      "return_date": "2026-12-02"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
+      "return_date": "2026-12-04"
     },
     "4278562": {
       "last": "2026-11-29",
