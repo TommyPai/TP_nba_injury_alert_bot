@@ -22,6 +22,7 @@
     "3907387:Out",
     "3907497:Out",
     "3912848:Out",
+    "3913176:Out",
     "3917376:Out",
     "3934673:Out",
     "3975:Out",
@@ -30,6 +31,7 @@
     "4066211:Day-To-Day",
     "4066336:Out",
     "4066372:Day-To-Day",
+    "4066648:Day-To-Day",
     "4277813:Out",
     "4277961:Out",
     "4278562:Day-To-Day",
@@ -94,7 +96,7 @@
     "5106040:Out",
     "5106268:Out",
     "5107251:Out",
-    "5108024:Day-To-Day",
+    "5108024:Out",
     "5148538:Out",
     "5157066:Out",
     "5214637:Out",
@@ -454,10 +456,10 @@
       "team": "LAC",
       "tid": "12",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
-      "return_date": "2026-12-02"
+      "return_date": "2026-12-06"
     },
     "6580": {
       "last": "",
@@ -1273,13 +1275,25 @@
       "alerted": false,
       "comment": "Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
       "return_date": "2026-12-06"
+    },
+    "3913176": {
+      "last": "2026-12-02",
+      "name": "Brandon Ingram",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+      "return_date": "2026-12-06"
     }
   },
   "mine_cache": {
-    "t": 1796223656.6402223,
+    "t": 1796247041.2944982,
     "ids": [
       "2991139",
       "2991350",
+      "3133626",
       "3934719",
       "4066328",
       "4277847",
