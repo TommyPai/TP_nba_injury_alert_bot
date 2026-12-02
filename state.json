@@ -3,6 +3,7 @@
     "1966:Day-To-Day",
     "2490149:Out",
     "2528426:Day-To-Day",
+    "2530530:Out",
     "2595516:Out",
     "2990962:Out",
     "2991070:Out",
@@ -1215,7 +1216,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Barlow recorded 16 points (8-12 FG), nine rebounds, one assist, one block and two steals across 30 minutes during Tuesday's 103-97 win over the Grizzlies.",
+      "comment": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
       "return_date": "2026-12-04"
     },
     "5093267": {
@@ -1238,6 +1239,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
+      "return_date": "2026-12-07"
+    },
+    "2530530": {
+      "last": "2026-12-02",
+      "name": "T.J. McConnell",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
       "return_date": "2026-12-07"
     }
   },
@@ -1303,7 +1315,7 @@
     "4432171": "2026-12-02",
     "6430": "2026-12-02",
     "4592857": "2026-12-02",
-    "2530530": "2026-12-01",
+    "2530530": "2026-12-02",
     "4396993": "2026-12-02",
     "5157066": "2026-12-02",
     "4433076": "2026-12-02",
