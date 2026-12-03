@@ -8,7 +8,7 @@
     "2990962:Out",
     "2991070:Out",
     "2991230:Day-To-Day",
-    "3032976:Out",
+    "3032976:Day-To-Day",
     "3032979:Out",
     "3059318:Out",
     "3064440:Out",
@@ -1255,7 +1255,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jackson-Davis (illness) isn't listed on the injury report for Sunday's game against New York, Zulfi Sheikh of Sportsnet.ca reports.",
+      "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
       "return_date": "2026-12-07"
     },
     "3032976": {
@@ -1264,8 +1264,8 @@
       "team": "MIN",
       "tid": "16",
       "pos": "C",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
       "return_date": "2026-12-06"
     }
