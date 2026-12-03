@@ -3,7 +3,7 @@
     "1966:Out",
     "2490149:Out",
     "2528426:Out",
-    "2530530:Out",
+    "2530530:Day-To-Day",
     "2595516:Out",
     "2990962:Out",
     "2991070:Out",
@@ -36,6 +36,7 @@
     "4395625:Out",
     "4395724:Out",
     "4396818:Out",
+    "4396907:Day-To-Day",
     "4396993:Out",
     "4397114:Day-To-Day",
     "4431684:Out",
@@ -1157,8 +1158,8 @@
       "team": "IND",
       "tid": "11",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
       "return_date": "2026-12-07"
     },
@@ -1285,7 +1286,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796247041.2944982,
+    "t": 1796276734.9780426,
     "ids": [
       "2991139",
       "2991350",
@@ -1447,6 +1448,7 @@
     "4277847": "2026-12-03",
     "4592829": "2026-12-03",
     "4900671": "2026-12-03",
-    "3936099": "2026-12-03"
+    "3936099": "2026-12-03",
+    "4396907": "2026-12-03"
   }
 }
