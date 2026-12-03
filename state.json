@@ -69,7 +69,6 @@
     "4702134:Out",
     "4712863:Out",
     "4845367:Day-To-Day",
-    "4870562:Day-To-Day",
     "4871141:Out",
     "4873201:Out",
     "4900671:Day-To-Day",
@@ -955,7 +954,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
+      "comment": "Brown (hamstring) is out for Friday's game against Atlanta.",
       "return_date": "2026-12-08"
     },
     "3912848": {
@@ -966,7 +965,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
+      "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
       "return_date": "2026-12-08"
     },
     "3138160": {
@@ -1067,17 +1066,6 @@
       "alerted": false,
       "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
       "return_date": "2026-12-06"
-    },
-    "4870562": {
-      "last": "2026-12-02",
-      "name": "Dominick Barlow",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-      "return_date": "2026-12-04"
     },
     "5093267": {
       "last": "2026-12-02",
