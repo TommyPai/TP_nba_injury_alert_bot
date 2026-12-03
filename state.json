@@ -1,6 +1,5 @@
 {
   "seen": [
-    "1966:Day-To-Day",
     "2490149:Out",
     "2528426:Day-To-Day",
     "2530530:Day-To-Day",
@@ -10,7 +9,6 @@
     "2991230:Day-To-Day",
     "3032976:Day-To-Day",
     "3032979:Out",
-    "3059318:Day-To-Day",
     "3064440:Out",
     "3102531:Out",
     "3133602:Out",
@@ -958,7 +956,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
-      "return_date": "2026-12-04"
+      "return_date": "2026-12-08"
     },
     "3912848": {
       "last": "2026-11-25",
@@ -969,7 +967,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
-      "return_date": "2026-12-04"
+      "return_date": "2026-12-08"
     },
     "3138160": {
       "last": "2026-11-28",
@@ -1070,17 +1068,6 @@
       "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
       "return_date": "2026-12-06"
     },
-    "3059318": {
-      "last": "2026-12-02",
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-      "return_date": "2026-12-04"
-    },
     "4870562": {
       "last": "2026-12-02",
       "name": "Dominick Barlow",
@@ -1157,17 +1144,6 @@
       "alerted": true,
       "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
       "return_date": "2026-12-06"
-    },
-    "1966": {
-      "last": "2026-12-02",
-      "name": "LeBron James",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-      "return_date": "2026-12-04"
     },
     "3136195": {
       "last": "2026-12-02",
