@@ -15,6 +15,7 @@
     "3102531:Out",
     "3133602:Day-To-Day",
     "3133628:Out",
+    "3136195:Out",
     "3138160:Out",
     "3150844:Out",
     "3907387:Out",
@@ -1237,6 +1238,17 @@
       "alerted": false,
       "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
       "return_date": "2026-12-04"
+    },
+    "3136195": {
+      "last": "2026-12-02",
+      "name": "Karl-Anthony Towns",
+      "team": "NY",
+      "tid": "18",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
+      "return_date": "2026-12-06"
     }
   },
   "mine_cache": {
@@ -1396,6 +1408,7 @@
     "4437244": "2026-12-03",
     "3032976": "2026-12-03",
     "3913176": "2026-12-03",
-    "4066648": "2026-12-03"
+    "4066648": "2026-12-03",
+    "3136195": "2026-12-03"
   }
 }
