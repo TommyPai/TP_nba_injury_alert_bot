@@ -68,7 +68,6 @@
     "4701232:Out",
     "4702134:Out",
     "4712863:Out",
-    "4845367:Day-To-Day",
     "4871141:Out",
     "4873201:Out",
     "4900671:Day-To-Day",
@@ -1022,17 +1021,6 @@
       "alerted": true,
       "comment": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
       "return_date": "2026-12-03"
-    },
-    "4845367": {
-      "last": "2026-12-01",
-      "name": "Stephon Castle",
-      "team": "SA",
-      "tid": "24",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-      "return_date": "2026-12-04"
     },
     "4432107": {
       "last": "2026-12-01",
