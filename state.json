@@ -28,7 +28,7 @@
     "3975:Out",
     "3992:Day-To-Day",
     "4065654:Out",
-    "4066211:Day-To-Day",
+    "4066211:Out",
     "4066336:Out",
     "4066648:Day-To-Day",
     "4277813:Day-To-Day",
@@ -69,7 +69,6 @@
     "4683742:Day-To-Day",
     "4701232:Out",
     "4702134:Out",
-    "4706557:Out",
     "4712863:Out",
     "4845367:Day-To-Day",
     "4870562:Day-To-Day",
@@ -721,22 +720,10 @@
       "team": "POR",
       "tid": "22",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
-      "return_date": "2026-12-03"
-    },
-    "4706557": {
-      "last": "2026-11-11",
-      "name": "Chris Youngblood",
-      "team": "POR",
-      "tid": "22",
-      "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
-      "return_date": "2026-12-03",
-      "pre_alerted": true
+      "comment": "Williams (illness) is questionable for Thursday's game against the Jazz.",
+      "return_date": "2026-12-05"
     },
     "5217746": {
       "last": "2026-11-26",
