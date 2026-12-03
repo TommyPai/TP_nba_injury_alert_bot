@@ -79,7 +79,6 @@
     "4914336:Out",
     "4997537:Out",
     "5041935:Out",
-    "5044385:Day-To-Day",
     "5061575:Out",
     "5061603:Out",
     "5093267:Day-To-Day",
@@ -1028,17 +1027,6 @@
       "alerted": false,
       "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
       "return_date": "2027-01-13"
-    },
-    "5044385": {
-      "last": "2026-11-19",
-      "name": "Leonard Miller",
-      "team": "CHI",
-      "tid": "4",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
-      "return_date": "2026-12-03"
     },
     "3992": {
       "last": "2026-11-29",
