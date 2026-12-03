@@ -37,7 +37,6 @@
     "4396818:Out",
     "4396993:Out",
     "4397114:Day-To-Day",
-    "4397688:Day-To-Day",
     "4431785:Out",
     "4432107:Out",
     "4432158:Out",
@@ -51,13 +50,12 @@
     "4432848:Day-To-Day",
     "4432907:Out",
     "4433076:Out",
-    "4433134:Day-To-Day",
+    "4433134:Out",
     "4433255:Out",
     "4433621:Out",
     "4437244:Day-To-Day",
     "4578893:Out",
     "4592427:Out",
-    "4592479:Day-To-Day",
     "4592857:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
@@ -80,7 +78,6 @@
     "5041935:Out",
     "5044385:Day-To-Day",
     "5061575:Out",
-    "5061589:Day-To-Day",
     "5061603:Out",
     "5093267:Out",
     "5095151:Out",
@@ -964,17 +961,6 @@
       "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
       "return_date": "2026-12-06"
     },
-    "4397688": {
-      "last": "2026-11-29",
-      "name": "Trey Murphy III",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
-      "return_date": "2026-12-02"
-    },
     "4277813": {
       "last": "2026-11-29",
       "name": "Herbert Jones",
@@ -985,17 +971,6 @@
       "alerted": false,
       "comment": "Jones (knee) is out for Wednesday's game against the Lakers.",
       "return_date": "2026-12-07"
-    },
-    "5061589": {
-      "last": "2026-11-29",
-      "name": "Yves Missi",
-      "team": "NO",
-      "tid": "3",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
-      "return_date": "2026-12-02"
     },
     "3917376": {
       "last": "2026-11-25",
@@ -1249,6 +1224,17 @@
       "alerted": false,
       "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
       "return_date": "2026-12-06"
+    },
+    "4433134": {
+      "last": "2026-12-02",
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
+      "return_date": "2026-12-07"
     }
   },
   "mine_cache": {
