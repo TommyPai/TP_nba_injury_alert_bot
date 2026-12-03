@@ -93,7 +93,7 @@
     "5157066:Out",
     "5214637:Out",
     "5214640:Out",
-    "5217746:Day-To-Day",
+    "5217746:Out",
     "5258459:Out",
     "5279129:Out",
     "5279130:Out",
@@ -753,10 +753,10 @@
       "team": "POR",
       "tid": "22",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
-      "return_date": "2026-12-03"
+      "return_date": "2026-12-05"
     },
     "6606": {
       "last": "2026-11-26",
@@ -766,8 +766,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-      "return_date": "2026-12-03"
+      "comment": "Lillard (calf) is listed as out for Thursday's game against Utah.",
+      "return_date": "2026-12-05"
     },
     "4578893": {
       "last": "2026-11-05",
