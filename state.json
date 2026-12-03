@@ -13,7 +13,7 @@
     "3059318:Out",
     "3064440:Out",
     "3102531:Out",
-    "3133602:Day-To-Day",
+    "3133602:Out",
     "3133628:Out",
     "3136195:Out",
     "3138160:Out",
@@ -44,7 +44,7 @@
     "4432171:Out",
     "4432247:Out",
     "4432573:Out",
-    "4432811:Day-To-Day",
+    "4432811:Out",
     "4432816:Out",
     "4432823:Out",
     "4432907:Out",
@@ -866,10 +866,10 @@
       "team": "UTAH",
       "tid": "26",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
-      "return_date": "2026-12-03"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
+      "return_date": "2026-12-06"
     },
     "4066336": {
       "last": "2026-11-07",
@@ -1098,10 +1098,10 @@
       "team": "UTAH",
       "tid": "26",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
-      "return_date": "2026-12-03"
+      "return_date": "2026-12-06"
     },
     "3059318": {
       "last": "2026-12-02",
