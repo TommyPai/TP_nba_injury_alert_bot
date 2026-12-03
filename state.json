@@ -47,7 +47,6 @@
     "4432811:Day-To-Day",
     "4432816:Out",
     "4432823:Out",
-    "4432848:Day-To-Day",
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
@@ -1004,17 +1003,6 @@
       "alerted": false,
       "comment": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
       "return_date": "2026-12-04"
-    },
-    "4432848": {
-      "last": "2026-11-28",
-      "name": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Jaquez (ankle) won't play Monday against San Antonio.",
-      "return_date": "2026-12-02"
     },
     "2528426": {
       "last": "2026-11-29",
