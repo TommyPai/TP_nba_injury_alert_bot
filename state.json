@@ -52,7 +52,7 @@
     "4433134:Out",
     "4433255:Out",
     "4433621:Out",
-    "4437244:Day-To-Day",
+    "4437244:Out",
     "4578893:Out",
     "4592427:Out",
     "4592857:Day-To-Day",
@@ -1223,6 +1223,17 @@
       "alerted": false,
       "comment": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
       "return_date": "2026-12-07"
+    },
+    "4437244": {
+      "last": "2026-12-02",
+      "name": "Jalen Green",
+      "team": "PHX",
+      "tid": "21",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports.",
+      "return_date": "2026-12-06"
     }
   },
   "mine_cache": {
