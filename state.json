@@ -436,8 +436,8 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-      "return_date": "2026-12-06"
+      "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+      "return_date": "2026-12-10"
     },
     "6580": {
       "last": "",
@@ -819,7 +819,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
+      "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
       "return_date": "2026-12-13",
       "pre_alerted": true
     },
