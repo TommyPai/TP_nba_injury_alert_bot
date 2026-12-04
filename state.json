@@ -333,7 +333,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
+      "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
       "return_date": "2026-12-13"
     },
     "5258459": {
@@ -344,8 +344,9 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
-      "return_date": "2026-12-13"
+      "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+      "return_date": "2026-12-05",
+      "pre_alerted": true
     },
     "2990962": {
       "last": "2026-11-15",
