@@ -24,7 +24,6 @@
     "3917376:Out",
     "3934673:Out",
     "3975:Out",
-    "3992:Day-To-Day",
     "4065654:Out",
     "4066211:Out",
     "4066336:Out",
@@ -1010,17 +1009,6 @@
       "alerted": false,
       "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
       "return_date": "2027-01-13"
-    },
-    "3992": {
-      "last": "2026-11-29",
-      "name": "James Harden",
-      "team": "CLE",
-      "tid": "5",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
-      "return_date": "2026-12-03"
     },
     "4432107": {
       "last": "2026-12-01",
