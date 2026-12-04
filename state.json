@@ -55,7 +55,6 @@
     "4578893:Out",
     "4592427:Out",
     "4592829:Out",
-    "4592857:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
     "4601025:Day-To-Day",
@@ -921,17 +920,6 @@
       "alerted": false,
       "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
       "return_date": "2026-12-17"
-    },
-    "4592857": {
-      "last": "2026-11-29",
-      "name": "Isaiah Crawford",
-      "team": "HOU",
-      "tid": "10",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-      "return_date": "2026-12-06"
     },
     "4277813": {
       "last": "2026-11-29",
