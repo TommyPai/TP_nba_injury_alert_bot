@@ -44,7 +44,7 @@
     "4432171:Out",
     "4432247:Out",
     "4432573:Out",
-    "4432811:Out",
+    "4432811:Day-To-Day",
     "4432816:Out",
     "4432823:Out",
     "4432907:Out",
@@ -1039,8 +1039,8 @@
       "team": "UTAH",
       "tid": "26",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
       "return_date": "2026-12-06"
     },
@@ -1201,7 +1201,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796317524.033189,
+    "t": 1796363722.8552334,
     "ids": [
       "2991139",
       "2991350",
