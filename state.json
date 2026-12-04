@@ -55,7 +55,7 @@
     "4437244:Day-To-Day",
     "4578893:Out",
     "4592427:Out",
-    "4592829:Day-To-Day",
+    "4592829:Out",
     "4592857:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
@@ -1198,14 +1198,25 @@
       "comment": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
       "return_date": "2026-12-06",
       "pre_alerted": true
+    },
+    "4592829": {
+      "last": "2026-12-03",
+      "name": "Quenton Jackson",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
+      "return_date": "2027-02-26"
     }
   },
   "mine_cache": {
-    "t": 1796363722.8552334,
+    "t": 1796409930.6366436,
     "ids": [
+      "2581018",
       "2991139",
       "2991350",
-      "3133626",
       "3934719",
       "4066328",
       "4277847",
