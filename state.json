@@ -35,7 +35,7 @@
     "4396818:Out",
     "4396907:Day-To-Day",
     "4396993:Out",
-    "4397020:Out",
+    "4397020:Day-To-Day",
     "4397114:Day-To-Day",
     "4431684:Day-To-Day",
     "4431785:Out",
@@ -1190,8 +1190,8 @@
       "team": "ATL",
       "tid": "1",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
       "return_date": "2026-12-12"
     }
