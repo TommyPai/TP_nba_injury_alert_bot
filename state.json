@@ -91,7 +91,6 @@
     "5214637:Out",
     "5214640:Out",
     "5217746:Out",
-    "5258459:Out",
     "5279129:Out",
     "5279130:Out",
     "6430:Out",
@@ -328,18 +327,6 @@
       "alerted": false,
       "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
       "return_date": "2026-12-13"
-    },
-    "5258459": {
-      "last": "2026-11-10",
-      "name": "Ebuka Okorie",
-      "team": "DET",
-      "tid": "8",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
-      "return_date": "",
-      "pre_alerted": true
     },
     "2990962": {
       "last": "2026-11-15",
