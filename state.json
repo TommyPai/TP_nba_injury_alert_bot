@@ -35,7 +35,7 @@
     "4396818:Out",
     "4396907:Day-To-Day",
     "4396993:Out",
-    "4397020:Day-To-Day",
+    "4397020:Out",
     "4397114:Day-To-Day",
     "4431684:Day-To-Day",
     "4431785:Out",
@@ -1196,10 +1196,21 @@
       "alerted": false,
       "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
       "return_date": "2027-02-26"
+    },
+    "4397020": {
+      "last": "2026-12-03",
+      "name": "Luguentz Dort",
+      "team": "ATL",
+      "tid": "1",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+      "return_date": "2026-12-12"
     }
   },
   "mine_cache": {
-    "t": 1796409930.6366436,
+    "t": 1796435130.1850638,
     "ids": [
       "2581018",
       "2991139",
