@@ -88,7 +88,6 @@
     "5107251:Out",
     "5108024:Out",
     "5148538:Out",
-    "5157066:Out",
     "5214637:Out",
     "5214640:Out",
     "5217746:Out",
@@ -398,17 +397,6 @@
       "alerted": false,
       "comment": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
       "return_date": "2027-01-02"
-    },
-    "5157066": {
-      "last": "",
-      "name": "Johnny Furphy",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-      "return_date": "2026-12-13"
     },
     "4433076": {
       "last": "2026-10-22",
@@ -1198,9 +1186,8 @@
     }
   },
   "mine_cache": {
-    "t": 1796435130.1850638,
+    "t": 1796490930.283862,
     "ids": [
-      "2581018",
       "2991139",
       "2991350",
       "3934719",
@@ -1212,6 +1199,7 @@
       "4432166",
       "4433249",
       "4683021",
+      "4684806",
       "5105565",
       "5142718"
     ]
