@@ -13,7 +13,7 @@
     "3133602:Out",
     "3133628:Out",
     "3136195:Day-To-Day",
-    "3138160:Day-To-Day",
+    "3138160:Out",
     "3150844:Out",
     "3907387:Out",
     "3907497:Out",
@@ -39,7 +39,7 @@
     "4397114:Day-To-Day",
     "4431684:Day-To-Day",
     "4431785:Out",
-    "4432107:Day-To-Day",
+    "4432107:Out",
     "4432158:Out",
     "4432166:Out",
     "4432171:Out",
@@ -83,7 +83,6 @@
     "5105550:Out",
     "5105571:Out",
     "5105841:Suspension",
-    "5106040:Out",
     "5106268:Out",
     "5107251:Out",
     "5108024:Out",
@@ -270,18 +269,6 @@
       "alerted": false,
       "comment": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
       "return_date": "2026-12-10",
-      "pre_alerted": true
-    },
-    "5106040": {
-      "last": "2026-11-15",
-      "name": "Tobi Lawal",
-      "team": "DAL",
-      "tid": "6",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Lawal (groin) is questionable for Friday's game against San Antonio.",
-      "return_date": "2026-12-04",
       "pre_alerted": true
     },
     "4683688": {
@@ -971,10 +958,10 @@
       "team": "DAL",
       "tid": "6",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
-      "return_date": "2026-12-04"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
+      "return_date": "2026-12-14"
     },
     "2528426": {
       "last": "2026-11-29",
@@ -1004,10 +991,10 @@
       "team": "DAL",
       "tid": "6",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
-      "return_date": "2026-12-04"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
+      "return_date": "2026-12-14"
     },
     "4396993": {
       "last": "2026-12-02",
