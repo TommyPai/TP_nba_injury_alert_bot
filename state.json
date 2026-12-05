@@ -1,7 +1,7 @@
 {
   "seen": [
     "2490149:Out",
-    "2528426:Day-To-Day",
+    "2528426:Out",
     "2530530:Day-To-Day",
     "2595516:Out",
     "2990962:Out",
@@ -12,7 +12,6 @@
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
-    "3136195:Day-To-Day",
     "3138160:Out",
     "3150844:Out",
     "3907387:Out",
@@ -22,6 +21,7 @@
     "3913176:Day-To-Day",
     "3917376:Out",
     "3934673:Out",
+    "3934719:Day-To-Day",
     "3975:Out",
     "3995:Out",
     "4065654:Out",
@@ -95,7 +95,6 @@
     "6440:Out",
     "6450:Out",
     "6580:Out",
-    "6585:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -542,17 +541,6 @@
       "comment": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
       "return_date": "2026-12-21"
     },
-    "6585": {
-      "last": "2026-11-26",
-      "name": "Andre Drummond",
-      "team": "NY",
-      "tid": "18",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
-      "return_date": "2026-12-06"
-    },
     "4432823": {
       "last": "2026-11-21",
       "name": "Jaylin Williams",
@@ -932,10 +920,10 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
-      "return_date": "2026-12-06"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
+      "return_date": "2026-12-10"
     },
     "4702134": {
       "last": "2026-11-24",
@@ -1023,17 +1011,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-      "return_date": "2026-12-06"
-    },
-    "3136195": {
-      "last": "2026-12-02",
-      "name": "Karl-Anthony Towns",
-      "team": "NY",
-      "tid": "18",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
       "return_date": "2026-12-06"
     },
     "4437244": {
@@ -1306,6 +1283,7 @@
     "3995": "2026-12-05",
     "4683730": "2026-12-05",
     "4278129": "2026-12-05",
-    "4066328": "2026-12-05"
+    "4066328": "2026-12-05",
+    "3934719": "2026-12-05"
   }
 }
