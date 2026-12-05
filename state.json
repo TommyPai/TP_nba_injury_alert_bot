@@ -23,9 +23,8 @@
     "3917376:Out",
     "3934673:Out",
     "3975:Out",
-    "3995:Day-To-Day",
+    "3995:Out",
     "4065654:Out",
-    "4066211:Out",
     "4066336:Out",
     "4066648:Day-To-Day",
     "4277813:Day-To-Day",
@@ -678,17 +677,6 @@
       "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
       "return_date": "2027-02-03"
     },
-    "4066211": {
-      "last": "2026-11-28",
-      "name": "Robert Williams III",
-      "team": "POR",
-      "tid": "22",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
-      "return_date": ""
-    },
     "5217746": {
       "last": "2026-11-26",
       "name": "Yang Hansen",
@@ -1134,6 +1122,17 @@
       "alerted": true,
       "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
       "return_date": "2026-12-12"
+    },
+    "3995": {
+      "last": "2026-12-04",
+      "name": "Jrue Holiday",
+      "team": "POR",
+      "tid": "22",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+      "return_date": "2026-12-08"
     }
   },
   "mine_cache": {
