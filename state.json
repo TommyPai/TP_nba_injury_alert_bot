@@ -15,7 +15,6 @@
     "3150844:Out",
     "3907387:Out",
     "3907497:Out",
-    "3907498:Day-To-Day",
     "3912848:Out",
     "3913176:Day-To-Day",
     "3917376:Out",
@@ -1043,17 +1042,6 @@
       "alerted": true,
       "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
       "return_date": "2026-12-07"
-    },
-    "3907498": {
-      "last": "2026-12-01",
-      "name": "Matisse Thybulle",
-      "team": "LAL",
-      "tid": "13",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 1",
-      "return_date": "2026-12-06"
     },
     "3907497": {
       "last": "2026-11-12",
