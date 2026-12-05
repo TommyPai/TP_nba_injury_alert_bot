@@ -1,18 +1,16 @@
 {
   "seen": [
     "2490149:Out",
-    "2528426:Day-To-Day",
+    "2528426:Out",
     "2530530:Day-To-Day",
     "2595516:Out",
     "2990962:Out",
     "2991070:Out",
-    "3032976:Day-To-Day",
     "3032979:Out",
     "3064440:Out",
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
-    "3136195:Day-To-Day",
     "3138160:Out",
     "3150844:Out",
     "3907387:Out",
@@ -96,7 +94,6 @@
     "6440:Out",
     "6450:Out",
     "6580:Out",
-    "6585:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -518,7 +515,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
+      "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
       "return_date": "2026-12-10"
     },
     "3934673": {
@@ -922,8 +919,8 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
       "return_date": "2026-12-10"
     },
@@ -1048,17 +1045,6 @@
       "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
       "return_date": "2026-12-07"
     },
-    "3032976": {
-      "last": "2026-12-02",
-      "name": "Rudy Gobert",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
-      "return_date": "2026-12-06"
-    },
     "3907498": {
       "last": "2026-12-01",
       "name": "Matisse Thybulle",
@@ -1114,17 +1100,6 @@
       "alerted": false,
       "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
       "return_date": "2026-12-08"
-    },
-    "6585": {
-      "last": "2026-11-26",
-      "name": "Andre Drummond",
-      "team": "NY",
-      "tid": "18",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
-      "return_date": "2026-12-06"
     }
   },
   "mine_cache": {
