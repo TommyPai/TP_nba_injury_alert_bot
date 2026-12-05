@@ -31,7 +31,6 @@
     "4277813:Day-To-Day",
     "4277961:Out",
     "4395625:Out",
-    "4395724:Day-To-Day",
     "4396818:Out",
     "4396907:Day-To-Day",
     "4396993:Out",
@@ -50,7 +49,6 @@
     "4432823:Out",
     "4432907:Out",
     "4433076:Out",
-    "4433134:Day-To-Day",
     "4433255:Out",
     "4433621:Out",
     "4437244:Day-To-Day",
@@ -77,7 +75,6 @@
     "5041935:Out",
     "5061575:Out",
     "5061603:Out",
-    "5093267:Day-To-Day",
     "5095151:Out",
     "5101845:Out",
     "5105462:Out",
@@ -802,7 +799,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
+      "comment": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsn",
       "return_date": "2026-12-13"
     },
     "3133602": {
@@ -994,28 +991,6 @@
       "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
       "return_date": "2026-12-06"
     },
-    "5093267": {
-      "last": "2026-12-02",
-      "name": "Collin Murray-Boyles",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
-      "return_date": "2026-12-07"
-    },
-    "4395724": {
-      "last": "2026-12-02",
-      "name": "Immanuel Quickley",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-      "return_date": "2026-12-07"
-    },
     "2530530": {
       "last": "2026-12-02",
       "name": "T.J. McConnell",
@@ -1070,17 +1045,6 @@
       "alerted": true,
       "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
       "return_date": "2026-12-06"
-    },
-    "4433134": {
-      "last": "2026-12-02",
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-      "return_date": "2026-12-07"
     },
     "4437244": {
       "last": "2026-12-02",
