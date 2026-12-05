@@ -29,6 +29,7 @@
     "4066648:Day-To-Day",
     "4277813:Day-To-Day",
     "4277961:Out",
+    "4278129:Day-To-Day",
     "4395625:Out",
     "4396818:Out",
     "4396907:Day-To-Day",
@@ -976,7 +977,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
+      "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
       "return_date": "2026-12-16"
     },
     "2530530": {
@@ -1302,6 +1303,7 @@
     "4396907": "2026-12-05",
     "4397020": "2026-12-05",
     "3995": "2026-12-05",
-    "4683730": "2026-12-05"
+    "4683730": "2026-12-05",
+    "4278129": "2026-12-05"
   }
 }
