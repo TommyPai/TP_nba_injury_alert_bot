@@ -4,7 +4,7 @@
     "2528426:Out",
     "2530530:Day-To-Day",
     "2595516:Out",
-    "2596112:Out",
+    "2596112:Day-To-Day",
     "2990962:Out",
     "2991070:Out",
     "3032979:Out",
@@ -321,7 +321,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
-      "return_date": "2026-12-13",
+      "return_date": "2026-12-10",
       "pre_alerted": true
     },
     "2990962": {
@@ -1075,19 +1075,20 @@
       "team": "DET",
       "tid": "8",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
       "return_date": "2026-12-13"
     }
   },
   "mine_cache": {
-    "t": 1796513128.385801,
+    "t": 1796570131.2437172,
     "ids": [
       "2991139",
       "2991350",
       "3934719",
       "4066328",
+      "4066757",
       "4277847",
       "4278053",
       "4395628",
@@ -1095,7 +1096,6 @@
       "4432166",
       "4433249",
       "4683021",
-      "4684806",
       "5105565",
       "5142718"
     ]
