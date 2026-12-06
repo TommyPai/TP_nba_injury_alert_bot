@@ -66,7 +66,7 @@
     "4997537:Out",
     "4997538:Day-To-Day",
     "5041935:Out",
-    "5041951:Day-To-Day",
+    "5041951:Out",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -1040,9 +1040,9 @@
       "team": "CLE",
       "tid": "5",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
       "return_date": "2026-12-10"
     },
     "5157066": {
