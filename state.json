@@ -23,7 +23,6 @@
     "3975:Out",
     "3995:Day-To-Day",
     "4065654:Out",
-    "4066328:Day-To-Day",
     "4066336:Out",
     "4277961:Out",
     "4278129:Out",
@@ -68,7 +67,7 @@
     "4997537:Out",
     "4997538:Day-To-Day",
     "5041935:Out",
-    "5041951:Day-To-Day",
+    "5041951:Out",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -1045,6 +1044,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+      "return_date": "2026-12-10"
+    },
+    "5041951": {
+      "last": "2026-12-04",
+      "name": "Meleek Thomas",
+      "team": "CLE",
+      "tid": "5",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
       "return_date": "2026-12-10"
     }
   },
