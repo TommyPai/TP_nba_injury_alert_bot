@@ -35,7 +35,7 @@
     "4396993:Out",
     "4397020:Day-To-Day",
     "4431671:Day-To-Day",
-    "4431684:Day-To-Day",
+    "4431684:Out",
     "4431785:Out",
     "4432107:Day-To-Day",
     "4432158:Out",
@@ -86,7 +86,6 @@
     "5148538:Out",
     "5175643:Day-To-Day",
     "5214637:Out",
-    "5214640:Out",
     "5217746:Out",
     "5279129:Out",
     "5279130:Out",
@@ -778,8 +777,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsn",
-      "return_date": "2026-12-13",
+      "comment": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+      "return_date": "2026-12-07",
       "pre_alerted": true
     },
     "3133602": {
@@ -993,17 +992,6 @@
       "comment": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
       "return_date": "2026-12-07"
     },
-    "5214640": {
-      "last": "2026-11-26",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-      "return_date": ""
-    },
     "4437244": {
       "last": "2026-12-02",
       "name": "Jalen Green",
@@ -1021,10 +1009,10 @@
       "team": "TOR",
       "tid": "28",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-      "return_date": "2026-12-07"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+      "return_date": "2026-12-10"
     },
     "3907497": {
       "last": "2026-11-12",
@@ -1095,7 +1083,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796570131.2437172,
+    "t": 1796592034.2385767,
     "ids": [
       "2991139",
       "2991350",
