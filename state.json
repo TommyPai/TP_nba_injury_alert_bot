@@ -34,7 +34,6 @@
     "4396907:Day-To-Day",
     "4396993:Out",
     "4397020:Day-To-Day",
-    "4397114:Day-To-Day",
     "4431684:Day-To-Day",
     "4431785:Out",
     "4432107:Out",
@@ -791,7 +790,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
-      "return_date": "2026-12-06"
+      "return_date": "2026-12-10"
     },
     "4066336": {
       "last": "2026-11-07",
@@ -1001,7 +1000,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+      "comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
       "return_date": "2026-12-06"
     },
     "3913176": {
