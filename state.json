@@ -4,6 +4,7 @@
     "2528426:Out",
     "2530530:Day-To-Day",
     "2595516:Out",
+    "2596112:Out",
     "2990962:Out",
     "2991070:Out",
     "3032979:Out",
@@ -1066,6 +1067,17 @@
       "alerted": false,
       "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
       "return_date": "2026-12-08"
+    },
+    "2596112": {
+      "last": "2026-12-03",
+      "name": "Javonte Green",
+      "team": "DET",
+      "tid": "8",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+      "return_date": "2026-12-13"
     }
   },
   "mine_cache": {
