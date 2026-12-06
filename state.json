@@ -2,7 +2,6 @@
   "seen": [
     "2490149:Out",
     "2528426:Out",
-    "2530530:Day-To-Day",
     "2595516:Out",
     "2596112:Day-To-Day",
     "2990962:Out",
@@ -31,7 +30,6 @@
     "4278562:Day-To-Day",
     "4395625:Out",
     "4396818:Out",
-    "4396993:Out",
     "4397020:Day-To-Day",
     "4431671:Day-To-Day",
     "4431684:Out",
@@ -938,17 +936,6 @@
       "comment": "Sasser (leg) won't play Friday against the Spurs.",
       "return_date": "2026-12-10"
     },
-    "4396993": {
-      "last": "2026-12-02",
-      "name": "Tyrese Haliburton",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-      "return_date": "2026-12-07"
-    },
     "4432811": {
       "last": "2026-11-29",
       "name": "Josh Green",
@@ -959,17 +946,6 @@
       "alerted": false,
       "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
       "return_date": "2026-12-16"
-    },
-    "2530530": {
-      "last": "2026-12-02",
-      "name": "T.J. McConnell",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-      "return_date": "2026-12-07"
     },
     "4683634": {
       "last": "2026-12-01",
