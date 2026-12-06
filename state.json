@@ -16,7 +16,6 @@
     "3907387:Out",
     "3907497:Out",
     "3912848:Out",
-    "3913176:Day-To-Day",
     "3917376:Out",
     "3934673:Out",
     "3934719:Day-To-Day",
@@ -25,13 +24,11 @@
     "4065654:Out",
     "4066328:Day-To-Day",
     "4066336:Out",
-    "4066648:Day-To-Day",
     "4277813:Day-To-Day",
     "4277961:Out",
     "4278129:Day-To-Day",
     "4395625:Out",
     "4396818:Out",
-    "4396907:Day-To-Day",
     "4396993:Out",
     "4397020:Day-To-Day",
     "4431684:Day-To-Day",
@@ -1003,17 +1000,6 @@
       "comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
       "return_date": "2026-12-06"
     },
-    "3913176": {
-      "last": "2026-12-02",
-      "name": "Brandon Ingram",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-      "return_date": "2026-12-06"
-    },
     "4437244": {
       "last": "2026-12-02",
       "name": "Jalen Green",
@@ -1023,17 +1009,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
-      "return_date": "2026-12-06"
-    },
-    "4066648": {
-      "last": "2026-12-02",
-      "name": "Rui Hachimura",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
       "return_date": "2026-12-06"
     },
     "4431684": {
