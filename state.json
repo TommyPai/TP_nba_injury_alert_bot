@@ -27,9 +27,10 @@
     "4278129:Out",
     "4278562:Day-To-Day",
     "4395625:Out",
+    "4395651:Day-To-Day",
     "4396818:Out",
     "4397020:Day-To-Day",
-    "4431671:Day-To-Day",
+    "4431671:Out",
     "4431684:Out",
     "4431785:Out",
     "4432107:Day-To-Day",
@@ -1053,9 +1054,20 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
+      "comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
       "return_date": "2026-12-10",
       "pre_alerted": true
+    },
+    "4431671": {
+      "last": "2026-12-03",
+      "name": "Jaden McDaniels",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
+      "return_date": "2026-12-10"
     }
   },
   "mine_cache": {
@@ -1234,6 +1246,7 @@
     "4431671": "2026-12-06",
     "5041951": "2026-12-06",
     "5175643": "2026-12-06",
-    "4997538": "2026-12-06"
+    "4997538": "2026-12-06",
+    "4395651": "2026-12-06"
   }
 }
