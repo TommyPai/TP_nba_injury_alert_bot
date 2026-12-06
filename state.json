@@ -27,7 +27,7 @@
     "4066336:Out",
     "4277813:Day-To-Day",
     "4277961:Out",
-    "4278129:Day-To-Day",
+    "4278129:Out",
     "4278562:Day-To-Day",
     "4395625:Out",
     "4396818:Out",
@@ -1079,6 +1079,17 @@
       "alerted": true,
       "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
       "return_date": "2026-12-13"
+    },
+    "4278129": {
+      "last": "2026-12-04",
+      "name": "Deandre Ayton",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+      "return_date": "2026-12-10"
     }
   },
   "mine_cache": {
