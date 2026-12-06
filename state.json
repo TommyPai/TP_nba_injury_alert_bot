@@ -7,7 +7,6 @@
     "2990962:Out",
     "2991070:Out",
     "3032977:Day-To-Day",
-    "3032979:Out",
     "3064440:Out",
     "3102531:Out",
     "3133602:Out",
@@ -67,7 +66,7 @@
     "4997537:Out",
     "4997538:Day-To-Day",
     "5041935:Out",
-    "5041951:Out",
+    "5041951:Day-To-Day",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -80,6 +79,7 @@
     "5107251:Out",
     "5108024:Out",
     "5148538:Out",
+    "5157066:Out",
     "5175643:Day-To-Day",
     "5214637:Out",
     "5217746:Out",
@@ -192,18 +192,6 @@
       "alerted": false,
       "comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
       "return_date": "2027-01-27"
-    },
-    "3032979": {
-      "last": "2026-11-05",
-      "name": "Dennis Schroder",
-      "team": "CHA",
-      "tid": "30",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-      "return_date": "2026-12-12",
-      "pre_alerted": true
     },
     "5061575": {
       "last": "2026-11-05",
@@ -1052,10 +1040,22 @@
       "team": "CLE",
       "tid": "5",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
       "return_date": "2026-12-10"
+    },
+    "5157066": {
+      "last": "",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
+      "return_date": "2026-12-10",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
@@ -1123,7 +1123,7 @@
     "4592857": "2026-12-06",
     "2530530": "2026-12-06",
     "4396993": "2026-12-06",
-    "5157066": "2026-12-05",
+    "5157066": "2026-12-06",
     "4433076": "2026-12-06",
     "5108024": "2026-12-06",
     "6580": "2026-12-06",
