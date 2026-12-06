@@ -83,6 +83,7 @@
     "5107251:Out",
     "5108024:Out",
     "5148538:Out",
+    "5175643:Day-To-Day",
     "5214637:Out",
     "5214640:Out",
     "5217746:Out",
@@ -180,8 +181,8 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
-      "return_date": "2026-12-07"
+      "comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+      "return_date": "2026-12-10"
     },
     "5279130": {
       "last": "2026-11-21",
@@ -1266,6 +1267,7 @@
     "4433192": "2026-12-06",
     "2596112": "2026-12-06",
     "4431671": "2026-12-06",
-    "5041951": "2026-12-06"
+    "5041951": "2026-12-06",
+    "5175643": "2026-12-06"
   }
 }
