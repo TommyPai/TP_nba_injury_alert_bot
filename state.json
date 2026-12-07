@@ -30,7 +30,7 @@
     "4395625:Out",
     "4395651:Day-To-Day",
     "4396818:Out",
-    "4397020:Day-To-Day",
+    "4397020:Out",
     "4431671:Day-To-Day",
     "4431684:Out",
     "4431785:Out",
@@ -987,10 +987,10 @@
       "team": "ATL",
       "tid": "1",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-      "return_date": "2026-12-12"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+      "return_date": "2026-12-17"
     },
     "3995": {
       "last": "2026-12-04",
@@ -1083,15 +1083,15 @@
     }
   },
   "mine_cache": {
-    "t": 1796613925.2488365,
+    "t": 1796660129.7926235,
     "ids": [
       "2991139",
       "2991350",
       "3934719",
       "4066328",
-      "4066757",
       "4277847",
       "4278053",
+      "4395626",
       "4395628",
       "4431767",
       "4432166",
