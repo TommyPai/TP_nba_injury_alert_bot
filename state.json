@@ -30,7 +30,6 @@
     "4278129:Day-To-Day",
     "4278562:Day-To-Day",
     "4395625:Out",
-    "4395651:Day-To-Day",
     "4396818:Out",
     "4397020:Out",
     "4431671:Day-To-Day",
@@ -1113,7 +1112,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+      "comment": "Giddey (hamstring) is questionable for Monday's game against the Nets.",
       "return_date": "2026-12-10"
     }
   },
