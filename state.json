@@ -24,6 +24,7 @@
     "3975:Out",
     "3995:Day-To-Day",
     "4065654:Out",
+    "4065733:Day-To-Day",
     "4066336:Out",
     "4277961:Out",
     "4278129:Day-To-Day",
@@ -62,6 +63,7 @@
     "4702134:Out",
     "4712863:Out",
     "4871141:Out",
+    "4871145:Day-To-Day",
     "4873201:Out",
     "4897943:Day-To-Day",
     "4914336:Out",
@@ -422,7 +424,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Pippen (back) is out for Wednesday's game against the Clippers.",
-      "return_date": "2026-12-12",
+      "return_date": "2026-12-08",
       "pre_alerted": true
     },
     "5041935": {
@@ -445,7 +447,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-      "return_date": "2026-12-12",
+      "return_date": "2026-12-08",
       "pre_alerted": true
     },
     "5105550": {
@@ -763,8 +765,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Barrett is listed as doubtful for Monday's game against the Hornets.",
-      "return_date": "2026-12-07",
+      "comment": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+      "return_date": "2026-12-10",
       "pre_alerted": true
     },
     "3133602": {
@@ -1099,7 +1101,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Antetokounmpo (toe) is listed as doubtful for Monday's game against the Pacers.",
+      "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
       "return_date": "2026-12-10"
     }
   },
@@ -1136,7 +1138,7 @@
     "5061575": "2026-12-07",
     "5044385": "2026-12-03",
     "2595516": "2026-12-07",
-    "4871145": "2026-12-01",
+    "4871145": "2026-12-07",
     "5095151": "2026-12-07",
     "5106268": "2026-12-07",
     "4432158": "2026-12-07",
@@ -1283,6 +1285,7 @@
     "4395651": "2026-12-07",
     "3945274": "2026-12-07",
     "3134903": "2026-12-07",
-    "4897943": "2026-12-07"
+    "4897943": "2026-12-07",
+    "4065733": "2026-12-07"
   }
 }
