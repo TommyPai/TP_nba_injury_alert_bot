@@ -30,7 +30,7 @@
     "4395651:Day-To-Day",
     "4396818:Out",
     "4397020:Day-To-Day",
-    "4431671:Out",
+    "4431671:Day-To-Day",
     "4431684:Out",
     "4431785:Out",
     "4432107:Day-To-Day",
@@ -67,7 +67,7 @@
     "4997537:Out",
     "4997538:Day-To-Day",
     "5041935:Out",
-    "5041951:Out",
+    "5041951:Day-To-Day",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -93,9 +93,7 @@
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
-  "fix_offers": {
-    "3934719": "2026-12-06T21:30:50.179980+00:00"
-  },
+  "fix_offers": {},
   "ellis_drop_done": true,
   "stream_chain": {
     "2026-11-09": "Jaylen Wells",
@@ -1043,8 +1041,8 @@
       "team": "CLE",
       "tid": "5",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
       "return_date": "2026-12-10"
     },
@@ -1066,8 +1064,8 @@
       "team": "MIN",
       "tid": "16",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
       "return_date": "2026-12-10"
     }
