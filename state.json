@@ -21,7 +21,6 @@
     "3934673:Out",
     "3934719:Day-To-Day",
     "3936299:Day-To-Day",
-    "3975:Out",
     "3995:Day-To-Day",
     "4065654:Out",
     "4065733:Day-To-Day",
@@ -323,18 +322,6 @@
       "alerted": false,
       "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
       "return_date": "2026-12-26"
-    },
-    "3975": {
-      "last": "2026-11-12",
-      "name": "Stephen Curry",
-      "team": "GS",
-      "tid": "9",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-      "return_date": "2026-12-07",
-      "pre_alerted": true
     },
     "3102531": {
       "last": "",
@@ -1112,7 +1099,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Giddey (hamstring) is questionable for Monday's game against the Nets.",
+      "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
       "return_date": "2026-12-10"
     }
   },
