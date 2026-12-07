@@ -54,10 +54,9 @@
     "4594268:Out",
     "4601025:Day-To-Day",
     "4606840:Out",
-    "4683634:Day-To-Day",
+    "4683634:Out",
     "4683688:Out",
     "4683692:Out",
-    "4683730:Day-To-Day",
     "4683742:Day-To-Day",
     "4701232:Out",
     "4702134:Out",
@@ -67,7 +66,7 @@
     "4897943:Day-To-Day",
     "4914336:Out",
     "4997537:Out",
-    "4997538:Day-To-Day",
+    "4997538:Out",
     "5041935:Out",
     "5041951:Day-To-Day",
     "5061575:Out",
@@ -943,10 +942,10 @@
       "team": "NO",
       "tid": "3",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
-      "return_date": "2026-12-07"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+      "return_date": "2026-12-10"
     },
     "4431684": {
       "last": "2026-12-02",
@@ -1080,6 +1079,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+      "return_date": "2026-12-10"
+    },
+    "4997538": {
+      "last": "2026-12-01",
+      "name": "Karlo Matkovic",
+      "team": "NO",
+      "tid": "3",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
       "return_date": "2026-12-10"
     }
   },
