@@ -11,6 +11,7 @@
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
+    "3134903:Out",
     "3138160:Out",
     "3150844:Out",
     "3907387:Out",
@@ -1068,6 +1069,17 @@
       "alerted": true,
       "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
       "return_date": "2026-12-10"
+    },
+    "3134903": {
+      "last": "2026-12-02",
+      "name": "Gary Payton II",
+      "team": "GS",
+      "tid": "9",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Payton accumulated two points (1-2 FG, 0-1 3Pt), three steals, one rebound and one assist in 24 minutes during Thursday's 126-98 loss to the Grizzlies.",
+      "return_date": "2026-12-10"
     }
   },
   "mine_cache": {
@@ -1248,6 +1260,7 @@
     "5175643": "2026-12-07",
     "4997538": "2026-12-07",
     "4395651": "2026-12-07",
-    "3945274": "2026-12-07"
+    "3945274": "2026-12-07",
+    "3134903": "2026-12-07"
   }
 }
