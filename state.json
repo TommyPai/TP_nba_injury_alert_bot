@@ -66,6 +66,7 @@
     "4871145:Day-To-Day",
     "4873201:Out",
     "4897943:Day-To-Day",
+    "4903027:Day-To-Day",
     "4914336:Out",
     "4997537:Out",
     "4997538:Out",
@@ -423,7 +424,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Pippen (back) is out for Wednesday's game against the Clippers.",
+      "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
       "return_date": "2026-12-08",
       "pre_alerted": true
     },
@@ -446,7 +447,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
+      "comment": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
       "return_date": "2026-12-08",
       "pre_alerted": true
     },
@@ -1286,6 +1287,7 @@
     "3945274": "2026-12-07",
     "3134903": "2026-12-07",
     "4897943": "2026-12-07",
-    "4065733": "2026-12-07"
+    "4065733": "2026-12-07",
+    "4903027": "2026-12-07"
   }
 }
