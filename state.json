@@ -6,7 +6,7 @@
     "2596112:Day-To-Day",
     "2990962:Out",
     "2991070:Out",
-    "3032977:Day-To-Day",
+    "3032977:Out",
     "3064440:Out",
     "3102531:Out",
     "3133602:Out",
@@ -727,7 +727,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
+      "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
       "return_date": "2026-12-13",
       "pre_alerted": true
     },
@@ -1090,10 +1090,21 @@
       "alerted": false,
       "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
       "return_date": "2026-12-10"
+    },
+    "3032977": {
+      "last": "2026-12-04",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "tid": "14",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Antetokounmpo (toe) is listed as doubtful for Monday's game against the Pacers.",
+      "return_date": "2026-12-10"
     }
   },
   "mine_cache": {
-    "t": 1796660129.7926235,
+    "t": 1796685031.6183083,
     "ids": [
       "2991139",
       "2991350",
