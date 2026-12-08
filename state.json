@@ -23,7 +23,7 @@
     "3936299:Day-To-Day",
     "3995:Day-To-Day",
     "4065654:Out",
-    "4065733:Day-To-Day",
+    "4065733:Out",
     "4066336:Out",
     "4277961:Out",
     "4278129:Day-To-Day",
@@ -1114,6 +1114,17 @@
       "alerted": true,
       "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
       "return_date": "2026-12-10"
+    },
+    "4065733": {
+      "last": "2026-12-06",
+      "name": "Ty Jerome",
+      "team": "MEM",
+      "tid": "29",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+      "return_date": "2026-12-11"
     }
   },
   "mine_cache": {
