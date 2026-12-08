@@ -53,7 +53,7 @@
     "4593803:Out",
     "4594268:Out",
     "4606840:Out",
-    "4683634:Out",
+    "4683634:Day-To-Day",
     "4683688:Out",
     "4683692:Out",
     "4683742:Day-To-Day",
@@ -67,7 +67,7 @@
     "4903027:Day-To-Day",
     "4914336:Out",
     "4997537:Out",
-    "4997538:Out",
+    "4997538:Day-To-Day",
     "5041935:Out",
     "5041951:Day-To-Day",
     "5061575:Out",
@@ -932,8 +932,8 @@
       "team": "NO",
       "tid": "3",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
       "return_date": "2026-12-10"
     },
@@ -1077,8 +1077,8 @@
       "team": "NO",
       "tid": "3",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
       "return_date": "2026-12-10"
     },
@@ -1117,7 +1117,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796713248.1724946,
+    "t": 1796743523.7395287,
     "ids": [
       "2991139",
       "2991350",
