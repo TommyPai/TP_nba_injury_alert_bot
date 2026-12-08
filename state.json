@@ -8,6 +8,7 @@
     "2991070:Out",
     "3032977:Day-To-Day",
     "3064440:Out",
+    "3064560:Out",
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
@@ -1125,6 +1126,17 @@
       "alerted": false,
       "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
       "return_date": "2026-12-11"
+    },
+    "3064560": {
+      "last": "2026-12-05",
+      "name": "Luke Kornet",
+      "team": "SA",
+      "tid": "24",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+      "return_date": "2026-12-13"
     }
   },
   "mine_cache": {
@@ -1307,6 +1319,7 @@
     "4897943": "2026-12-08",
     "4065733": "2026-12-08",
     "4903027": "2026-12-08",
-    "6475": "2026-12-08"
+    "6475": "2026-12-08",
+    "3064560": "2026-12-08"
   }
 }
