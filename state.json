@@ -30,7 +30,6 @@
     "4278562:Day-To-Day",
     "4395625:Out",
     "4396818:Out",
-    "4396993:Out",
     "4397020:Out",
     "4431671:Day-To-Day",
     "4431684:Out",
@@ -1103,17 +1102,6 @@
       "alerted": false,
       "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
       "return_date": "2026-12-10"
-    },
-    "4396993": {
-      "last": "2026-12-02",
-      "name": "Tyrese Haliburton",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Haliburton went to the locker room during the second quarter of Monday's game against the Heat due to an apparent right hand injury, Alex Golden of SI.com reports.",
-      "return_date": "2026-12-07"
     }
   },
   "mine_cache": {
