@@ -12,7 +12,6 @@
     "3133602:Out",
     "3133628:Out",
     "3134903:Day-To-Day",
-    "3138160:Out",
     "3150844:Out",
     "3907387:Out",
     "3912848:Out",
@@ -35,7 +34,6 @@
     "4397020:Out",
     "4431671:Day-To-Day",
     "4431684:Out",
-    "4432107:Day-To-Day",
     "4432158:Out",
     "4432166:Out",
     "4432171:Out",
@@ -65,6 +63,7 @@
     "4871141:Out",
     "4871145:Day-To-Day",
     "4873201:Out",
+    "4896372:Day-To-Day",
     "4897943:Day-To-Day",
     "4914336:Out",
     "4997537:Out",
@@ -853,17 +852,6 @@
       "return_date": "2026-12-10",
       "pre_alerted": true
     },
-    "3138160": {
-      "last": "2026-11-28",
-      "name": "Caleb Martin",
-      "team": "DAL",
-      "tid": "6",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
-      "return_date": "2026-12-10"
-    },
     "2528426": {
       "last": "2026-11-29",
       "name": "Jordan Clarkson",
@@ -885,17 +873,6 @@
       "alerted": false,
       "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
       "return_date": "2027-01-13"
-    },
-    "4432107": {
-      "last": "2026-12-01",
-      "name": "Marcus Sasser",
-      "team": "DAL",
-      "tid": "6",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Sasser (leg) won't play Friday against the Spurs.",
-      "return_date": "2026-12-10"
     },
     "4432811": {
       "last": "2026-11-29",
@@ -971,7 +948,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+      "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
       "return_date": "2026-12-13"
     },
     "3934719": {
@@ -1295,6 +1272,7 @@
     "4395723": "2026-12-09",
     "4701233": "2026-12-09",
     "4278078": "2026-12-09",
-    "5105637": "2026-12-09"
+    "5105637": "2026-12-09",
+    "4896372": "2026-12-09"
   }
 }
