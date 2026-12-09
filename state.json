@@ -36,7 +36,6 @@
     "4397020:Out",
     "4431671:Day-To-Day",
     "4431684:Out",
-    "4431785:Out",
     "4432107:Day-To-Day",
     "4432158:Out",
     "4432166:Out",
@@ -67,7 +66,6 @@
     "4871145:Day-To-Day",
     "4873201:Out",
     "4897943:Day-To-Day",
-    "4903027:Day-To-Day",
     "4914336:Out",
     "4997537:Out",
     "4997538:Day-To-Day",
@@ -406,18 +404,6 @@
       "alerted": false,
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
       "return_date": "2027-03-02"
-    },
-    "4431785": {
-      "last": "2026-10-30",
-      "name": "Scotty Pippen Jr.",
-      "team": "MEM",
-      "tid": "29",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-      "return_date": "",
-      "pre_alerted": true
     },
     "5041935": {
       "last": "2026-11-20",
