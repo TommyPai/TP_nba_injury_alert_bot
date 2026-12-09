@@ -300,7 +300,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
-      "return_date": "2026-12-10",
+      "return_date": "2026-12-13",
       "pre_alerted": true
     },
     "2990962": {
@@ -1102,7 +1102,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Porter accumulated two points (1-2 FG), three assists, two steals and one rebound in 14 minutes during Monday's 126-115 win over Chicago.",
+      "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
       "return_date": "2026-12-12"
     }
   },
