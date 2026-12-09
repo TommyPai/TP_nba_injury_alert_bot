@@ -79,6 +79,7 @@
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
+    "5105637:Day-To-Day",
     "5105841:Suspension",
     "5106268:Out",
     "5107251:Out",
@@ -289,7 +290,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-      "return_date": "2026-12-10",
+      "return_date": "2026-12-13",
       "pre_alerted": true
     },
     "4432166": {
@@ -836,7 +837,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Ky Carlin of USA Today reports.",
+      "comment": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
       "return_date": "2026-12-12",
       "pre_alerted": true
     },
@@ -1293,6 +1294,7 @@
     "5037871": "2026-12-09",
     "4395723": "2026-12-09",
     "4701233": "2026-12-09",
-    "4278078": "2026-12-09"
+    "4278078": "2026-12-09",
+    "5105637": "2026-12-09"
   }
 }
