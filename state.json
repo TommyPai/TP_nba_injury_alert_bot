@@ -59,6 +59,7 @@
     "4683692:Out",
     "4683742:Day-To-Day",
     "4701232:Out",
+    "4701233:Out",
     "4702134:Out",
     "4712863:Out",
     "4871141:Out",
@@ -239,7 +240,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
+      "comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
       "return_date": "2026-12-10",
       "pre_alerted": true
     },
@@ -1104,6 +1105,17 @@
       "alerted": true,
       "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
       "return_date": "2026-12-11"
+    },
+    "4701233": {
+      "last": "2026-12-06",
+      "name": "Craig Porter Jr.",
+      "team": "CLE",
+      "tid": "5",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Porter accumulated two points (1-2 FG), three assists, two steals and one rebound in 14 minutes during Monday's 126-115 win over Chicago.",
+      "return_date": "2026-12-12"
     }
   },
   "mine_cache": {
@@ -1279,6 +1291,7 @@
     "3064560": "2026-12-09",
     "4066457": "2026-12-09",
     "5037871": "2026-12-09",
-    "4395723": "2026-12-09"
+    "4395723": "2026-12-09",
+    "4701233": "2026-12-09"
   }
 }
