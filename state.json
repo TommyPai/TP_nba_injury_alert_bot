@@ -2,7 +2,6 @@
   "seen": [
     "2490149:Out",
     "2528426:Out",
-    "2595516:Out",
     "2596112:Day-To-Day",
     "2990962:Out",
     "2991070:Out",
@@ -207,18 +206,6 @@
       "alerted": false,
       "comment": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
       "return_date": "2026-12-16",
-      "pre_alerted": true
-    },
-    "2595516": {
-      "last": "2026-11-21",
-      "name": "Norman Powell",
-      "team": "CHI",
-      "tid": "4",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Powell (hamstring) was a full participant in Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
-      "return_date": "",
       "pre_alerted": true
     },
     "5095151": {
@@ -1133,7 +1120,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796774450.2502759,
+    "t": 1796845229.5721054,
     "ids": [
       "2991139",
       "2991350",
@@ -1146,7 +1133,7 @@
       "4432166",
       "4433249",
       "4683021",
-      "4781746",
+      "4869780",
       "5105565",
       "5142718"
     ]
