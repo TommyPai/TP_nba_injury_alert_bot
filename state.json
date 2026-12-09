@@ -8,7 +8,7 @@
     "2991070:Out",
     "3032977:Day-To-Day",
     "3064440:Out",
-    "3064560:Out",
+    "3064560:Day-To-Day",
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
@@ -1126,8 +1126,8 @@
       "team": "SA",
       "tid": "24",
       "pos": "C",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
       "return_date": "2026-12-11"
     }
