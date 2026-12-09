@@ -8,7 +8,7 @@
     "2991070:Out",
     "3032977:Day-To-Day",
     "3064440:Out",
-    "3064560:Day-To-Day",
+    "3064560:Out",
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
@@ -25,7 +25,7 @@
     "3945274:Day-To-Day",
     "3995:Day-To-Day",
     "4065654:Out",
-    "4065733:Out",
+    "4065733:Day-To-Day",
     "4066336:Out",
     "4066457:Day-To-Day",
     "4277961:Out",
@@ -427,7 +427,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
-      "return_date": "2026-12-11",
+      "return_date": "2026-12-12",
       "pre_alerted": true
     },
     "5105550": {
@@ -1115,8 +1115,8 @@
       "team": "MEM",
       "tid": "29",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
       "return_date": "2026-12-11"
     },
@@ -1126,8 +1126,8 @@
       "team": "SA",
       "tid": "24",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
       "return_date": "2026-12-11"
     }
