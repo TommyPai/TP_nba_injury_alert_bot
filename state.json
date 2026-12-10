@@ -16,7 +16,6 @@
     "3442:Day-To-Day",
     "3907387:Out",
     "3912848:Out",
-    "3913174:Day-To-Day",
     "3917376:Out",
     "3934673:Out",
     "3934719:Day-To-Day",
@@ -299,7 +298,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
+      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
       "return_date": "2026-12-27",
       "pre_alerted": true
     },
@@ -312,7 +311,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
-      "return_date": "2026-12-26"
+      "return_date": "2026-12-27"
     },
     "3102531": {
       "last": "",
