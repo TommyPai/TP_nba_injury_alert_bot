@@ -19,6 +19,7 @@
     "3913174:Day-To-Day",
     "3917376:Out",
     "3934673:Out",
+    "3934719:Out",
     "3945274:Out",
     "3995:Out",
     "4065654:Out",
@@ -1087,10 +1088,21 @@
       "alerted": false,
       "comment": "Trent (adductor) is out for Thursday's game against Toronto.",
       "return_date": "2026-12-12"
+    },
+    "3934719": {
+      "last": "2026-12-03",
+      "name": "OG Anunoby",
+      "team": "NY",
+      "tid": "18",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+      "return_date": "2026-12-12"
     }
   },
   "mine_cache": {
-    "t": 1796916038.9222846,
+    "t": 1796939724.6065211,
     "ids": [
       "2991139",
       "2991350",
