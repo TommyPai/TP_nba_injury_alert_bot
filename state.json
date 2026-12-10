@@ -28,7 +28,7 @@
     "4278078:Day-To-Day",
     "4278562:Out",
     "4395625:Out",
-    "4395723:Day-To-Day",
+    "4395723:Out",
     "4396818:Out",
     "4397020:Out",
     "4431684:Out",
@@ -1073,6 +1073,17 @@
       "alerted": false,
       "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
       "return_date": "2026-12-14"
+    },
+    "4395723": {
+      "last": "2026-12-09",
+      "name": "Keldon Johnson",
+      "team": "SA",
+      "tid": "24",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one stea",
+      "return_date": "2027-01-01"
     }
   },
   "mine_cache": {
