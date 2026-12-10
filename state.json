@@ -83,7 +83,6 @@
     "5107251:Out",
     "5108024:Out",
     "5148538:Out",
-    "5157066:Out",
     "5214637:Out",
     "5279129:Out",
     "5279130:Out",
@@ -963,18 +962,6 @@
       "alerted": true,
       "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
       "return_date": "2026-12-10"
-    },
-    "5157066": {
-      "last": "",
-      "name": "Johnny Furphy",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-      "return_date": "",
-      "pre_alerted": true
     },
     "3134903": {
       "last": "2026-12-02",
