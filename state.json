@@ -760,7 +760,8 @@
       "status": "Out",
       "alerted": false,
       "comment": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
-      "return_date": "2027-01-04"
+      "return_date": "2026-12-10",
+      "pre_alerted": true
     },
     "4277961": {
       "last": "2026-10-27",
