@@ -13,7 +13,6 @@
     "3133628:Out",
     "3134903:Day-To-Day",
     "3150844:Out",
-    "3442:Day-To-Day",
     "3907387:Out",
     "3912848:Out",
     "3913174:Day-To-Day",
@@ -49,7 +48,7 @@
     "4593803:Out",
     "4594268:Out",
     "4606840:Out",
-    "4683634:Day-To-Day",
+    "4683634:Out",
     "4683688:Out",
     "4683692:Out",
     "4683742:Day-To-Day",
@@ -855,10 +854,10 @@
       "team": "NO",
       "tid": "3",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-      "return_date": "2026-12-10"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Mathurin (foot) is out for Thursday's game against the Nets.",
+      "return_date": "2026-12-13"
     },
     "4431684": {
       "last": "2026-12-02",
@@ -945,7 +944,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+      "comment": "Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.",
       "return_date": "2026-12-13"
     },
     "3032977": {
