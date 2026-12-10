@@ -93,7 +93,6 @@
     "6430:Out",
     "6440:Out",
     "6450:Out",
-    "6475:Day-To-Day",
     "6580:Out",
     "6606:Out"
   ],
@@ -997,17 +996,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-      "return_date": "2026-12-10"
-    },
-    "6475": {
-      "last": "2026-12-04",
-      "name": "Klay Thompson",
-      "team": "MIA",
-      "tid": "14",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
       "return_date": "2026-12-10"
     },
     "4065733": {
