@@ -40,7 +40,6 @@
     "4432811:Out",
     "4432816:Out",
     "4432823:Out",
-    "4432847:Day-To-Day",
     "4432907:Out",
     "4433076:Out",
     "4433255:Out",
@@ -89,7 +88,7 @@
     "5214637:Out",
     "5279129:Out",
     "5279130:Out",
-    "5279133:Day-To-Day",
+    "5279133:Out",
     "6430:Out",
     "6440:Out",
     "6450:Out",
@@ -1075,6 +1074,17 @@
       "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
       "return_date": "2026-12-13",
       "pre_alerted": true
+    },
+    "5279133": {
+      "last": "2026-12-07",
+      "name": "Joan Beringer",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+      "return_date": "2026-12-12"
     }
   },
   "mine_cache": {
