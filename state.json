@@ -23,7 +23,6 @@
     "4065654:Out",
     "4065733:Day-To-Day",
     "4066336:Out",
-    "4066457:Day-To-Day",
     "4277961:Out",
     "4278078:Day-To-Day",
     "4278562:Out",
@@ -458,8 +457,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-      "return_date": "2026-12-10",
+      "comment": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+      "return_date": "2026-12-12",
       "pre_alerted": true
     },
     "4432816": {
@@ -470,8 +469,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
-      "return_date": "2026-12-10",
+      "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+      "return_date": "2026-12-12",
       "pre_alerted": true
     },
     "3934673": {
@@ -1105,7 +1104,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+      "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
       "return_date": "2026-12-14"
     }
   },
