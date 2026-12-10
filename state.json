@@ -60,7 +60,6 @@
     "4702134:Out",
     "4712863:Out",
     "4871141:Out",
-    "4871145:Day-To-Day",
     "4873201:Out",
     "4896372:Day-To-Day",
     "4897943:Day-To-Day",
@@ -996,17 +995,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-      "return_date": "2026-12-10"
-    },
-    "4871145": {
-      "last": "2026-12-04",
-      "name": "Josh Giddey",
-      "team": "CHI",
-      "tid": "4",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
       "return_date": "2026-12-10"
     },
     "6475": {
