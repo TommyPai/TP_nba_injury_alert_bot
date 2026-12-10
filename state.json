@@ -85,7 +85,6 @@
     "5148538:Out",
     "5157066:Out",
     "5214637:Out",
-    "5217746:Out",
     "5279129:Out",
     "5279130:Out",
     "5279133:Day-To-Day",
@@ -623,18 +622,6 @@
       "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
       "return_date": "2027-02-03"
     },
-    "5217746": {
-      "last": "2026-11-26",
-      "name": "Yang Hansen",
-      "team": "POR",
-      "tid": "22",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-      "return_date": "2026-12-11",
-      "pre_alerted": true
-    },
     "6606": {
       "last": "2026-11-26",
       "name": "Damian Lillard",
@@ -1101,7 +1088,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796867129.7153006,
+    "t": 1796916038.9222846,
     "ids": [
       "2991139",
       "2991350",
