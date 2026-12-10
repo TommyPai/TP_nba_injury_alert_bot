@@ -63,7 +63,7 @@
     "4897943:Day-To-Day",
     "4914336:Out",
     "4997537:Out",
-    "4997538:Day-To-Day",
+    "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
     "5041951:Out",
@@ -956,10 +956,10 @@
       "team": "NO",
       "tid": "3",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-      "return_date": "2026-12-10"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+      "return_date": "2026-12-13"
     },
     "3032977": {
       "last": "2026-12-04",
