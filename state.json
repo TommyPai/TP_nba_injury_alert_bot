@@ -33,7 +33,6 @@
     "4396818:Out",
     "4397020:Out",
     "4431684:Out",
-    "4432158:Out",
     "4432166:Out",
     "4432171:Out",
     "4432247:Out",
@@ -228,18 +227,6 @@
       "alerted": false,
       "comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
       "return_date": "2026-12-15",
-      "pre_alerted": true
-    },
-    "4432158": {
-      "last": "2026-11-12",
-      "name": "Evan Mobley",
-      "team": "CLE",
-      "tid": "5",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-      "return_date": "2026-12-10",
       "pre_alerted": true
     },
     "4683688": {
@@ -949,7 +936,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
+      "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
       "return_date": "2026-12-12"
     },
     "3134903": {
