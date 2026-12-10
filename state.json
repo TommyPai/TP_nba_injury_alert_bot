@@ -7,7 +7,7 @@
     "2991070:Out",
     "3032977:Day-To-Day",
     "3064440:Out",
-    "3064560:Day-To-Day",
+    "3064560:Out",
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
@@ -83,6 +83,7 @@
     "5106268:Out",
     "5107251:Out",
     "5108024:Out",
+    "5142718:Day-To-Day",
     "5148538:Out",
     "5157066:Out",
     "5214637:Out",
@@ -688,8 +689,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-      "return_date": "2026-12-11",
+      "comment": "Harris (calf) has been ruled out for Friday's game against Boston.",
+      "return_date": "2026-12-13",
       "pre_alerted": true
     },
     "5101845": {
@@ -1026,10 +1027,10 @@
       "team": "SA",
       "tid": "24",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-      "return_date": "2026-12-11"
+      "return_date": "2026-12-13"
     },
     "4701233": {
       "last": "2026-12-06",
@@ -1258,6 +1259,7 @@
     "4432847": "2026-12-10",
     "5279133": "2026-12-10",
     "3442": "2026-12-10",
-    "5104157": "2026-12-10"
+    "5104157": "2026-12-10",
+    "5142718": "2026-12-10"
   }
 }
