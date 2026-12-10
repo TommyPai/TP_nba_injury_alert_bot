@@ -30,7 +30,6 @@
     "4395723:Day-To-Day",
     "4396818:Out",
     "4397020:Out",
-    "4431671:Day-To-Day",
     "4431684:Out",
     "4432158:Out",
     "4432166:Out",
@@ -40,6 +39,7 @@
     "4432811:Out",
     "4432816:Out",
     "4432823:Out",
+    "4432847:Day-To-Day",
     "4432907:Out",
     "4433076:Out",
     "4433255:Out",
@@ -69,6 +69,7 @@
     "5037871:Day-To-Day",
     "5041935:Out",
     "5041951:Day-To-Day",
+    "5060631:Day-To-Day",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -366,7 +367,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+      "comment": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
       "return_date": "2026-12-10"
     },
     "6580": {
@@ -986,17 +987,6 @@
       "return_date": "2026-12-13",
       "pre_alerted": true
     },
-    "4431671": {
-      "last": "2026-12-03",
-      "name": "Jaden McDaniels",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-      "return_date": "2026-12-10"
-    },
     "3134903": {
       "last": "2026-12-02",
       "name": "Gary Payton II",
@@ -1273,6 +1263,8 @@
     "4701233": "2026-12-10",
     "4278078": "2026-12-10",
     "5105637": "2026-12-10",
-    "4896372": "2026-12-10"
+    "4896372": "2026-12-10",
+    "5060631": "2026-12-10",
+    "4432847": "2026-12-10"
   }
 }
