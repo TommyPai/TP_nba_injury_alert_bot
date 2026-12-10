@@ -30,6 +30,7 @@
     "4395723:Day-To-Day",
     "4396818:Out",
     "4397020:Out",
+    "4431671:Day-To-Day",
     "4431684:Out",
     "4432158:Out",
     "4432166:Out",
@@ -39,7 +40,6 @@
     "4432811:Out",
     "4432816:Out",
     "4432823:Out",
-    "4432847:Day-To-Day",
     "4432907:Out",
     "4433076:Out",
     "4433255:Out",
@@ -367,7 +367,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
+      "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
       "return_date": "2026-12-10"
     },
     "6580": {
