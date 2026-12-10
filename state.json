@@ -22,7 +22,7 @@
     "3945274:Out",
     "3995:Out",
     "4065654:Out",
-    "4065733:Day-To-Day",
+    "4065733:Out",
     "4066336:Out",
     "4277961:Out",
     "4278078:Day-To-Day",
@@ -1004,10 +1004,10 @@
       "team": "MEM",
       "tid": "29",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-      "return_date": "2026-12-11"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+      "return_date": "2027-01-03"
     },
     "3064560": {
       "last": "2026-12-05",
