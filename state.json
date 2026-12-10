@@ -18,7 +18,7 @@
     "3917376:Out",
     "3934673:Out",
     "3934719:Day-To-Day",
-    "3945274:Day-To-Day",
+    "3945274:Out",
     "3995:Out",
     "4065654:Out",
     "4065733:Day-To-Day",
@@ -1096,6 +1096,17 @@
       "alerted": false,
       "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
       "return_date": "2026-12-13"
+    },
+    "3945274": {
+      "last": "2026-12-07",
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+      "return_date": "2026-12-14"
     }
   },
   "mine_cache": {
