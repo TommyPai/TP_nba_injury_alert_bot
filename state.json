@@ -10,7 +10,6 @@
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
-    "3134903:Day-To-Day",
     "3150844:Out",
     "3907387:Out",
     "3912848:Out",
@@ -317,7 +316,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
+      "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
       "return_date": "2027-01-14",
       "pre_alerted": true
     },
@@ -329,7 +328,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
+      "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
       "return_date": "2027-01-02"
     },
     "4433076": {
@@ -924,17 +923,6 @@
       "alerted": false,
       "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
       "return_date": "2026-12-12"
-    },
-    "3134903": {
-      "last": "2026-12-02",
-      "name": "Gary Payton II",
-      "team": "GS",
-      "tid": "9",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-      "return_date": "2026-12-10"
     },
     "4997538": {
       "last": "2026-12-01",
