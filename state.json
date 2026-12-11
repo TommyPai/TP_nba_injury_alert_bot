@@ -4,7 +4,6 @@
     "2528426:Out",
     "2596112:Day-To-Day",
     "2990962:Out",
-    "2991070:Out",
     "3064440:Out",
     "3064560:Out",
     "3102531:Out",
@@ -389,18 +388,6 @@
       "alerted": false,
       "comment": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
       "return_date": "2026-12-21"
-    },
-    "2991070": {
-      "last": "2026-11-20",
-      "name": "Jerami Grant",
-      "team": "MEM",
-      "tid": "29",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
-      "return_date": "2026-12-12",
-      "pre_alerted": true
     },
     "5105550": {
       "last": "2026-11-15",
@@ -1082,7 +1069,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796963122.4152963,
+    "t": 1797030934.9145246,
     "ids": [
       "2991139",
       "2991350",
