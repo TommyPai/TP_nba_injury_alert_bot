@@ -18,9 +18,10 @@
     "3934673:Out",
     "3934719:Out",
     "3945274:Out",
-    "3995:Out",
+    "3995:Day-To-Day",
     "4065654:Out",
     "4065733:Out",
+    "4066436:Out",
     "4277843:Day-To-Day",
     "4277961:Out",
     "4278562:Day-To-Day",
@@ -885,8 +886,8 @@
       "team": "POR",
       "tid": "22",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Holiday (shoulder) is out for Thursday's game in Dallas.",
       "return_date": "2026-12-12"
     },
@@ -1042,6 +1043,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
+      "return_date": "2026-12-12"
+    },
+    "4066436": {
+      "last": "2026-12-08",
+      "name": "De'Anthony Melton",
+      "team": "GS",
+      "tid": "9",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Melton isn't in the starting lineup for Monday's game against the Pelicans.",
       "return_date": "2026-12-12"
     }
   },
@@ -1207,6 +1219,7 @@
     "3913174": "2026-12-11",
     "4277843": "2026-12-11",
     "4702670": "2026-12-11",
-    "6589": "2026-12-11"
+    "6589": "2026-12-11",
+    "4066436": "2026-12-11"
   }
 }
