@@ -10,6 +10,7 @@
     "3102531:Out",
     "3133602:Out",
     "3133628:Out",
+    "3134907:Out",
     "3150844:Out",
     "3907387:Out",
     "3912848:Out",
@@ -1053,6 +1054,17 @@
       "alerted": true,
       "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
       "return_date": "2026-12-12"
+    },
+    "3134907": {
+      "last": "2026-12-11",
+      "name": "Kyle Kuzma",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kuzma (adductor) is out for Saturday's game at Memphis.",
+      "return_date": "2026-12-14"
     }
   },
   "mine_cache": {
@@ -1219,6 +1231,7 @@
     "4702670": "2026-12-11",
     "6589": "2026-12-11",
     "4066436": "2026-12-11",
-    "4397886": "2026-12-11"
+    "4397886": "2026-12-11",
+    "3134907": "2026-12-11"
   }
 }
