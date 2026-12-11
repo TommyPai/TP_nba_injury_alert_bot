@@ -2,7 +2,7 @@
   "seen": [
     "2490149:Out",
     "2528426:Out",
-    "2596112:Out",
+    "2596112:Day-To-Day",
     "2990962:Out",
     "2991070:Out",
     "3064440:Out",
@@ -23,7 +23,7 @@
     "4065733:Out",
     "4277843:Out",
     "4277961:Out",
-    "4278562:Out",
+    "4278562:Day-To-Day",
     "4395723:Out",
     "4396818:Out",
     "4397020:Out",
@@ -897,8 +897,8 @@
       "team": "DET",
       "tid": "8",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
       "return_date": "2026-12-13"
     },
@@ -963,8 +963,8 @@
       "team": "DET",
       "tid": "8",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
       "return_date": "2026-12-13"
     },
@@ -999,7 +999,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-      "return_date": "2026-12-13",
+      "return_date": "",
       "pre_alerted": true
     },
     "5279133": {
