@@ -85,6 +85,7 @@
     "6440:Out",
     "6450:Out",
     "6580:Out",
+    "6589:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1044,6 +1045,17 @@
       "alerted": false,
       "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
       "return_date": "2026-12-12"
+    },
+    "6589": {
+      "last": "2026-12-08",
+      "name": "Draymond Green",
+      "team": "GS",
+      "tid": "9",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Green notched five points (2-4 FG, 1-4 FT), 10 rebounds and nine assists in 26 minutes before fouling out of Monday's 120-119 victory over the Pelicans.",
+      "return_date": "2026-12-12"
     }
   },
   "mine_cache": {
@@ -1207,6 +1219,7 @@
     "5142718": "2026-12-10",
     "3913174": "2026-12-11",
     "4277843": "2026-12-11",
-    "4702670": "2026-12-11"
+    "4702670": "2026-12-11",
+    "6589": "2026-12-11"
   }
 }
