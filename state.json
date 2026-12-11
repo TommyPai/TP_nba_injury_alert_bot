@@ -50,7 +50,7 @@
     "4683692:Out",
     "4683742:Day-To-Day",
     "4701232:Out",
-    "4701233:Out",
+    "4701233:Day-To-Day",
     "4702134:Out",
     "4702670:Day-To-Day",
     "4712863:Out",
@@ -62,7 +62,7 @@
     "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
-    "5041951:Out",
+    "5041951:Day-To-Day",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -907,8 +907,8 @@
       "team": "CLE",
       "tid": "5",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
       "return_date": "2026-12-12"
     },
@@ -951,8 +951,8 @@
       "team": "CLE",
       "tid": "5",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
       "return_date": "2026-12-12"
     },
@@ -1046,7 +1046,7 @@
     }
   },
   "mine_cache": {
-    "t": 1796939724.6065211,
+    "t": 1796963122.4152963,
     "ids": [
       "2991139",
       "2991350",
