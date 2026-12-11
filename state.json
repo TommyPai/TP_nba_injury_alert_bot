@@ -14,7 +14,7 @@
     "3150844:Out",
     "3907387:Out",
     "3912848:Out",
-    "3913174:Day-To-Day",
+    "3913174:Out",
     "3917376:Out",
     "3934673:Out",
     "3934719:Out",
@@ -1056,6 +1056,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+      "return_date": "2026-12-12"
+    },
+    "3913174": {
+      "last": "2026-12-06",
+      "name": "Luke Kennard",
+      "team": "PHX",
+      "tid": "21",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
       "return_date": "2026-12-12"
     }
   },
