@@ -31,6 +31,7 @@
     "4397020:Out",
     "4397886:Day-To-Day",
     "4431684:Out",
+    "4431823:Out",
     "4432166:Out",
     "4432171:Out",
     "4432247:Out",
@@ -811,7 +812,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
+      "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
       "return_date": "2026-12-14"
     },
     "4702134": {
@@ -1066,6 +1067,17 @@
       "alerted": false,
       "comment": "Kuzma (adductor) is out for Saturday's game at Memphis.",
       "return_date": "2026-12-14"
+    },
+    "4431823": {
+      "last": "2026-12-11",
+      "name": "Miles McBride",
+      "team": "NY",
+      "tid": "18",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "McBride (groin) posted 13 points (4-10 FG, 3-8 3Pt, 2-3 FT), three rebounds and one assist in 18 minutes during Sunday's 132-108 loss to the Hawks.",
+      "return_date": "2026-12-14"
     }
   },
   "mine_cache": {
@@ -1233,6 +1245,7 @@
     "6589": "2026-12-11",
     "4066436": "2026-12-11",
     "4397886": "2026-12-11",
-    "3134907": "2026-12-11"
+    "3134907": "2026-12-11",
+    "4431823": "2026-12-11"
   }
 }
