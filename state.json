@@ -3,7 +3,7 @@
     "2490149:Out",
     "2528426:Out",
     "2595516:Out",
-    "2596112:Day-To-Day",
+    "2596112:Out",
     "2990962:Out",
     "3064440:Out",
     "3064560:Out",
@@ -29,7 +29,7 @@
     "4277843:Out",
     "4277961:Out",
     "4278129:Day-To-Day",
-    "4278562:Day-To-Day",
+    "4278562:Out",
     "4395723:Out",
     "4396818:Out",
     "4397020:Out",
@@ -278,7 +278,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
+      "comment": "Duren (ankle) won't play Sunday against the Pacers.",
       "return_date": "2026-12-13",
       "pre_alerted": true
     },
@@ -882,10 +882,10 @@
       "team": "DET",
       "tid": "8",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
-      "return_date": "2026-12-13"
+      "return_date": "2026-12-14"
     },
     "5041951": {
       "last": "2026-12-04",
@@ -948,10 +948,10 @@
       "team": "DET",
       "tid": "8",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
-      "return_date": "2026-12-13"
+      "return_date": "2026-12-14"
     },
     "3945274": {
       "last": "2026-12-07",
