@@ -76,7 +76,6 @@
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
-    "5105841:Suspension",
     "5106268:Out",
     "5107251:Out",
     "5108024:Out",
@@ -714,18 +713,6 @@
       "alerted": false,
       "comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
       "return_date": "2026-12-23",
-      "pre_alerted": true
-    },
-    "5105841": {
-      "last": "2026-11-10",
-      "name": "Felix Okpara",
-      "team": "WSH",
-      "tid": "27",
-      "pos": "F",
-      "status": "Suspension",
-      "alerted": false,
-      "comment": "Okpara (illness) is available for Friday's game against Toronto.",
-      "return_date": "2026-12-12",
       "pre_alerted": true
     },
     "4997537": {
