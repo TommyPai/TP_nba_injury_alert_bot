@@ -55,7 +55,7 @@
     "4578893:Out",
     "4592427:Out",
     "4592829:Out",
-    "4593034:Day-To-Day",
+    "4593034:Out",
     "4593803:Out",
     "4594268:Out",
     "4601025:Out",
@@ -1097,6 +1097,18 @@
       "alerted": false,
       "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
       "return_date": "2026-12-14"
+    },
+    "4593034": {
+      "last": "2026-11-28",
+      "name": "Alex Morales",
+      "team": "ORL",
+      "tid": "19",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
+      "return_date": "2026-12-14",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
