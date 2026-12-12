@@ -28,7 +28,6 @@
     "4277843:Out",
     "4277956:Day-To-Day",
     "4277961:Out",
-    "4278129:Day-To-Day",
     "4278562:Out",
     "4395723:Out",
     "4396818:Out",
@@ -488,7 +487,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Williams (back) has been ruled out for Thursday's game against the Suns.",
-      "return_date": "2026-12-13",
+      "return_date": "",
       "pre_alerted": true
     },
     "4593803": {
