@@ -34,6 +34,7 @@
     "4396818:Out",
     "4397020:Out",
     "4397424:Day-To-Day",
+    "4397688:Day-To-Day",
     "4397886:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
@@ -884,7 +885,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+      "comment": "Green (groin) is out for Sunday's game in Indiana.",
       "return_date": "2026-12-14"
     },
     "5041951": {
@@ -950,7 +951,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+      "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
       "return_date": "2026-12-14"
     },
     "3945274": {
@@ -1104,7 +1105,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
+      "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
       "return_date": "2026-12-14"
     }
   },
