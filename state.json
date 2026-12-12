@@ -41,6 +41,7 @@
     "4432811:Out",
     "4432816:Out",
     "4432823:Out",
+    "4432847:Day-To-Day",
     "4432907:Out",
     "4433076:Out",
     "4433255:Out",
@@ -51,12 +52,11 @@
     "4593034:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
-    "4601025:Day-To-Day",
+    "4601025:Out",
     "4606840:Out",
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
-    "4683742:Day-To-Day",
     "4701232:Out",
     "4701233:Day-To-Day",
     "4702134:Out",
@@ -1081,6 +1081,17 @@
       "alerted": true,
       "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
       "return_date": "2026-12-13"
+    },
+    "4601025": {
+      "last": "2026-12-11",
+      "name": "Pelle Larsson",
+      "team": "MIA",
+      "tid": "14",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+      "return_date": "2026-12-14"
     }
   },
   "mine_cache": {
@@ -1235,7 +1246,7 @@
     "5105637": "2026-12-10",
     "4896372": "2026-12-10",
     "5060631": "2026-12-10",
-    "4432847": "2026-12-10",
+    "4432847": "2026-12-12",
     "5279133": "2026-12-12",
     "3442": "2026-12-10",
     "5104157": "2026-12-12",
