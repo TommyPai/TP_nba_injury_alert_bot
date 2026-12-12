@@ -63,7 +63,6 @@
     "4683688:Out",
     "4683692:Out",
     "4701232:Out",
-    "4701233:Day-To-Day",
     "4702134:Out",
     "4702670:Out",
     "4712863:Out",
@@ -74,7 +73,6 @@
     "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
-    "5041951:Day-To-Day",
     "5044385:Day-To-Day",
     "5061575:Out",
     "5061603:Out",
@@ -880,17 +878,6 @@
       "comment": "Green (groin) is out for Sunday's game in Indiana.",
       "return_date": "2026-12-14"
     },
-    "5041951": {
-      "last": "2026-12-04",
-      "name": "Meleek Thomas",
-      "team": "CLE",
-      "tid": "5",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
-      "return_date": "2026-12-12"
-    },
     "4997538": {
       "last": "2026-12-01",
       "name": "Karlo Matkovic",
@@ -912,17 +899,6 @@
       "alerted": false,
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
       "return_date": "2027-01-03"
-    },
-    "4701233": {
-      "last": "2026-12-06",
-      "name": "Craig Porter Jr.",
-      "team": "CLE",
-      "tid": "5",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
-      "return_date": "2026-12-12"
     },
     "4278562": {
       "last": "2026-12-06",
