@@ -93,7 +93,6 @@
     "5279130:Out",
     "5279133:Day-To-Day",
     "6430:Out",
-    "6440:Out",
     "6442:Day-To-Day",
     "6450:Out",
     "6580:Out",
@@ -662,18 +661,6 @@
       "alerted": false,
       "comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
       "return_date": "2027-10-01"
-    },
-    "6440": {
-      "last": "",
-      "name": "Tobias Harris",
-      "team": "SA",
-      "tid": "24",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Harris (calf) has been ruled out for Friday's game against Boston.",
-      "return_date": "2026-12-13",
-      "pre_alerted": true
     },
     "5101845": {
       "last": "",
