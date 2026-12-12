@@ -34,6 +34,7 @@
     "4396818:Out",
     "4397020:Out",
     "4397424:Day-To-Day",
+    "4397688:Day-To-Day",
     "4397886:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
@@ -63,7 +64,7 @@
     "4701232:Out",
     "4701233:Day-To-Day",
     "4702134:Out",
-    "4702670:Day-To-Day",
+    "4702670:Out",
     "4712863:Out",
     "4871141:Out",
     "4873201:Out",
@@ -884,7 +885,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+      "comment": "Green (groin) is out for Sunday's game in Indiana.",
       "return_date": "2026-12-14"
     },
     "5041951": {
@@ -950,7 +951,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+      "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
       "return_date": "2026-12-14"
     },
     "3945274": {
@@ -1094,6 +1095,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+      "return_date": "2026-12-14"
+    },
+    "4702670": {
+      "last": "2026-12-11",
+      "name": "Grant Nelson",
+      "team": "BKN",
+      "tid": "17",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
       "return_date": "2026-12-14"
     }
   },
@@ -1268,6 +1280,7 @@
     "6442": "2026-12-12",
     "5044385": "2026-12-12",
     "4251": "2026-12-12",
-    "4397424": "2026-12-12"
+    "4397424": "2026-12-12",
+    "4397688": "2026-12-12"
   }
 }
