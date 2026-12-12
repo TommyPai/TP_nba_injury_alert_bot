@@ -26,7 +26,7 @@
     "4066259:Day-To-Day",
     "4066436:Day-To-Day",
     "4251:Day-To-Day",
-    "4277843:Day-To-Day",
+    "4277843:Out",
     "4277961:Out",
     "4278129:Day-To-Day",
     "4278562:Day-To-Day",
@@ -992,10 +992,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Trent (adductor) is out for Thursday's game against Toronto.",
-      "return_date": "2026-12-12"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Trent (groin) won't play Saturday against the Grizzlies.",
+      "return_date": "2026-12-14"
     },
     "3934719": {
       "last": "2026-12-03",
