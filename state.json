@@ -22,7 +22,7 @@
     "3995:Out",
     "4065654:Out",
     "4065733:Out",
-    "4066259:Out",
+    "4066259:Day-To-Day",
     "4066436:Day-To-Day",
     "4277843:Day-To-Day",
     "4277961:Out",
@@ -1076,14 +1076,14 @@
       "team": "SA",
       "tid": "24",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
       "return_date": "2026-12-13"
     }
   },
   "mine_cache": {
-    "t": 1797030934.9145246,
+    "t": 1797058230.0129068,
     "ids": [
       "2991139",
       "2991350",
