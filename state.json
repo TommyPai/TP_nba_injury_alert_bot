@@ -6,7 +6,6 @@
     "2596112:Out",
     "2990962:Out",
     "3064440:Out",
-    "3064560:Out",
     "3102530:Day-To-Day",
     "3102531:Out",
     "3133602:Out",
@@ -23,7 +22,7 @@
     "3995:Out",
     "4065654:Out",
     "4065733:Out",
-    "4066259:Day-To-Day",
+    "4066259:Out",
     "4066436:Day-To-Day",
     "4251:Day-To-Day",
     "4277843:Out",
@@ -73,6 +72,7 @@
     "4914336:Out",
     "4997537:Out",
     "4997538:Out",
+    "5037871:Day-To-Day",
     "5041935:Out",
     "5041951:Day-To-Day",
     "5044385:Day-To-Day",
@@ -81,6 +81,7 @@
     "5093267:Day-To-Day",
     "5095151:Out",
     "5101845:Out",
+    "5104157:Day-To-Day",
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
@@ -912,17 +913,6 @@
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
       "return_date": "2027-01-03"
     },
-    "3064560": {
-      "last": "2026-12-05",
-      "name": "Luke Kornet",
-      "team": "SA",
-      "tid": "24",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston.",
-      "return_date": "2026-12-13"
-    },
     "4701233": {
       "last": "2026-12-06",
       "name": "Craig Porter Jr.",
@@ -1061,10 +1051,10 @@
       "team": "SA",
       "tid": "24",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
-      "return_date": "2026-12-13"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
+      "return_date": "2026-12-15"
     },
     "4601025": {
       "last": "2026-12-11",
