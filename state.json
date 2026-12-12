@@ -19,7 +19,7 @@
     "3934673:Out",
     "3934719:Day-To-Day",
     "3945274:Day-To-Day",
-    "3995:Day-To-Day",
+    "3995:Out",
     "4065654:Out",
     "4065733:Out",
     "4066436:Day-To-Day",
@@ -604,7 +604,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Lillard (calf) is out for Thursday's game against Dallas.",
+      "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
       "return_date": "2026-12-12",
       "pre_alerted": true
     },
@@ -877,10 +877,10 @@
       "team": "POR",
       "tid": "22",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-      "return_date": "2026-12-12"
+      "return_date": "2026-12-15"
     },
     "2596112": {
       "last": "2026-12-03",
