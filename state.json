@@ -19,6 +19,7 @@
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
+    "4066354:Out",
     "4251:Day-To-Day",
     "4277843:Out",
     "4277961:Out",
@@ -1060,6 +1061,17 @@
       "alerted": false,
       "comment": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
       "return_date": "2026-12-14"
+    },
+    "4066354": {
+      "last": "2026-12-12",
+      "name": "Payton Pritchard",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Pritchard ended Friday's 94-84 victory over the Spurs with seven points (3-13 FG, 1-7 3Pt), one rebound, two assists, one block and one steal across 27 minutes.",
+      "return_date": "2026-12-14"
     }
   },
   "mine_cache": {
@@ -1228,6 +1240,7 @@
     "4277956": "2026-12-13",
     "4594327": "2026-12-13",
     "4566434": "2026-12-13",
-    "4701230": "2026-12-13"
+    "4701230": "2026-12-13",
+    "4066354": "2026-12-13"
   }
 }
