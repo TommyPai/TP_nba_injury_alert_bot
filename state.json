@@ -50,7 +50,7 @@
     "4593803:Out",
     "4594268:Out",
     "4594327:Out",
-    "4601025:Out",
+    "4601025:Day-To-Day",
     "4606840:Out",
     "4683634:Out",
     "4683688:Out",
@@ -981,8 +981,8 @@
       "team": "MIA",
       "tid": "14",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
       "return_date": "2026-12-14"
     },
@@ -1155,7 +1155,7 @@
     }
   },
   "mine_cache": {
-    "t": 1797177651.1616418,
+    "t": 1797200427.411042,
     "ids": [
       "2991139",
       "2991350",
