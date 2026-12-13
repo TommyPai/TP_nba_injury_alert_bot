@@ -60,6 +60,7 @@
     "4702134:Out",
     "4702670:Out",
     "4712863:Out",
+    "4870562:Day-To-Day",
     "4871141:Out",
     "4873201:Out",
     "4914336:Out",
@@ -725,7 +726,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+      "comment": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
       "return_date": "2026-12-17",
       "pre_alerted": true
     },
@@ -737,7 +738,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+      "comment": "Wade (hamstring) won't play in Monday's game against Orlando.",
       "return_date": "2026-12-17",
       "pre_alerted": true
     },
@@ -1324,6 +1325,7 @@
     "4066354": "2026-12-13",
     "5105806": "2026-12-13",
     "4222252": "2026-12-13",
-    "5174563": "2026-12-13"
+    "5174563": "2026-12-13",
+    "4870562": "2026-12-13"
   }
 }
