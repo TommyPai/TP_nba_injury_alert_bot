@@ -54,6 +54,7 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
+    "4701230:Out",
     "4701232:Out",
     "4702134:Out",
     "4702670:Out",
@@ -1048,6 +1049,17 @@
       "alerted": false,
       "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
       "return_date": "2026-12-14"
+    },
+    "4701230": {
+      "last": "2026-12-09",
+      "name": "Jalen Johnson",
+      "team": "ATL",
+      "tid": "1",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Johnson chipped in 14 points (5-14 FG, 1-5 3Pt, 3-3 FT), seven rebounds and four assists across 37 minutes during Tuesday's 111-97 loss to the Celtics.",
+      "return_date": "2026-12-14"
     }
   },
   "mine_cache": {
@@ -1215,6 +1227,7 @@
     "4397688": "2026-12-13",
     "4277956": "2026-12-13",
     "4594327": "2026-12-13",
-    "4566434": "2026-12-13"
+    "4566434": "2026-12-13",
+    "4701230": "2026-12-13"
   }
 }
