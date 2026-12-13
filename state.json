@@ -67,7 +67,7 @@
     "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
-    "5044385:Day-To-Day",
+    "5044385:Out",
     "5061575:Out",
     "5061603:Out",
     "5093267:Day-To-Day",
@@ -1086,6 +1086,17 @@
       "comment": "Furphy (knee) is out for Sunday's game against the Pistons.",
       "return_date": "2026-12-16",
       "pre_alerted": true
+    },
+    "5044385": {
+      "last": "2026-12-08",
+      "name": "Leonard Miller",
+      "team": "CHI",
+      "tid": "4",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
+      "return_date": "2026-12-14"
     }
   },
   "mine_cache": {
