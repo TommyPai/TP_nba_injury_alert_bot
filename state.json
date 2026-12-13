@@ -22,7 +22,6 @@
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
-    "4066436:Day-To-Day",
     "4251:Day-To-Day",
     "4277843:Out",
     "4277956:Day-To-Day",
@@ -965,17 +964,6 @@
       "alerted": false,
       "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
       "return_date": "2026-12-14"
-    },
-    "4066436": {
-      "last": "2026-12-08",
-      "name": "De'Anthony Melton",
-      "team": "GS",
-      "tid": "9",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
-      "return_date": "2026-12-12"
     },
     "3134907": {
       "last": "2026-12-11",
