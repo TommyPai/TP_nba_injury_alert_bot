@@ -42,7 +42,7 @@
     "4433076:Out",
     "4433255:Out",
     "4433621:Out",
-    "4566434:Out",
+    "4566434:Day-To-Day",
     "4578893:Out",
     "4592427:Out",
     "4592829:Out",
@@ -55,7 +55,7 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
-    "4701230:Out",
+    "4701230:Day-To-Day",
     "4701232:Out",
     "4702134:Out",
     "4702670:Out",
@@ -276,7 +276,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Duren (ankle) won't play Sunday against the Pacers.",
-      "return_date": "2026-12-13",
+      "return_date": "2026-12-14",
       "pre_alerted": true
     },
     "4432166": {
@@ -1046,8 +1046,8 @@
       "team": "ORL",
       "tid": "19",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
       "return_date": "2026-12-14"
     },
@@ -1057,8 +1057,8 @@
       "team": "ATL",
       "tid": "1",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
       "return_date": "2026-12-14"
     },
@@ -1075,7 +1075,7 @@
     }
   },
   "mine_cache": {
-    "t": 1797120047.009407,
+    "t": 1797177651.1616418,
     "ids": [
       "2991139",
       "2991350",
