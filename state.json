@@ -43,6 +43,7 @@
     "4433076:Out",
     "4433255:Out",
     "4433621:Out",
+    "4566434:Out",
     "4578893:Out",
     "4592427:Out",
     "4592829:Out",
@@ -1038,6 +1039,17 @@
       "alerted": false,
       "comment": "Shannon (wrist) won't play Saturday against the Suns.",
       "return_date": "2026-12-14"
+    },
+    "4566434": {
+      "last": "2026-12-11",
+      "name": "Franz Wagner",
+      "team": "ORL",
+      "tid": "19",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
+      "return_date": "2026-12-14"
     }
   },
   "mine_cache": {
@@ -1204,6 +1216,7 @@
     "4397424": "2026-12-13",
     "4397688": "2026-12-13",
     "4277956": "2026-12-13",
-    "4594327": "2026-12-13"
+    "4594327": "2026-12-13",
+    "4566434": "2026-12-13"
   }
 }
