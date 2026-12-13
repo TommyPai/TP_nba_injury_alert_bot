@@ -5,7 +5,6 @@
     "2595516:Out",
     "2596112:Out",
     "2990962:Out",
-    "3064440:Out",
     "3102530:Day-To-Day",
     "3102531:Out",
     "3133602:Out",
@@ -52,6 +51,7 @@
     "4593034:Out",
     "4593803:Out",
     "4594268:Out",
+    "4594327:Day-To-Day",
     "4601025:Out",
     "4606840:Out",
     "4683634:Out",
@@ -621,18 +621,6 @@
       "alerted": false,
       "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
       "return_date": "2027-03-02"
-    },
-    "3064440": {
-      "last": "2026-11-24",
-      "name": "Zach LaVine",
-      "team": "SAC",
-      "tid": "23",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",
-      "return_date": "2026-12-16",
-      "pre_alerted": true
     },
     "3907387": {
       "last": "",
@@ -1229,6 +1217,7 @@
     "4251": "2026-12-13",
     "4397424": "2026-12-13",
     "4397688": "2026-12-13",
-    "4277956": "2026-12-13"
+    "4277956": "2026-12-13",
+    "4594327": "2026-12-13"
   }
 }
