@@ -5,9 +5,7 @@
     "2595516:Out",
     "2596112:Out",
     "2990962:Out",
-    "3102530:Day-To-Day",
     "3102531:Out",
-    "3133602:Out",
     "3133628:Out",
     "3134907:Out",
     "3150844:Out",
@@ -655,18 +653,6 @@
       "alerted": false,
       "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
       "return_date": "2026-12-22",
-      "pre_alerted": true
-    },
-    "3133602": {
-      "last": "2026-11-28",
-      "name": "Svi Mykhailiuk",
-      "team": "UTAH",
-      "tid": "26",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
-      "return_date": "",
       "pre_alerted": true
     },
     "4277961": {
