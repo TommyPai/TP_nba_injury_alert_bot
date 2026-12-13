@@ -43,7 +43,7 @@
     "4433076:Out",
     "4433255:Out",
     "4433621:Out",
-    "4566434:Day-To-Day",
+    "4566434:Out",
     "4578893:Out",
     "4592427:Out",
     "4592829:Out",
@@ -1049,10 +1049,10 @@
       "team": "ORL",
       "tid": "19",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-      "return_date": "2026-12-14"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
+      "return_date": "2026-12-28"
     },
     "4701230": {
       "last": "2026-12-09",
