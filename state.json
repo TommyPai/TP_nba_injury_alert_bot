@@ -81,6 +81,7 @@
     "5107251:Out",
     "5108024:Out",
     "5148538:Out",
+    "5157066:Out",
     "5214637:Out",
     "5279129:Out",
     "5279130:Out",
@@ -1072,6 +1073,18 @@
       "alerted": false,
       "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
       "return_date": "2026-12-14"
+    },
+    "5157066": {
+      "last": "",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Furphy (knee) is out for Sunday's game against the Pistons.",
+      "return_date": "2026-12-16",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
@@ -1124,7 +1137,7 @@
     "4592857": "2026-12-06",
     "2530530": "2026-12-06",
     "4396993": "2026-12-13",
-    "5157066": "2026-12-11",
+    "5157066": "2026-12-13",
     "4433076": "2026-12-13",
     "5108024": "2026-12-13",
     "6580": "2026-12-13",
