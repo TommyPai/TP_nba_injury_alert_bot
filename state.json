@@ -70,7 +70,7 @@
     "5044385:Out",
     "5061575:Out",
     "5061603:Out",
-    "5093267:Day-To-Day",
+    "5093267:Out",
     "5095151:Out",
     "5101845:Out",
     "5104157:Day-To-Day",
@@ -1118,6 +1118,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
+      "return_date": "2026-12-14"
+    },
+    "5093267": {
+      "last": "2026-12-11",
+      "name": "Collin Murray-Boyles",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
       "return_date": "2026-12-14"
     }
   },
