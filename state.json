@@ -85,7 +85,7 @@
     "5214637:Out",
     "5279129:Out",
     "5279130:Out",
-    "5279133:Day-To-Day",
+    "5279133:Out",
     "6430:Out",
     "6440:Out",
     "6442:Day-To-Day",
@@ -913,10 +913,10 @@
       "team": "MIN",
       "tid": "16",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
-      "return_date": "2026-12-12"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Beringer (knee) won't play in Saturday's game against the Suns.",
+      "return_date": "2026-12-14"
     },
     "4277843": {
       "last": "2026-11-29",
@@ -938,7 +938,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Kennard (back) won't play in Saturday's game against Minnesota.",
+      "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
       "return_date": "2026-12-14"
     },
     "6589": {
