@@ -56,6 +56,7 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
+    "4701208:Day-To-Day",
     "4701230:Day-To-Day",
     "4701232:Out",
     "4702134:Out",
@@ -67,7 +68,7 @@
     "4914336:Out",
     "4997537:Out",
     "4997538:Out",
-    "5037871:Day-To-Day",
+    "5037871:Out",
     "5041935:Out",
     "5044385:Out",
     "5061575:Out",
@@ -75,7 +76,6 @@
     "5093267:Out",
     "5095151:Out",
     "5101845:Out",
-    "5104157:Day-To-Day",
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
@@ -91,7 +91,6 @@
     "5279130:Out",
     "5279133:Out",
     "6430:Out",
-    "6440:Out",
     "6442:Day-To-Day",
     "6450:Out",
     "6580:Out",
@@ -257,7 +256,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "De Larrea (knee) is out for Friday's game against the Suns.",
-      "return_date": "2026-12-16",
+      "return_date": "2026-12-14",
       "pre_alerted": true
     },
     "5148538": {
@@ -1010,18 +1009,6 @@
       "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
       "return_date": "2026-12-14"
     },
-    "6440": {
-      "last": "",
-      "name": "Tobias Harris",
-      "team": "SA",
-      "tid": "24",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts.",
-      "return_date": "",
-      "pre_alerted": true
-    },
     "4432847": {
       "last": "2026-12-11",
       "name": "Terrence Shannon Jr.",
@@ -1154,6 +1141,17 @@
       "alerted": false,
       "comment": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
       "return_date": "2026-12-16"
+    },
+    "5037871": {
+      "last": "2026-12-12",
+      "name": "Dylan Harper",
+      "team": "SA",
+      "tid": "24",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
+      "return_date": "2026-12-15"
     }
   },
   "mine_cache": {
@@ -1327,6 +1325,7 @@
     "5105806": "2026-12-13",
     "4222252": "2026-12-13",
     "5174563": "2026-12-13",
-    "4870562": "2026-12-13"
+    "4870562": "2026-12-13",
+    "4701208": "2026-12-13"
   }
 }
