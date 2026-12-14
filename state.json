@@ -33,6 +33,7 @@
     "4396818:Out",
     "4396993:Day-To-Day",
     "4397020:Out",
+    "4397688:Out",
     "4431684:Out",
     "4431823:Out",
     "4432166:Out",
@@ -61,7 +62,6 @@
     "4701230:Out",
     "4701232:Out",
     "4702134:Out",
-    "4702670:Day-To-Day",
     "4712863:Out",
     "4870562:Day-To-Day",
     "4871141:Out",
@@ -955,17 +955,6 @@
       "comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
       "return_date": "2027-01-06"
     },
-    "4702670": {
-      "last": "2026-12-11",
-      "name": "Grant Nelson",
-      "team": "BKN",
-      "tid": "17",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
-      "return_date": "2026-12-16"
-    },
     "4432847": {
       "last": "2026-12-11",
       "name": "Terrence Shannon Jr.",
@@ -1120,6 +1109,17 @@
       "alerted": false,
       "comment": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
       "return_date": "2026-12-16"
+    },
+    "4397688": {
+      "last": "2026-12-13",
+      "name": "Trey Murphy III",
+      "team": "BKN",
+      "tid": "17",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murphy (knees) has been ruled out for Monday's game against the Pistons.",
+      "return_date": "2026-12-16"
     }
   },
   "mine_cache": {
@@ -1272,7 +1272,7 @@
     "5044385": "2026-12-14",
     "4251": "2026-12-14",
     "4397424": "2026-12-14",
-    "4397688": "2026-12-13",
+    "4397688": "2026-12-14",
     "4277956": "2026-12-13",
     "4594327": "2026-12-14",
     "4566434": "2026-12-14",
