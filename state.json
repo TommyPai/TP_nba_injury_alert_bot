@@ -2,7 +2,6 @@
   "seen": [
     "2490149:Out",
     "2528426:Out",
-    "2595516:Day-To-Day",
     "2596112:Day-To-Day",
     "2990962:Out",
     "3102531:Out",
@@ -965,17 +964,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
-      "return_date": "2026-12-14"
-    },
-    "2595516": {
-      "last": "2026-12-11",
-      "name": "Norman Powell",
-      "team": "CHI",
-      "tid": "4",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
       "return_date": "2026-12-14"
     },
     "4702670": {
