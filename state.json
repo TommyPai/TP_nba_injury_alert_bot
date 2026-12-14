@@ -59,6 +59,7 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
+    "4683774:Out",
     "4701208:Day-To-Day",
     "4701230:Out",
     "4701232:Out",
@@ -1120,10 +1121,22 @@
       "alerted": false,
       "comment": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
       "return_date": "2026-12-16"
+    },
+    "4683774": {
+      "last": "2026-11-19",
+      "name": "Bronny James",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+      "return_date": "2026-12-16",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
-    "t": 1797258926.4990885,
+    "t": 1797283236.77816,
     "ids": [
       "2991139",
       "2991350",
@@ -1293,6 +1306,7 @@
     "4351852": "2026-12-14",
     "4871144": "2026-12-14",
     "2991230": "2026-12-14",
-    "4432848": "2026-12-14"
+    "4432848": "2026-12-14",
+    "4683774": "2026-12-14"
   }
 }
