@@ -62,7 +62,6 @@
     "4701208:Day-To-Day",
     "4701230:Out",
     "4701232:Out",
-    "4702134:Out",
     "4712863:Out",
     "4870562:Day-To-Day",
     "4871141:Out",
@@ -734,17 +733,6 @@
       "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
       "return_date": "2026-12-16",
       "pre_alerted": true
-    },
-    "4702134": {
-      "last": "2026-11-24",
-      "name": "Norchad Omier",
-      "team": "CLE",
-      "tid": "5",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
-      "return_date": "2027-01-13"
     },
     "4432811": {
       "last": "2026-11-29",
