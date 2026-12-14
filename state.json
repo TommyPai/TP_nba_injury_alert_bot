@@ -77,7 +77,7 @@
     "5044385:Out",
     "5061575:Out",
     "5061603:Out",
-    "5093267:Day-To-Day",
+    "5093267:Out",
     "5095151:Out",
     "5101845:Out",
     "5105462:Out",
@@ -638,7 +638,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+      "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
       "return_date": "2027-01-01",
       "pre_alerted": true
     },
@@ -996,10 +996,10 @@
       "team": "TOR",
       "tid": "28",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
-      "return_date": "2026-12-14"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+      "return_date": "2026-12-16"
     },
     "4222252": {
       "last": "2026-12-11",
@@ -1143,7 +1143,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+      "comment": "Kornet (personal) is not listed on the injury report for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
       "return_date": "2026-12-16"
     }
   },
