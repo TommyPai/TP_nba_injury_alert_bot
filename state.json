@@ -61,7 +61,7 @@
     "4701230:Out",
     "4701232:Out",
     "4702134:Out",
-    "4702670:Out",
+    "4702670:Day-To-Day",
     "4712863:Out",
     "4870562:Day-To-Day",
     "4871141:Out",
@@ -994,8 +994,8 @@
       "team": "BKN",
       "tid": "17",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
       "return_date": "2026-12-14"
     },
@@ -1133,7 +1133,7 @@
     }
   },
   "mine_cache": {
-    "t": 1797200427.411042,
+    "t": 1797258926.4990885,
     "ids": [
       "2991139",
       "2991350",
