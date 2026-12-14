@@ -88,6 +88,7 @@
     "5203685:Day-To-Day",
     "5214637:Out",
     "5214640:Out",
+    "5231919:Out",
     "5279129:Out",
     "5279130:Out",
     "5279133:Day-To-Day",
@@ -1129,6 +1130,18 @@
       "alerted": false,
       "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
       "return_date": "2026-12-16"
+    },
+    "5231919": {
+      "last": "2026-11-26",
+      "name": "Karim Lopez",
+      "team": "MEM",
+      "tid": "29",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
+      "return_date": "2026-12-16",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
@@ -1294,6 +1307,7 @@
     "4701208": "2026-12-14",
     "5203685": "2026-12-14",
     "3934672": "2026-12-14",
-    "5214640": "2026-12-14"
+    "5214640": "2026-12-14",
+    "5231919": "2026-12-14"
   }
 }
