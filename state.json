@@ -4,6 +4,7 @@
     "2528426:Out",
     "2596112:Out",
     "2990962:Out",
+    "2991230:Out",
     "3059318:Day-To-Day",
     "3102531:Out",
     "3133628:Out",
@@ -65,6 +66,7 @@
     "4712863:Out",
     "4870562:Day-To-Day",
     "4871141:Out",
+    "4871144:Day-To-Day",
     "4873201:Out",
     "4914336:Out",
     "4997537:Out",
@@ -1120,6 +1122,17 @@
       "alerted": false,
       "comment": "Murphy (knees) has been ruled out for Monday's game against the Pistons.",
       "return_date": "2026-12-16"
+    },
+    "2991230": {
+      "last": "2026-12-13",
+      "name": "Fred VanVleet",
+      "team": "HOU",
+      "tid": "10",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "VanVleet ended with nine points (2-8 FG, 1-6 3Pt, 4-5 FT), two rebounds, eight assists and two steals across 24 minutes during Sunday's 121-110 victory over the Suns.",
+      "return_date": "2026-12-16"
     }
   },
   "mine_cache": {
@@ -1290,6 +1303,8 @@
     "6585": "2026-12-14",
     "3059318": "2026-12-14",
     "4065648": "2026-12-14",
-    "4351852": "2026-12-14"
+    "4351852": "2026-12-14",
+    "4871144": "2026-12-14",
+    "2991230": "2026-12-14"
   }
 }
