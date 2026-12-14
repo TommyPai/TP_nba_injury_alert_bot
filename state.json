@@ -29,7 +29,7 @@
     "4278562:Day-To-Day",
     "4395723:Out",
     "4396818:Out",
-    "4396993:Out",
+    "4396993:Day-To-Day",
     "4397020:Out",
     "4397424:Out",
     "4431684:Out",
@@ -61,7 +61,7 @@
     "4701230:Out",
     "4701232:Out",
     "4702134:Out",
-    "4702670:Day-To-Day",
+    "4702670:Out",
     "4712863:Out",
     "4870562:Day-To-Day",
     "4871141:Out",
@@ -83,7 +83,6 @@
     "5105806:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
-    "5108024:Out",
     "5148538:Out",
     "5174563:Day-To-Day",
     "5203685:Day-To-Day",
@@ -351,18 +350,6 @@
       "alerted": false,
       "comment": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
       "return_date": "2027-01-02"
-    },
-    "5108024": {
-      "last": "2026-11-28",
-      "name": "Yanic Konan Niederhauser",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
-      "return_date": "2026-12-13",
-      "pre_alerted": true
     },
     "6580": {
       "last": "",
@@ -742,7 +729,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-      "return_date": "2026-12-14",
+      "return_date": "2026-12-16",
       "pre_alerted": true
     },
     "4702134": {
@@ -995,10 +982,10 @@
       "team": "BKN",
       "tid": "17",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
-      "return_date": "2026-12-14"
+      "return_date": "2026-12-16"
     },
     "4432847": {
       "last": "2026-12-11",
@@ -1105,8 +1092,8 @@
       "team": "IND",
       "tid": "11",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
       "return_date": "2026-12-16"
     },
