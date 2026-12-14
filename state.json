@@ -15,7 +15,7 @@
     "3913174:Out",
     "3917376:Out",
     "3934673:Out",
-    "3945274:Day-To-Day",
+    "3945274:Out",
     "3995:Out",
     "4065654:Out",
     "4065733:Out",
@@ -776,7 +776,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Mathurin (foot) is questionable for Sunday's game in Sacramento.",
-      "return_date": "2026-12-13"
+      "return_date": "2026-12-14"
     },
     "4431684": {
       "last": "2026-12-02",
@@ -872,10 +872,10 @@
       "team": "LAL",
       "tid": "13",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
-      "return_date": "2026-12-14"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+      "return_date": "2026-12-16"
     },
     "4395723": {
       "last": "2026-12-09",
