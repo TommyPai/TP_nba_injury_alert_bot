@@ -18,6 +18,7 @@
     "3934673:Out",
     "3945274:Out",
     "3995:Out",
+    "4065648:Out",
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
@@ -951,7 +952,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+      "comment": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
       "return_date": "2027-01-06"
     },
     "4702670": {
@@ -1108,6 +1109,17 @@
       "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
       "return_date": "2026-12-16",
       "pre_alerted": true
+    },
+    "4065648": {
+      "last": "2026-12-13",
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Tatum ended with 36 points (10-24 FG, 5-13 3Pt, 11-13 FT), six rebounds, 11 assists and one steal across 38 minutes in Sunday's 115-105 victory over Brooklyn.",
+      "return_date": "2026-12-16"
     }
   },
   "mine_cache": {
@@ -1276,6 +1288,7 @@
     "5214640": "2026-12-14",
     "5231919": "2026-12-14",
     "6585": "2026-12-14",
-    "3059318": "2026-12-14"
+    "3059318": "2026-12-14",
+    "4065648": "2026-12-14"
   }
 }
