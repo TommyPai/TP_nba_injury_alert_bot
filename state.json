@@ -4,6 +4,7 @@
     "2528426:Out",
     "2596112:Day-To-Day",
     "2990962:Out",
+    "3059318:Day-To-Day",
     "3102531:Out",
     "3133628:Out",
     "3134903:Day-To-Day",
@@ -86,7 +87,6 @@
     "5174563:Day-To-Day",
     "5203685:Day-To-Day",
     "5214637:Out",
-    "5214640:Out",
     "5231919:Out",
     "5279129:Out",
     "5279130:Out",
@@ -1109,17 +1109,6 @@
       "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
       "return_date": "2026-12-15"
     },
-    "5214640": {
-      "last": "2026-12-06",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
-      "return_date": "2026-12-16"
-    },
     "5231919": {
       "last": "2026-11-26",
       "name": "Karim Lopez",
@@ -1298,6 +1287,7 @@
     "3934672": "2026-12-14",
     "5214640": "2026-12-14",
     "5231919": "2026-12-14",
-    "6585": "2026-12-14"
+    "6585": "2026-12-14",
+    "3059318": "2026-12-14"
   }
 }
