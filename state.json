@@ -73,7 +73,7 @@
     "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
-    "5044385:Day-To-Day",
+    "5044385:Out",
     "5061575:Out",
     "5061603:Out",
     "5093267:Day-To-Day",
@@ -984,10 +984,10 @@
       "team": "CHI",
       "tid": "4",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Miller (illness) is listed as out for Sunday's game versus Houston.",
-      "return_date": "2026-12-14"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Miller (illness) has been ruled out for Monday's game against the Heat.",
+      "return_date": "2026-12-16"
     },
     "5093267": {
       "last": "2026-12-11",
