@@ -42,7 +42,7 @@
     "4432573:Out",
     "4432811:Out",
     "4432816:Out",
-    "4432847:Day-To-Day",
+    "4432847:Out",
     "4432907:Out",
     "4433076:Out",
     "4433255:Out",
@@ -961,10 +961,10 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Shannon (wrist) won't play Saturday against the Suns.",
-      "return_date": "2026-12-14"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
+      "return_date": "2026-12-16"
     },
     "4566434": {
       "last": "2026-12-11",
