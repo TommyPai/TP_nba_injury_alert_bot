@@ -92,7 +92,6 @@
     "5279133:Day-To-Day",
     "6430:Out",
     "6442:Day-To-Day",
-    "6450:Out",
     "6580:Out",
     "6589:Day-To-Day",
     "6606:Out"
@@ -650,18 +649,6 @@
       "return_date": "2026-12-15",
       "pre_alerted": true
     },
-    "6450": {
-      "last": "2026-10-23",
-      "name": "Kawhi Leonard",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
-      "return_date": "2026-12-22",
-      "pre_alerted": true
-    },
     "4277961": {
       "last": "2026-10-27",
       "name": "Jaren Jackson Jr.",
@@ -670,7 +657,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+      "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
       "return_date": "2026-12-23",
       "pre_alerted": true
     },
@@ -820,7 +807,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+      "comment": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
       "return_date": "2026-12-14"
     },
     "3995": {
