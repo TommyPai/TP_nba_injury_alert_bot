@@ -3,7 +3,7 @@
     "2490149:Out",
     "2528426:Out",
     "2595516:Out",
-    "2596112:Out",
+    "2596112:Day-To-Day",
     "2990962:Out",
     "3102531:Out",
     "3133628:Out",
@@ -26,7 +26,7 @@
     "4251:Out",
     "4277843:Day-To-Day",
     "4277961:Out",
-    "4278562:Out",
+    "4278562:Day-To-Day",
     "4395723:Out",
     "4396818:Out",
     "4396993:Out",
@@ -88,6 +88,7 @@
     "5174563:Day-To-Day",
     "5203685:Day-To-Day",
     "5214637:Out",
+    "5214640:Out",
     "5279129:Out",
     "5279130:Out",
     "5279133:Day-To-Day",
@@ -828,8 +829,8 @@
       "team": "DET",
       "tid": "8",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Green (groin) is out for Sunday's game in Indiana.",
       "return_date": "2026-12-14"
     },
@@ -861,8 +862,8 @@
       "team": "DET",
       "tid": "8",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
       "return_date": "2026-12-14"
     },
@@ -1130,6 +1131,17 @@
       "alerted": false,
       "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
       "return_date": "2026-12-15"
+    },
+    "5214640": {
+      "last": "2026-12-06",
+      "name": "Kasparas Jakucionis",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+      "return_date": "2026-12-16"
     }
   },
   "mine_cache": {
@@ -1294,6 +1306,7 @@
     "4870562": "2026-12-14",
     "4701208": "2026-12-14",
     "5203685": "2026-12-14",
-    "3934672": "2026-12-14"
+    "3934672": "2026-12-14",
+    "5214640": "2026-12-14"
   }
 }
