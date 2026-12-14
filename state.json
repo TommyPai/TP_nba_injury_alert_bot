@@ -2,7 +2,7 @@
   "seen": [
     "2490149:Out",
     "2528426:Out",
-    "2596112:Day-To-Day",
+    "2596112:Out",
     "2990962:Out",
     "3059318:Day-To-Day",
     "3102531:Out",
@@ -26,7 +26,7 @@
     "4222252:Day-To-Day",
     "4277843:Day-To-Day",
     "4277961:Out",
-    "4278562:Day-To-Day",
+    "4278562:Out",
     "4351852:Out",
     "4395625:Out",
     "4395723:Out",
@@ -280,8 +280,8 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Duren (ankle) won't play Sunday against the Pacers.",
-      "return_date": "2026-12-14",
+      "comment": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
+      "return_date": "2026-12-16",
       "pre_alerted": true
     },
     "4432166": {
@@ -817,10 +817,10 @@
       "team": "DET",
       "tid": "8",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Green (groin) is out for Sunday's game in Indiana.",
-      "return_date": "2026-12-14"
+      "return_date": "2026-12-16"
     },
     "4997538": {
       "last": "2026-12-01",
@@ -850,10 +850,10 @@
       "team": "DET",
       "tid": "8",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
-      "return_date": "2026-12-14"
+      "return_date": "2026-12-16"
     },
     "3945274": {
       "last": "2026-12-07",
