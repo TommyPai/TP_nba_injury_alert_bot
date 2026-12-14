@@ -6,6 +6,7 @@
     "2990962:Out",
     "2991230:Out",
     "3059318:Day-To-Day",
+    "3064560:Out",
     "3102531:Out",
     "3133628:Out",
     "3134903:Day-To-Day",
@@ -1133,6 +1134,17 @@
       "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
       "return_date": "2026-12-16",
       "pre_alerted": true
+    },
+    "3064560": {
+      "last": "2026-12-14",
+      "name": "Luke Kornet",
+      "team": "SA",
+      "tid": "24",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kornet (personal) is not listed on the injury report for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
+      "return_date": "2026-12-16"
     }
   },
   "mine_cache": {
@@ -1256,7 +1268,7 @@
     "4065733": "2026-12-14",
     "4903027": "2026-12-09",
     "6475": "2026-12-10",
-    "3064560": "2026-12-12",
+    "3064560": "2026-12-14",
     "4066457": "2026-12-10",
     "5037871": "2026-12-14",
     "4395723": "2026-12-14",
