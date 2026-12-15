@@ -93,6 +93,7 @@
     "5289900:Day-To-Day",
     "6430:Out",
     "6442:Day-To-Day",
+    "6450:Out",
     "6580:Out",
     "6606:Out"
   ],
@@ -1130,6 +1131,18 @@
       "comment": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
       "return_date": "2026-12-17",
       "pre_alerted": true
+    },
+    "6450": {
+      "last": "2026-10-23",
+      "name": "Kawhi Leonard",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
+      "return_date": "2026-12-22",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
@@ -1219,7 +1232,7 @@
     "3907387": "2026-12-15",
     "6440": "2026-12-13",
     "5101845": "2026-12-15",
-    "6450": "2026-12-14",
+    "6450": "2026-12-15",
     "4395625": "2026-12-15",
     "3133602": "2026-12-13",
     "4066336": "2026-12-11",
