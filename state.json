@@ -69,6 +69,7 @@
     "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
+    "5041953:Day-To-Day",
     "5044385:Out",
     "5061575:Out",
     "5061603:Out",
@@ -91,7 +92,6 @@
     "6430:Out",
     "6442:Out",
     "6580:Out",
-    "6589:Day-To-Day",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -885,17 +885,6 @@
       "alerted": false,
       "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
       "return_date": "2026-12-16"
-    },
-    "6589": {
-      "last": "2026-12-08",
-      "name": "Draymond Green",
-      "team": "GS",
-      "tid": "9",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
-      "return_date": "2026-12-14"
     },
     "3134907": {
       "last": "2026-12-11",
