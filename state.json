@@ -86,6 +86,7 @@
     "5148538:Out",
     "5160992:Day-To-Day",
     "5214637:Out",
+    "5214640:Day-To-Day",
     "5217746:Out",
     "5231919:Day-To-Day",
     "5279129:Out",
@@ -545,7 +546,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
-      "return_date": "2026-12-16",
+      "return_date": "2026-12-23",
       "pre_alerted": true
     },
     "4871141": {
@@ -718,7 +719,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
-      "return_date": "2026-12-16",
+      "return_date": "2026-12-23",
       "pre_alerted": true
     },
     "4683634": {
@@ -1283,7 +1284,7 @@
     "4701208": "2026-12-14",
     "5203685": "2026-12-15",
     "3934672": "2026-12-15",
-    "5214640": "2026-12-14",
+    "5214640": "2026-12-15",
     "5231919": "2026-12-15",
     "6585": "2026-12-15",
     "3059318": "2026-12-14",
