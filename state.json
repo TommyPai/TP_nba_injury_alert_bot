@@ -86,7 +86,6 @@
     "5231919:Out",
     "5279129:Out",
     "5279130:Out",
-    "5279133:Day-To-Day",
     "6430:Out",
     "6442:Out",
     "6580:Out",
@@ -838,17 +837,6 @@
       "alerted": false,
       "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
       "return_date": "2027-01-01"
-    },
-    "5279133": {
-      "last": "2026-12-07",
-      "name": "Joan Beringer",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Beringer (knee) won't play in Saturday's game against the Suns.",
-      "return_date": "2026-12-14"
     },
     "3913174": {
       "last": "2026-12-06",
