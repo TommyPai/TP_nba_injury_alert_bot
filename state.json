@@ -31,7 +31,7 @@
     "4396993:Day-To-Day",
     "4431684:Out",
     "4431736:Day-To-Day",
-    "4431823:Day-To-Day",
+    "4431823:Out",
     "4432158:Day-To-Day",
     "4432166:Out",
     "4432171:Out",
@@ -93,7 +93,7 @@
     "5279129:Out",
     "5279130:Out",
     "5279133:Day-To-Day",
-    "5289900:Day-To-Day",
+    "5289900:Out",
     "6430:Out",
     "6442:Day-To-Day",
     "6450:Out",
@@ -708,7 +708,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+      "comment": "Clarkson (right plantar fasciitis) is out for Wednesday's game against the Pelicans.",
       "return_date": "2026-12-21",
       "pre_alerted": true
     },
@@ -853,10 +853,10 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
-      "return_date": "2026-12-16"
+      "status": "Out",
+      "alerted": false,
+      "comment": "McBride (groin) won't play Wednesday in New Orleans.",
+      "return_date": "2026-12-18"
     },
     "4066259": {
       "last": "2026-12-09",
@@ -1148,6 +1148,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
+      "return_date": "2026-12-18"
+    },
+    "5289900": {
+      "last": "2026-12-15",
+      "name": "Mohamed Diawara",
+      "team": "NY",
+      "tid": "18",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Diawara won't return to Monday's game against the Rockets due to a left calf injury. He ends the night with zero points (0-3 FG, 0-3 3Pt) and two rebounds in eight minutes.",
       "return_date": "2026-12-18"
     }
   },
