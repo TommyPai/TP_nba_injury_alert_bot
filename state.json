@@ -61,7 +61,7 @@
     "4701232:Out",
     "4712863:Out",
     "4871141:Out",
-    "4871144:Day-To-Day",
+    "4871144:Out",
     "4873201:Out",
     "4914336:Out",
     "4997537:Out",
@@ -1138,6 +1138,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
+      "return_date": "2026-12-16"
+    },
+    "4871144": {
+      "last": "2026-12-13",
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "tid": "10",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Sengun (illness) is listed as out for Monday's game against New York.",
       "return_date": "2026-12-16"
     }
   },
