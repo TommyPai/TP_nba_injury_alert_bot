@@ -26,7 +26,6 @@
     "4278078:Day-To-Day",
     "4278562:Out",
     "4278585:Day-To-Day",
-    "4395625:Day-To-Day",
     "4395723:Out",
     "4396818:Out",
     "4396993:Day-To-Day",
@@ -987,17 +986,6 @@
       "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
       "return_date": "2026-12-16",
       "pre_alerted": true
-    },
-    "4395625": {
-      "last": "2026-12-13",
-      "name": "RJ Barrett",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-      "return_date": "2026-12-16"
     },
     "4397688": {
       "last": "2026-12-13",
