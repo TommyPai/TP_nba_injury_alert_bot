@@ -25,6 +25,7 @@
     "4222252:Day-To-Day",
     "4278078:Day-To-Day",
     "4278562:Out",
+    "4278585:Day-To-Day",
     "4351852:Day-To-Day",
     "4395625:Day-To-Day",
     "4395723:Out",
@@ -39,7 +40,7 @@
     "4432247:Out",
     "4432573:Out",
     "4432811:Out",
-    "4432847:Out",
+    "4432847:Day-To-Day",
     "4432848:Day-To-Day",
     "4432907:Out",
     "4433076:Out",
@@ -68,7 +69,7 @@
     "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
-    "5041953:Out",
+    "5041953:Day-To-Day",
     "5041955:Day-To-Day",
     "5044385:Out",
     "5061575:Out",
@@ -879,8 +880,8 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
       "return_date": "2026-12-16"
     },
@@ -1101,8 +1102,8 @@
       "team": "PHX",
       "tid": "21",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
       "return_date": "2026-12-16"
     },
@@ -1291,6 +1292,7 @@
     "5149115": "2026-12-15",
     "4431736": "2026-12-15",
     "5041955": "2026-12-15",
-    "5289900": "2026-12-15"
+    "5289900": "2026-12-15",
+    "4278585": "2026-12-15"
   }
 }
