@@ -25,7 +25,7 @@
     "4222252:Day-To-Day",
     "4278078:Day-To-Day",
     "4278562:Out",
-    "4278585:Day-To-Day",
+    "4278585:Out",
     "4395723:Out",
     "4396818:Out",
     "4396993:Day-To-Day",
@@ -68,7 +68,7 @@
     "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
-    "5041953:Day-To-Day",
+    "5041953:Out",
     "5041955:Out",
     "5044385:Out",
     "5061575:Out",
@@ -86,6 +86,7 @@
     "5148538:Out",
     "5157066:Out",
     "5160992:Day-To-Day",
+    "5164559:Day-To-Day",
     "5214637:Out",
     "5214640:Day-To-Day",
     "5217746:Out",
@@ -283,7 +284,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
+      "comment": "Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
       "return_date": "2026-12-16",
       "pre_alerted": true
     },
@@ -777,8 +778,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Green (adductor) has been ruled out for Monday's game against the Nets.",
-      "return_date": "2026-12-16"
+      "comment": "Green (adductor) is out for Wednesday's game versus the Suns.",
+      "return_date": "2026-12-18"
     },
     "4997538": {
       "last": "2026-12-01",
@@ -811,7 +812,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
+      "comment": "Reed (ankle) won't play in Wednesday's game against the Suns.",
       "return_date": "2026-12-18"
     },
     "3945274": {
@@ -1053,10 +1054,10 @@
       "team": "PHX",
       "tid": "21",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
-      "return_date": "2026-12-16"
+      "return_date": "2026-12-18"
     },
     "4871144": {
       "last": "2026-12-13",
@@ -1138,6 +1139,17 @@
       "comment": "Furphy has been assigned to the Noblesville Boom of the G League on Sunday",
       "return_date": "2026-12-16",
       "pre_alerted": true
+    },
+    "4278585": {
+      "last": "2026-12-15",
+      "name": "Collin Gillespie",
+      "team": "PHX",
+      "tid": "21",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Gillespie suffered a right ankle sprain during Monday's game against Atlanta, Hayden Cilley of ClutchPoints.com reports.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
@@ -1317,6 +1329,7 @@
     "4278585": "2026-12-15",
     "4596528": "2026-12-15",
     "3078576": "2026-12-15",
-    "5160992": "2026-12-15"
+    "5160992": "2026-12-15",
+    "5164559": "2026-12-15"
   }
 }
