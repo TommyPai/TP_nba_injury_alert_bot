@@ -89,7 +89,7 @@
     "5164559:Day-To-Day",
     "5214637:Out",
     "5217746:Out",
-    "5231919:Day-To-Day",
+    "5231919:Out",
     "5279129:Out",
     "5279130:Out",
     "5279133:Day-To-Day",
@@ -985,10 +985,10 @@
       "team": "MEM",
       "tid": "29",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
-      "return_date": "2026-12-16",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.",
+      "return_date": "2026-12-21",
       "pre_alerted": true
     },
     "4432848": {
