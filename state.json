@@ -29,7 +29,6 @@
     "4395723:Out",
     "4396818:Out",
     "4396993:Day-To-Day",
-    "4397688:Day-To-Day",
     "4431684:Out",
     "4431736:Day-To-Day",
     "4431823:Day-To-Day",
@@ -813,7 +812,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
-      "return_date": "2026-12-16"
+      "return_date": "2026-12-18"
     },
     "3945274": {
       "last": "2026-12-07",
@@ -991,17 +990,6 @@
       "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
       "return_date": "2026-12-16",
       "pre_alerted": true
-    },
-    "4397688": {
-      "last": "2026-12-13",
-      "name": "Trey Murphy III",
-      "team": "BKN",
-      "tid": "17",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murphy (knees) has been ruled out for Monday's game against the Pistons.",
-      "return_date": "2026-12-16"
     },
     "2991230": {
       "last": "2026-12-13",
