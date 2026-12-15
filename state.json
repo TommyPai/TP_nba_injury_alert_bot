@@ -71,7 +71,7 @@
     "5037871:Day-To-Day",
     "5041935:Out",
     "5041953:Day-To-Day",
-    "5041955:Day-To-Day",
+    "5041955:Out",
     "5044385:Out",
     "5061575:Out",
     "5061603:Out",
@@ -1144,6 +1144,17 @@
       "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
       "return_date": "2026-12-22",
       "pre_alerted": true
+    },
+    "5041955": {
+      "last": "2026-12-15",
+      "name": "Darryn Peterson",
+      "team": "UTAH",
+      "tid": "26",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal",
+      "return_date": "2026-12-23"
     }
   },
   "mine_cache": {
