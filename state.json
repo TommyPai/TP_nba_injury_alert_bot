@@ -12,6 +12,7 @@
     "3150844:Out",
     "3907387:Out",
     "3912848:Out",
+    "3913174:Out",
     "3917376:Out",
     "3934673:Out",
     "3945274:Out",
@@ -1104,6 +1105,17 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Sengun (illness) is listed as out for Monday's game against New York.",
+      "return_date": "2026-12-16"
+    },
+    "3913174": {
+      "last": "2026-12-06",
+      "name": "Luke Kennard",
+      "team": "PHX",
+      "tid": "21",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
       "return_date": "2026-12-16"
     }
   },
