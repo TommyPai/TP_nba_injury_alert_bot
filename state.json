@@ -84,6 +84,7 @@
     "5106268:Out",
     "5107251:Out",
     "5148538:Out",
+    "5160992:Day-To-Day",
     "5214637:Out",
     "5217746:Out",
     "5231919:Day-To-Day",
@@ -532,7 +533,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
-      "return_date": "2026-12-16",
+      "return_date": "2026-12-23",
       "pre_alerted": true
     },
     "5214637": {
@@ -1299,6 +1300,7 @@
     "5289900": "2026-12-15",
     "4278585": "2026-12-15",
     "4596528": "2026-12-15",
-    "3078576": "2026-12-15"
+    "3078576": "2026-12-15",
+    "5160992": "2026-12-15"
   }
 }
