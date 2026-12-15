@@ -4,7 +4,6 @@
     "2528426:Out",
     "2596112:Out",
     "2990962:Out",
-    "2991230:Day-To-Day",
     "3064560:Out",
     "3078576:Day-To-Day",
     "3102531:Out",
@@ -56,7 +55,7 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
-    "4683774:Day-To-Day",
+    "4683774:Out",
     "4701230:Out",
     "4701232:Out",
     "4712863:Out",
@@ -733,7 +732,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
+      "comment": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
       "return_date": "2026-12-18",
       "pre_alerted": true
     },
@@ -789,8 +788,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
-      "return_date": "2026-12-16",
+      "comment": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
+      "return_date": "2026-12-18",
       "pre_alerted": true
     },
     "4065733": {
@@ -992,17 +991,6 @@
       "return_date": "2026-12-16",
       "pre_alerted": true
     },
-    "2991230": {
-      "last": "2026-12-13",
-      "name": "Fred VanVleet",
-      "team": "HOU",
-      "tid": "10",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
-      "return_date": "2026-12-16"
-    },
     "4432848": {
       "last": "2026-12-12",
       "name": "Jaime Jaquez Jr.",
@@ -1020,10 +1008,10 @@
       "team": "LAL",
       "tid": "13",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
-      "return_date": "2026-12-16",
+      "status": "Out",
+      "alerted": false,
+      "comment": "James (illness) is out for Wednesday's game in Minnesota.",
+      "return_date": "2026-12-18",
       "pre_alerted": true
     },
     "3064560": {
