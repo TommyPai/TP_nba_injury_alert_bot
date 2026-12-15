@@ -30,7 +30,6 @@
     "4395723:Out",
     "4396818:Out",
     "4396993:Day-To-Day",
-    "4397020:Out",
     "4397688:Out",
     "4431684:Out",
     "4431823:Out",
@@ -69,7 +68,7 @@
     "4997538:Out",
     "5037871:Day-To-Day",
     "5041935:Out",
-    "5041953:Day-To-Day",
+    "5041953:Out",
     "5044385:Out",
     "5061575:Out",
     "5061603:Out",
@@ -775,17 +774,6 @@
       "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
       "return_date": "2027-03-02"
     },
-    "4397020": {
-      "last": "2026-12-03",
-      "name": "Luguentz Dort",
-      "team": "ATL",
-      "tid": "1",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
-      "return_date": ""
-    },
     "3995": {
       "last": "2026-12-04",
       "name": "Jrue Holiday",
@@ -1139,6 +1127,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
+      "return_date": "2026-12-16"
+    },
+    "5041953": {
+      "last": "2026-12-13",
+      "name": "Koa Peat",
+      "team": "PHX",
+      "tid": "21",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
       "return_date": "2026-12-16"
     }
   },
