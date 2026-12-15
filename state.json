@@ -83,6 +83,7 @@
     "5105806:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
+    "5108024:Out",
     "5148538:Out",
     "5160992:Day-To-Day",
     "5214637:Out",
@@ -97,6 +98,7 @@
     "6442:Day-To-Day",
     "6450:Out",
     "6580:Out",
+    "6589:Day-To-Day",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1123,6 +1125,18 @@
       "alerted": false,
       "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
       "return_date": "2026-12-23"
+    },
+    "5108024": {
+      "last": "2026-11-28",
+      "name": "Yanic Konan Niederhauser",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
+      "return_date": "2026-12-15",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
@@ -1173,7 +1187,7 @@
     "4396993": "2026-12-15",
     "5157066": "2026-12-14",
     "4433076": "2026-12-15",
-    "5108024": "2026-12-14",
+    "5108024": "2026-12-15",
     "6580": "2026-12-15",
     "4396818": "2026-12-15",
     "4431785": "2026-12-09",
