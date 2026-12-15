@@ -88,7 +88,6 @@
     "5160992:Day-To-Day",
     "5164559:Day-To-Day",
     "5214637:Out",
-    "5214640:Day-To-Day",
     "5217746:Out",
     "5231919:Day-To-Day",
     "5279129:Out",
@@ -512,7 +511,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orl",
+      "comment": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
       "return_date": "2026-12-23",
       "pre_alerted": true
     },
@@ -536,7 +535,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+      "comment": "Isaac (knee) won't play Wednesday versus the Cavs.",
       "return_date": "2026-12-29",
       "pre_alerted": true
     },
@@ -549,7 +548,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
-      "return_date": "2026-12-23",
+      "return_date": "2027-01-06",
       "pre_alerted": true
     },
     "4871141": {
@@ -1056,7 +1055,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
+      "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
       "return_date": "2026-12-18"
     },
     "4871144": {
@@ -1078,7 +1077,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
+      "comment": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
       "return_date": "2026-12-16"
     },
     "5217746": {
@@ -1136,8 +1135,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Furphy has been assigned to the Noblesville Boom of the G League on Sunday",
-      "return_date": "2026-12-16",
+      "comment": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
+      "return_date": "2026-12-17",
       "pre_alerted": true
     },
     "4278585": {
@@ -1148,7 +1147,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Gillespie suffered a right ankle sprain during Monday's game against Atlanta, Hayden Cilley of ClutchPoints.com reports.",
+      "comment": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
       "return_date": "2026-12-18"
     }
   },
