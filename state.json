@@ -85,6 +85,7 @@
     "5107251:Out",
     "5148538:Out",
     "5214637:Out",
+    "5217746:Out",
     "5231919:Day-To-Day",
     "5279129:Out",
     "5279130:Out",
@@ -1117,10 +1118,22 @@
       "alerted": false,
       "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
       "return_date": "2026-12-16"
+    },
+    "5217746": {
+      "last": "2026-11-26",
+      "name": "Yang Hansen",
+      "team": "POR",
+      "tid": "22",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
+      "return_date": "2026-12-17",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
-    "t": 1797306030.1180332,
+    "t": 1797347124.827726,
     "ids": [
       "2991350",
       "3934719",
@@ -1199,7 +1212,7 @@
     "4871141": "2026-12-15",
     "4701232": "2026-12-15",
     "6606": "2026-12-15",
-    "5217746": "2026-12-10",
+    "5217746": "2026-12-15",
     "4578893": "2026-12-15",
     "4914336": "2026-12-15",
     "3064440": "2026-12-13",
