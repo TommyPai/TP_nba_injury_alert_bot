@@ -23,7 +23,6 @@
     "4066259:Out",
     "4066354:Out",
     "4222252:Day-To-Day",
-    "4277961:Out",
     "4278562:Out",
     "4351852:Out",
     "4395625:Out",
@@ -32,6 +31,7 @@
     "4396993:Day-To-Day",
     "4397688:Out",
     "4431684:Out",
+    "4431736:Day-To-Day",
     "4431823:Out",
     "4432166:Out",
     "4432171:Out",
@@ -571,7 +571,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
+      "comment": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
       "return_date": "2026-12-15",
       "pre_alerted": true
     },
@@ -618,18 +618,6 @@
       "alerted": false,
       "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
       "return_date": "2027-01-01",
-      "pre_alerted": true
-    },
-    "4277961": {
-      "last": "2026-10-27",
-      "name": "Jaren Jackson Jr.",
-      "team": "UTAH",
-      "tid": "26",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
-      "return_date": "2026-12-14",
       "pre_alerted": true
     },
     "4997537": {
@@ -768,7 +756,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+      "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
       "return_date": "2026-12-17"
     },
     "2596112": {
@@ -1297,6 +1285,7 @@
     "4432848": "2026-12-15",
     "4683774": "2026-12-15",
     "5041953": "2026-12-15",
-    "5149115": "2026-12-15"
+    "5149115": "2026-12-15",
+    "4431736": "2026-12-15"
   }
 }
