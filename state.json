@@ -38,7 +38,6 @@
     "4432247:Out",
     "4432573:Out",
     "4432811:Out",
-    "4432816:Out",
     "4432847:Out",
     "4432848:Out",
     "4432907:Out",
@@ -426,18 +425,6 @@
       "alerted": false,
       "comment": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
       "return_date": "2026-12-16",
-      "pre_alerted": true
-    },
-    "4432816": {
-      "last": "2026-11-26",
-      "name": "LaMelo Ball",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
-      "return_date": "2026-12-14",
       "pre_alerted": true
     },
     "3934673": {
