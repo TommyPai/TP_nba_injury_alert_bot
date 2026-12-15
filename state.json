@@ -66,7 +66,7 @@
     "4997528:Day-To-Day",
     "4997537:Out",
     "4997538:Out",
-    "5037871:Day-To-Day",
+    "5037871:Out",
     "5041935:Out",
     "5041953:Out",
     "5041955:Out",
@@ -974,10 +974,10 @@
       "team": "SA",
       "tid": "24",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
-      "return_date": "2026-12-15"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
+      "return_date": "2026-12-16"
     },
     "5231919": {
       "last": "2026-11-26",
