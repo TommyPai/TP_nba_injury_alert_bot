@@ -40,7 +40,7 @@
     "4432573:Out",
     "4432811:Out",
     "4432847:Day-To-Day",
-    "4432848:Day-To-Day",
+    "4432848:Out",
     "4432907:Out",
     "4433076:Out",
     "4433255:Out",
@@ -85,6 +85,7 @@
     "5107251:Out",
     "5108024:Out",
     "5148538:Out",
+    "5157066:Out",
     "5160992:Day-To-Day",
     "5214637:Out",
     "5214640:Day-To-Day",
@@ -1019,10 +1020,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
-      "return_date": "2026-12-16"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
+      "return_date": "2026-12-18"
     },
     "4683774": {
       "last": "2026-11-19",
@@ -1135,7 +1136,19 @@
       "status": "Out",
       "alerted": false,
       "comment": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
-      "return_date": "2026-12-15",
+      "return_date": "2026-12-18",
+      "pre_alerted": true
+    },
+    "5157066": {
+      "last": "",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Furphy has been assigned to the Noblesville Boom of the G League on Sunday",
+      "return_date": "2026-12-16",
       "pre_alerted": true
     }
   },
@@ -1185,7 +1198,7 @@
     "4432171": "2026-12-15",
     "6430": "2026-12-15",
     "4396993": "2026-12-15",
-    "5157066": "2026-12-14",
+    "5157066": "2026-12-15",
     "4433076": "2026-12-15",
     "5108024": "2026-12-15",
     "6580": "2026-12-15",
