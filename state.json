@@ -11,7 +11,6 @@
     "3134907:Day-To-Day",
     "3150844:Out",
     "3907387:Out",
-    "3912848:Out",
     "3913174:Out",
     "3917376:Out",
     "3934673:Out",
@@ -681,19 +680,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",
-      "return_date": "2026-12-17",
-      "pre_alerted": true
-    },
-    "3912848": {
-      "last": "2026-11-25",
-      "name": "Dean Wade",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Wade (hamstring) won't play in Monday's game against Orlando.",
+      "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
       "return_date": "2026-12-17",
       "pre_alerted": true
     },
@@ -1157,7 +1144,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
+      "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
       "return_date": "2026-12-25"
     },
     "3078576": {
