@@ -33,6 +33,7 @@
     "4431893:Day-To-Day",
     "4432166:Out",
     "4432171:Out",
+    "4432194:Day-To-Day",
     "4432247:Out",
     "4432573:Out",
     "4432811:Out",
@@ -60,6 +61,7 @@
     "4712863:Out",
     "4871141:Out",
     "4871144:Day-To-Day",
+    "4873090:Out",
     "4873201:Out",
     "4914336:Out",
     "4997537:Out",
@@ -670,7 +672,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
-      "return_date": "2026-12-17",
+      "return_date": "2026-12-21",
       "pre_alerted": true
     },
     "3917376": {
@@ -1158,6 +1160,17 @@
       "alerted": false,
       "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
       "return_date": "2026-12-18"
+    },
+    "4873090": {
+      "last": "2026-12-15",
+      "name": "Labaron Philon Jr.",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Philon ended with seven points (3-6 FG, 0-1 3Pt, 1-2 FT), two assists and two steals across 14 minutes during Monday's 133-101 loss to Orlando.",
+      "return_date": "2026-12-17"
     }
   },
   "mine_cache": {
@@ -1344,6 +1357,7 @@
     "3975": "2026-12-16",
     "5170947": "2026-12-16",
     "4431893": "2026-12-16",
-    "4395702": "2026-12-16"
+    "4395702": "2026-12-16",
+    "4873090": "2026-12-16"
   }
 }
