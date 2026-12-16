@@ -73,7 +73,7 @@
     "5041955:Out",
     "5061575:Out",
     "5061603:Out",
-    "5093267:Day-To-Day",
+    "5093267:Out",
     "5095151:Out",
     "5101845:Out",
     "5104157:Day-To-Day",
@@ -900,10 +900,10 @@
       "team": "TOR",
       "tid": "28",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
-      "return_date": "2026-12-16"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
+      "return_date": "2026-12-18"
     },
     "4222252": {
       "last": "2026-12-11",
