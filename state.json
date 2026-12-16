@@ -4,7 +4,7 @@
     "2528426:Out",
     "2596112:Out",
     "2990962:Out",
-    "3064560:Out",
+    "3064560:Day-To-Day",
     "3078576:Day-To-Day",
     "3102531:Out",
     "3133628:Out",
@@ -65,7 +65,7 @@
     "4997528:Day-To-Day",
     "4997537:Out",
     "4997538:Out",
-    "5037871:Out",
+    "5037871:Day-To-Day",
     "5041935:Out",
     "5041953:Out",
     "5041955:Out",
@@ -974,8 +974,8 @@
       "team": "SA",
       "tid": "24",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
       "return_date": "2026-12-16"
     },
@@ -1020,8 +1020,8 @@
       "team": "SA",
       "tid": "24",
       "pos": "C",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
       "return_date": "2026-12-16"
     },
@@ -1152,7 +1152,7 @@
     }
   },
   "mine_cache": {
-    "t": 1797369925.15965,
+    "t": 1797433833.4532423,
     "ids": [
       "2991350",
       "3934719",
