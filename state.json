@@ -48,7 +48,6 @@
     "4592829:Out",
     "4593803:Out",
     "4594268:Out",
-    "4594327:Day-To-Day",
     "4596528:Day-To-Day",
     "4606840:Out",
     "4683634:Out",
@@ -921,17 +920,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
-      "return_date": "2026-12-16"
-    },
-    "4594327": {
-      "last": "2026-12-11",
-      "name": "Keegan Murray",
-      "team": "SAC",
-      "tid": "23",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
       "return_date": "2026-12-16"
     },
     "5037871": {
