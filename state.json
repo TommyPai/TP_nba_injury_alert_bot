@@ -47,6 +47,7 @@
     "4592427:Out",
     "4592492:Day-To-Day",
     "4592829:Out",
+    "4593016:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
     "4596528:Day-To-Day",
@@ -224,7 +225,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",
+      "comment": "Wilson (hand) was recalled from the G League's Windy City Bulls on Wednesday, Joe Cowley of the Chicago Sun-Times reports.",
       "return_date": "2027-01-02",
       "pre_alerted": true
     },
