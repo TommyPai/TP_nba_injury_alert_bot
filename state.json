@@ -23,7 +23,7 @@
     "4066259:Out",
     "4066354:Day-To-Day",
     "4222252:Day-To-Day",
-    "4278078:Day-To-Day",
+    "4278078:Out",
     "4278562:Out",
     "4278585:Out",
     "4395723:Out",
@@ -257,8 +257,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
-      "return_date": "2026-12-16",
+      "comment": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
+      "return_date": "2026-12-17",
       "pre_alerted": true
     },
     "5148538": {
@@ -1137,6 +1137,17 @@
       "alerted": false,
       "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
       "return_date": "2026-12-18"
+    },
+    "4278078": {
+      "last": "2026-12-15",
+      "name": "P.J. Washington",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
+      "return_date": "2026-12-17"
     }
   },
   "mine_cache": {
