@@ -25,7 +25,7 @@
     "4278078:Out",
     "4278562:Out",
     "4278585:Out",
-    "4395702:Day-To-Day",
+    "4395702:Out",
     "4395723:Out",
     "4396818:Out",
     "4396993:Day-To-Day",
@@ -42,7 +42,6 @@
     "4432907:Out",
     "4433076:Out",
     "4433255:Out",
-    "4433621:Out",
     "4566434:Out",
     "4578893:Out",
     "4592427:Out",
@@ -191,7 +190,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
+      "comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
       "return_date": "2026-12-18",
       "pre_alerted": true
     },
@@ -276,18 +275,6 @@
       "alerted": false,
       "comment": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
       "return_date": "2026-12-22",
-      "pre_alerted": true
-    },
-    "4433621": {
-      "last": "2026-10-24",
-      "name": "Jalen Duren",
-      "team": "DET",
-      "tid": "8",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
-      "return_date": "2026-12-16",
       "pre_alerted": true
     },
     "4432166": {
@@ -1221,6 +1208,17 @@
       "comment": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
       "return_date": "2026-12-17",
       "pre_alerted": true
+    },
+    "4395702": {
+      "last": "2026-12-15",
+      "name": "Isaiah Joe",
+      "team": "DET",
+      "tid": "8",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Joe (illness) is questionable for Wednesday's game versus Phoenix.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
