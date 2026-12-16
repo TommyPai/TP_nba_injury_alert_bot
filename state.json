@@ -36,7 +36,7 @@
     "4432247:Out",
     "4432573:Out",
     "4432811:Out",
-    "4432847:Day-To-Day",
+    "4432847:Out",
     "4432848:Out",
     "4432907:Out",
     "4433076:Out",
@@ -45,6 +45,7 @@
     "4566434:Out",
     "4578893:Out",
     "4592427:Out",
+    "4592492:Day-To-Day",
     "4592829:Out",
     "4593803:Out",
     "4594268:Out",
@@ -863,10 +864,10 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
-      "return_date": "2026-12-16"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
+      "return_date": "2026-12-18"
     },
     "4566434": {
       "last": "2026-12-11",
@@ -1369,6 +1370,7 @@
     "5170947": "2026-12-16",
     "4431893": "2026-12-16",
     "4395702": "2026-12-16",
-    "4873090": "2026-12-16"
+    "4873090": "2026-12-16",
+    "4592492": "2026-12-16"
   }
 }
