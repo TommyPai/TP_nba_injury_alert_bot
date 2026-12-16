@@ -5,7 +5,7 @@
     "2596112:Out",
     "2990962:Out",
     "3064560:Day-To-Day",
-    "3078576:Day-To-Day",
+    "3078576:Out",
     "3102531:Out",
     "3133628:Out",
     "3134907:Day-To-Day",
@@ -21,7 +21,6 @@
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
-    "4066354:Day-To-Day",
     "4222252:Day-To-Day",
     "4278078:Out",
     "4278562:Out",
@@ -901,17 +900,6 @@
       "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
       "return_date": "2026-12-26"
     },
-    "4066354": {
-      "last": "2026-12-12",
-      "name": "Payton Pritchard",
-      "team": "BOS",
-      "tid": "2",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
-      "return_date": "2026-12-16"
-    },
     "5093267": {
       "last": "2026-12-11",
       "name": "Collin Murray-Boyles",
@@ -1171,6 +1159,17 @@
       "alerted": false,
       "comment": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
       "return_date": "2026-12-25"
+    },
+    "3078576": {
+      "last": "2026-12-15",
+      "name": "Derrick White",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
