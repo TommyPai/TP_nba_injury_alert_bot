@@ -47,7 +47,6 @@
     "4592427:Out",
     "4592492:Day-To-Day",
     "4592829:Out",
-    "4593016:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
     "4596528:Day-To-Day",
@@ -226,7 +225,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",
-      "return_date": "2026-12-21",
+      "return_date": "2027-01-02",
       "pre_alerted": true
     },
     "5106268": {
@@ -757,7 +756,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
+      "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
       "return_date": "2026-12-17"
     },
     "2596112": {
@@ -1025,7 +1024,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
-      "return_date": "2026-12-17",
+      "return_date": "2026-12-19",
       "pre_alerted": true
     },
     "6450": {
