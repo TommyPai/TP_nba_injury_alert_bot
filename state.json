@@ -31,7 +31,7 @@
     "4396993:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
-    "4431893:Day-To-Day",
+    "4431893:Out",
     "4432166:Out",
     "4432171:Out",
     "4432247:Out",
@@ -1104,7 +1104,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
+      "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
       "return_date": "2026-12-26"
     },
     "5105806": {
@@ -1217,7 +1217,18 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Joe (illness) is questionable for Wednesday's game versus Phoenix.",
+      "comment": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
+      "return_date": "2026-12-18"
+    },
+    "4431893": {
+      "last": "2026-12-15",
+      "name": "Jamison Battle",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",
       "return_date": "2026-12-18"
     }
   },
