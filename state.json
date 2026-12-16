@@ -21,8 +21,9 @@
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
-    "4066436:Day-To-Day",
+    "4066436:Out",
     "4222252:Day-To-Day",
+    "4251:Out",
     "4278078:Out",
     "4278562:Out",
     "4278585:Out",
@@ -101,7 +102,6 @@
     "6440:Out",
     "6450:Out",
     "6580:Out",
-    "6589:Day-To-Day",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1231,6 +1231,28 @@
       "alerted": false,
       "comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
       "return_date": "2026-12-18"
+    },
+    "4251": {
+      "last": "2026-12-15",
+      "name": "Paul George",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
+      "return_date": "2026-12-18"
+    },
+    "4066436": {
+      "last": "2026-12-15",
+      "name": "De'Anthony Melton",
+      "team": "GS",
+      "tid": "9",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
@@ -1377,7 +1399,7 @@
     "4066259": "2026-12-16",
     "6442": "2026-12-16",
     "5044385": "2026-12-16",
-    "4251": "2026-12-14",
+    "4251": "2026-12-16",
     "4397424": "2026-12-14",
     "4397688": "2026-12-15",
     "4277956": "2026-12-13",
