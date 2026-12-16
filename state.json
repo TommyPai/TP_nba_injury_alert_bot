@@ -15,7 +15,7 @@
     "3917376:Out",
     "3934673:Out",
     "3945274:Day-To-Day",
-    "3975:Day-To-Day",
+    "3975:Out",
     "3995:Out",
     "4065654:Out",
     "4065733:Out",
@@ -1183,10 +1183,21 @@
       "alerted": false,
       "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
       "return_date": "2026-12-18"
+    },
+    "3975": {
+      "last": "2026-12-15",
+      "name": "Stephen Curry",
+      "team": "GS",
+      "tid": "9",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
-    "t": 1797433833.4532423,
+    "t": 1797457528.8390932,
     "ids": [
       "2991350",
       "3934719",
