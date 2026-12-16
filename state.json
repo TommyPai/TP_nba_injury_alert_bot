@@ -83,7 +83,7 @@
     "5108024:Out",
     "5148538:Out",
     "5157066:Out",
-    "5164559:Day-To-Day",
+    "5164559:Out",
     "5170947:Day-To-Day",
     "5214637:Out",
     "5214640:Out",
@@ -1170,6 +1170,17 @@
       "alerted": false,
       "comment": "Philon (illness) didn't participate in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
       "return_date": "2026-12-17"
+    },
+    "5164559": {
+      "last": "2026-12-15",
+      "name": "Nate Ament",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
