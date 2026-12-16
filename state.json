@@ -30,7 +30,6 @@
     "4395702:Out",
     "4395723:Out",
     "4396818:Out",
-    "4396993:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
     "4431893:Out",
@@ -902,17 +901,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
-      "return_date": "2026-12-16"
-    },
-    "4396993": {
-      "last": "2026-12-11",
-      "name": "Tyrese Haliburton",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
       "return_date": "2026-12-16"
     },
     "5037871": {
