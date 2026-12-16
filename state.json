@@ -11,6 +11,7 @@
     "3134907:Day-To-Day",
     "3150844:Out",
     "3907387:Out",
+    "3912848:Out",
     "3913174:Out",
     "3917376:Out",
     "3934673:Out",
@@ -686,7 +687,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
+      "comment": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
       "return_date": "2026-12-17",
       "pre_alerted": true
     },
@@ -1206,6 +1207,18 @@
       "status": "Out",
       "alerted": false,
       "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+      "return_date": "2026-12-17",
+      "pre_alerted": true
+    },
+    "3912848": {
+      "last": "2026-11-25",
+      "name": "Dean Wade",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
       "return_date": "2026-12-17",
       "pre_alerted": true
     }
