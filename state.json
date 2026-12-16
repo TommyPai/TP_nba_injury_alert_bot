@@ -61,7 +61,7 @@
     "4712863:Out",
     "4871141:Out",
     "4871144:Day-To-Day",
-    "4873090:Out",
+    "4873090:Day-To-Day",
     "4873201:Out",
     "4914336:Out",
     "4997537:Out",
@@ -757,7 +757,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
+      "comment": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
       "return_date": "2026-12-17"
     },
     "2596112": {
@@ -1024,7 +1024,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
+      "comment": "Hansen (ankle) won't play in Thursday's game against the Pacers.",
       "return_date": "2026-12-19",
       "pre_alerted": true
     },
@@ -1159,8 +1159,8 @@
       "team": "PHI",
       "tid": "20",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Philon (illness) didn't participate in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
       "return_date": "2026-12-17"
     },
