@@ -95,7 +95,6 @@
     "5279133:Day-To-Day",
     "5289900:Out",
     "6430:Out",
-    "6442:Day-To-Day",
     "6450:Out",
     "6580:Out",
     "6589:Day-To-Day",
@@ -1024,17 +1023,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-      "return_date": "2026-12-16"
-    },
-    "6442": {
-      "last": "2026-12-11",
-      "name": "Kyrie Irving",
-      "team": "DAL",
-      "tid": "6",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
       "return_date": "2026-12-16"
     },
     "5041953": {
