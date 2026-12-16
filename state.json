@@ -47,6 +47,7 @@
     "4592427:Out",
     "4592492:Day-To-Day",
     "4592829:Out",
+    "4593016:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
     "4596528:Day-To-Day",
@@ -79,6 +80,7 @@
     "5105550:Out",
     "5105571:Out",
     "5105806:Out",
+    "5106040:Out",
     "5106268:Out",
     "5107251:Out",
     "5108024:Out",
@@ -755,7 +757,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
+      "comment": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
       "return_date": "2026-12-17"
     },
     "2596112": {
@@ -1194,6 +1196,18 @@
       "alerted": false,
       "comment": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
       "return_date": "2026-12-18"
+    },
+    "5106040": {
+      "last": "2026-11-15",
+      "name": "Tobi Lawal",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+      "return_date": "2026-12-17",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
@@ -1382,6 +1396,8 @@
     "4431893": "2026-12-16",
     "4395702": "2026-12-16",
     "4873090": "2026-12-16",
-    "4592492": "2026-12-16"
+    "4592492": "2026-12-16",
+    "5106040": "2026-12-16",
+    "4593016": "2026-12-16"
   }
 }
