@@ -77,7 +77,7 @@
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
-    "5105806:Day-To-Day",
+    "5105806:Out",
     "5106268:Out",
     "5107251:Out",
     "5108024:Out",
@@ -91,7 +91,7 @@
     "5231919:Out",
     "5279129:Out",
     "5279130:Out",
-    "5279133:Day-To-Day",
+    "5279133:Out",
     "5289900:Out",
     "6430:Out",
     "6450:Out",
@@ -1148,6 +1148,29 @@
       "alerted": false,
       "comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
       "return_date": "2026-12-17"
+    },
+    "5105806": {
+      "last": "2026-12-01",
+      "name": "Jett Howard",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
+      "return_date": "2026-12-17",
+      "pre_alerted": true
+    },
+    "5279133": {
+      "last": "2026-12-15",
+      "name": "Joan Beringer",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
+      "return_date": "2026-12-25"
     }
   },
   "mine_cache": {
