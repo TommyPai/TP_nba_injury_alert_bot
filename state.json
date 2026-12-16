@@ -69,7 +69,6 @@
     "5041935:Out",
     "5041953:Out",
     "5041955:Out",
-    "5044385:Out",
     "5061575:Out",
     "5061603:Out",
     "5093267:Day-To-Day",
@@ -912,17 +911,6 @@
       "alerted": true,
       "comment": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
       "return_date": "2026-12-16"
-    },
-    "5044385": {
-      "last": "2026-12-08",
-      "name": "Leonard Miller",
-      "team": "CHI",
-      "tid": "4",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-      "return_date": ""
     },
     "5093267": {
       "last": "2026-12-11",
