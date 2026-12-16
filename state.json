@@ -4,7 +4,7 @@
     "2528426:Out",
     "2596112:Out",
     "2990962:Out",
-    "3064560:Day-To-Day",
+    "3064560:Out",
     "3078576:Out",
     "3102531:Out",
     "3133628:Out",
@@ -94,6 +94,7 @@
     "5279133:Out",
     "5289900:Out",
     "6430:Out",
+    "6440:Out",
     "6450:Out",
     "6580:Out",
     "6589:Day-To-Day",
@@ -974,10 +975,10 @@
       "team": "SA",
       "tid": "24",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-      "return_date": "2026-12-16"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+      "return_date": "2026-12-18"
     },
     "5041953": {
       "last": "2026-12-13",
@@ -1170,6 +1171,17 @@
       "alerted": false,
       "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
       "return_date": "2026-12-18"
+    },
+    "6440": {
+      "last": "2026-12-16",
+      "name": "Tobias Harris",
+      "team": "SA",
+      "tid": "24",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
@@ -1257,7 +1269,7 @@
     "4914336": "2026-12-16",
     "3064440": "2026-12-13",
     "3907387": "2026-12-16",
-    "6440": "2026-12-13",
+    "6440": "2026-12-16",
     "5101845": "2026-12-16",
     "6450": "2026-12-16",
     "4395625": "2026-12-15",
