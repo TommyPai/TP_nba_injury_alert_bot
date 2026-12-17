@@ -30,7 +30,7 @@
     "4066648:Out",
     "4278078:Out",
     "4278562:Out",
-    "4278585:Day-To-Day",
+    "4278585:Out",
     "4395651:Out",
     "4395702:Day-To-Day",
     "4395723:Out",
@@ -79,7 +79,7 @@
     "4997537:Out",
     "4997538:Out",
     "5041935:Out",
-    "5041953:Day-To-Day",
+    "5041953:Out",
     "5041955:Out",
     "5061575:Out",
     "5061603:Out",
@@ -931,10 +931,10 @@
       "team": "PHX",
       "tid": "21",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
-      "return_date": "2026-12-18"
+      "return_date": "2026-12-20"
     },
     "3913174": {
       "last": "2026-12-06",
@@ -944,8 +944,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-      "return_date": "2026-12-18"
+      "comment": "Kennard (back) won't play in Friday's game against the Bucks.",
+      "return_date": "2026-12-20"
     },
     "5217746": {
       "last": "2026-11-26",
@@ -1000,10 +1000,10 @@
       "team": "PHX",
       "tid": "21",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-      "return_date": "2026-12-18"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
+      "return_date": "2026-12-20"
     },
     "5289900": {
       "last": "2026-12-15",
