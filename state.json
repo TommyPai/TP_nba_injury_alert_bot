@@ -81,7 +81,7 @@
     "5106268:Out",
     "5107251:Out",
     "5108024:Out",
-    "5113969:Day-To-Day",
+    "5113969:Out",
     "5148538:Out",
     "5157066:Out",
     "5164559:Out",
@@ -1216,6 +1216,18 @@
       "alerted": false,
       "comment": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
       "return_date": "2026-12-18"
+    },
+    "5113969": {
+      "last": "2026-11-24",
+      "name": "Cameron Carr",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota.",
+      "return_date": "2026-12-18",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
