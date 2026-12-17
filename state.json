@@ -62,6 +62,7 @@
     "4593803:Out",
     "4593841:Day-To-Day",
     "4594268:Out",
+    "4594327:Out",
     "4596528:Day-To-Day",
     "4606840:Out",
     "4683634:Out",
@@ -91,7 +92,6 @@
     "5106040:Out",
     "5106268:Out",
     "5107251:Out",
-    "5108024:Out",
     "5113969:Day-To-Day",
     "5148538:Out",
     "5157066:Out",
@@ -271,7 +271,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
+      "comment": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
       "return_date": "2026-12-19",
       "pre_alerted": true
     },
@@ -983,18 +983,6 @@
       "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
       "return_date": "2026-12-23"
     },
-    "5108024": {
-      "last": "2026-11-28",
-      "name": "Yanic Konan Niederhauser",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
-      "return_date": "2026-12-18",
-      "pre_alerted": true
-    },
     "5157066": {
       "last": "",
       "name": "Johnny Furphy",
@@ -1318,6 +1306,17 @@
       "alerted": false,
       "comment": "Walker (illness) is out Thursday against Dallas.",
       "return_date": "2026-12-21"
+    },
+    "4594327": {
+      "last": "2026-12-17",
+      "name": "Keegan Murray",
+      "team": "SAC",
+      "tid": "23",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray (ankle) is available for Wednesday's game against the Thunder.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
@@ -1464,7 +1463,7 @@
     "4397424": "2026-12-14",
     "4397688": "2026-12-15",
     "4277956": "2026-12-13",
-    "4594327": "2026-12-16",
+    "4594327": "2026-12-17",
     "4566434": "2026-12-17",
     "4701230": "2026-12-17",
     "4066354": "2026-12-17",
