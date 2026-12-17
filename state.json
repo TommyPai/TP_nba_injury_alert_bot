@@ -67,7 +67,6 @@
     "4914336:Out",
     "4997537:Out",
     "4997538:Out",
-    "5037871:Day-To-Day",
     "5041935:Out",
     "5041953:Out",
     "5041955:Out",
@@ -76,7 +75,6 @@
     "5093267:Out",
     "5095151:Out",
     "5101845:Out",
-    "5104157:Day-To-Day",
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
@@ -902,17 +900,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
-      "return_date": "2026-12-16"
-    },
-    "5037871": {
-      "last": "2026-12-12",
-      "name": "Dylan Harper",
-      "team": "SA",
-      "tid": "24",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
       "return_date": "2026-12-16"
     },
     "5231919": {
