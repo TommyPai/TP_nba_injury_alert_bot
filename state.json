@@ -52,7 +52,7 @@
     "4432848:Day-To-Day",
     "4432907:Out",
     "4433076:Out",
-    "4433134:Day-To-Day",
+    "4433134:Out",
     "4433255:Out",
     "4566434:Out",
     "4576086:Day-To-Day",
@@ -878,7 +878,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
+      "comment": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
       "return_date": "2026-12-18"
     },
     "4222252": {
@@ -1297,6 +1297,17 @@
       "alerted": false,
       "comment": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
       "return_date": "2026-12-19"
+    },
+    "4433134": {
+      "last": "2026-12-17",
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Barnes (knee) is out for Friday's game against the Warriors.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
