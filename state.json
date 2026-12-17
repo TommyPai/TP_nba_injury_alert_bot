@@ -48,7 +48,7 @@
     "4592427:Out",
     "4592492:Day-To-Day",
     "4592829:Out",
-    "4593016:Day-To-Day",
+    "4593016:Out",
     "4593803:Out",
     "4594268:Out",
     "4596528:Day-To-Day",
@@ -1228,6 +1228,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
+      "return_date": "2026-12-18"
+    },
+    "4593016": {
+      "last": "2026-12-12",
+      "name": "Quinten Post",
+      "team": "MEM",
+      "tid": "29",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
       "return_date": "2026-12-18"
     }
   },
