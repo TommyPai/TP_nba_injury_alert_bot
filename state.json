@@ -13,6 +13,7 @@
     "3134907:Out",
     "3150844:Out",
     "3907387:Out",
+    "3912848:Out",
     "3913174:Out",
     "3934673:Out",
     "3936099:Out",
@@ -907,7 +908,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
+      "comment": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
       "return_date": "2026-12-20"
     },
     "3913174": {
@@ -1255,6 +1256,17 @@
       "alerted": false,
       "comment": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
       "return_date": "2026-12-20"
+    },
+    "3912848": {
+      "last": "2026-11-25",
+      "name": "Dean Wade",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
+      "return_date": ""
     }
   },
   "mine_cache": {
