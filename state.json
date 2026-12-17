@@ -15,7 +15,6 @@
     "3913174:Out",
     "3917376:Out",
     "3934673:Out",
-    "3945274:Day-To-Day",
     "3975:Out",
     "3995:Out",
     "4065654:Out",
@@ -62,7 +61,6 @@
     "4701232:Out",
     "4712863:Out",
     "4871141:Out",
-    "4871144:Day-To-Day",
     "4873090:Day-To-Day",
     "4873201:Out",
     "4914336:Out",
@@ -423,7 +421,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
-      "return_date": "2026-12-16",
+      "return_date": "",
       "pre_alerted": true
     },
     "3934673": {
@@ -794,17 +792,6 @@
       "comment": "Reed (ankle) won't play in Wednesday's game against the Suns.",
       "return_date": "2026-12-18"
     },
-    "3945274": {
-      "last": "2026-12-07",
-      "name": "Luka Doncic",
-      "team": "LAL",
-      "tid": "13",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times repo",
-      "return_date": "2026-12-16"
-    },
     "4395723": {
       "last": "2026-12-09",
       "name": "Keldon Johnson",
@@ -960,17 +947,6 @@
       "alerted": false,
       "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
       "return_date": "2026-12-18"
-    },
-    "4871144": {
-      "last": "2026-12-13",
-      "name": "Alperen Sengun",
-      "team": "HOU",
-      "tid": "10",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Sengun (illness) is listed as out for Monday's game against New York.",
-      "return_date": "2026-12-16"
     },
     "3913174": {
       "last": "2026-12-06",
