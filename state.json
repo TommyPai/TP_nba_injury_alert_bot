@@ -19,6 +19,7 @@
     "3917376:Out",
     "3934673:Out",
     "3936099:Out",
+    "3945274:Day-To-Day",
     "3975:Day-To-Day",
     "3995:Out",
     "4065654:Out",
@@ -67,7 +68,7 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
-    "4683774:Day-To-Day",
+    "4683774:Out",
     "4701230:Out",
     "4701232:Out",
     "4712863:Out",
@@ -91,7 +92,6 @@
     "5106040:Out",
     "5106268:Out",
     "5107251:Out",
-    "5113969:Day-To-Day",
     "5148538:Out",
     "5157066:Out",
     "5164559:Day-To-Day",
@@ -908,10 +908,10 @@
       "team": "LAL",
       "tid": "13",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "James (illness) is out for Wednesday's game in Minnesota.",
-      "return_date": "2026-12-18",
+      "status": "Out",
+      "alerted": false,
+      "comment": "James (illness) is listed as out for Friday's game in Minnesota.",
+      "return_date": "2026-12-19",
       "pre_alerted": true
     },
     "3064560": {
@@ -1161,18 +1161,6 @@
       "alerted": false,
       "comment": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
       "return_date": "2026-12-18"
-    },
-    "5113969": {
-      "last": "2026-11-24",
-      "name": "Cameron Carr",
-      "team": "LAL",
-      "tid": "13",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-      "return_date": "2026-12-18",
-      "pre_alerted": true
     },
     "4592492": {
       "last": "2026-12-15",
