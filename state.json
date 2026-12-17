@@ -21,6 +21,7 @@
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
+    "4066354:Out",
     "4066436:Out",
     "4222252:Day-To-Day",
     "4251:Out",
@@ -660,8 +661,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
-      "return_date": "2026-12-21",
+      "comment": "Jones (thumb) has been ruled out for Thursday's game against the Hawks.",
+      "return_date": "2026-12-23",
       "pre_alerted": true
     },
     "3917376": {
@@ -1240,6 +1241,17 @@
       "alerted": false,
       "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
       "return_date": "2026-12-18"
+    },
+    "4066354": {
+      "last": "2026-12-12",
+      "name": "Payton Pritchard",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
@@ -1388,7 +1400,7 @@
     "4594327": "2026-12-16",
     "4566434": "2026-12-17",
     "4701230": "2026-12-17",
-    "4066354": "2026-12-16",
+    "4066354": "2026-12-17",
     "5105806": "2026-12-17",
     "4222252": "2026-12-17",
     "5174563": "2026-12-14",
