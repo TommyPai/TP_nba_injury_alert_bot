@@ -37,7 +37,7 @@
     "4395702:Day-To-Day",
     "4395723:Out",
     "4396818:Out",
-    "4396993:Day-To-Day",
+    "4396993:Out",
     "4411057:Day-To-Day",
     "4431684:Out",
     "4431690:Day-To-Day",
@@ -1014,8 +1014,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
-      "return_date": "2026-12-17",
+      "comment": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
+      "return_date": "2026-12-20",
       "pre_alerted": true
     },
     "4278585": {
@@ -1252,6 +1252,17 @@
       "alerted": false,
       "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
       "return_date": "2026-12-17"
+    },
+    "4396993": {
+      "last": "2026-12-17",
+      "name": "Tyrese Haliburton",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
