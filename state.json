@@ -7,10 +7,9 @@
     "2990962:Out",
     "2991139:Out",
     "2991235:Day-To-Day",
-    "2991350:Day-To-Day",
+    "2991350:Out",
     "3064290:Out",
     "3064560:Day-To-Day",
-    "3078576:Day-To-Day",
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
@@ -29,7 +28,6 @@
     "4066354:Out",
     "4066436:Day-To-Day",
     "4066648:Out",
-    "4222252:Day-To-Day",
     "4278078:Out",
     "4278562:Out",
     "4278585:Day-To-Day",
@@ -40,12 +38,12 @@
     "4396993:Out",
     "4411057:Day-To-Day",
     "4431684:Out",
-    "4431690:Day-To-Day",
+    "4431690:Out",
     "4431823:Out",
     "4431893:Day-To-Day",
     "4432166:Out",
     "4432171:Out",
-    "4432446:Day-To-Day",
+    "4432446:Out",
     "4432573:Out",
     "4432811:Out",
     "4432847:Out",
@@ -74,7 +72,6 @@
     "4701232:Out",
     "4712863:Out",
     "4871141:Out",
-    "4873090:Day-To-Day",
     "4873201:Out",
     "4914336:Out",
     "4997537:Out",
@@ -747,7 +744,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
-      "return_date": "2026-12-17"
+      "return_date": "2026-12-19"
     },
     "2596112": {
       "last": "2026-12-03",
@@ -881,17 +878,6 @@
       "status": "Out",
       "alerted": false,
       "comment": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
-      "return_date": "2026-12-18"
-    },
-    "4222252": {
-      "last": "2026-12-11",
-      "name": "Isaiah Hartenstein",
-      "team": "OKC",
-      "tid": "25",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
       "return_date": "2026-12-18"
     },
     "5231919": {
@@ -1076,28 +1062,6 @@
       "alerted": false,
       "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
       "return_date": "2026-12-25"
-    },
-    "3078576": {
-      "last": "2026-12-15",
-      "name": "Derrick White",
-      "team": "BOS",
-      "tid": "2",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
-      "return_date": "2026-12-18"
-    },
-    "4873090": {
-      "last": "2026-12-15",
-      "name": "Labaron Philon Jr.",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Philon (illness) didn't participate in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
-      "return_date": "2026-12-17"
     },
     "5164559": {
       "last": "2026-12-15",
@@ -1308,7 +1272,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "White finished Wednesday's 109-86 win over the Clippers with 21 points (8-13 FG, 3-5 3Pt, 2-2 FT), five rebounds and two assists in 28 minutes.",
+      "comment": "White (left calf) is out for Friday's game against the Thunder.",
       "return_date": "2026-12-18"
     },
     "3064290": {
@@ -1319,8 +1283,41 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+      "comment": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
       "return_date": "2026-12-20"
+    },
+    "4431690": {
+      "last": "2026-12-13",
+      "name": "Zeke Nnaji",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
+      "return_date": "2026-12-20"
+    },
+    "2991350": {
+      "last": "2026-12-17",
+      "name": "Alex Caruso",
+      "team": "OKC",
+      "tid": "25",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
+      "return_date": "2026-12-20"
+    },
+    "4432446": {
+      "last": "2026-12-15",
+      "name": "Jabari Walker",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Walker (illness) is out Thursday against Dallas.",
+      "return_date": "2026-12-21"
     }
   },
   "mine_cache": {
