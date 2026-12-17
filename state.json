@@ -46,7 +46,7 @@
     "4566434:Out",
     "4578893:Out",
     "4592427:Out",
-    "4592492:Day-To-Day",
+    "4592492:Out",
     "4592829:Out",
     "4593016:Out",
     "4593803:Out",
@@ -1229,6 +1229,17 @@
       "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
       "return_date": "2026-12-18",
       "pre_alerted": true
+    },
+    "4592492": {
+      "last": "2026-12-15",
+      "name": "Bones Hyland",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
+      "return_date": "2026-12-18"
     }
   },
   "mine_cache": {
