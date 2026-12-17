@@ -61,7 +61,6 @@
     "4593803:Out",
     "4593841:Day-To-Day",
     "4594268:Out",
-    "4594327:Out",
     "4596528:Day-To-Day",
     "4606840:Out",
     "4683634:Out",
@@ -1305,17 +1304,6 @@
       "alerted": false,
       "comment": "Walker (illness) is out Thursday against Dallas.",
       "return_date": "2026-12-21"
-    },
-    "4594327": {
-      "last": "2026-12-17",
-      "name": "Keegan Murray",
-      "team": "SAC",
-      "tid": "23",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
-      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
