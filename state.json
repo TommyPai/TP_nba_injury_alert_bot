@@ -8,15 +8,12 @@
     "2991235:Day-To-Day",
     "2991350:Out",
     "3064290:Out",
-    "3064560:Day-To-Day",
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
     "3150844:Out",
     "3907387:Out",
-    "3912848:Out",
     "3913174:Out",
-    "3917376:Out",
     "3934673:Out",
     "3936099:Out",
     "3945274:Day-To-Day",
@@ -663,18 +660,6 @@
       "return_date": "2026-12-23",
       "pre_alerted": true
     },
-    "3917376": {
-      "last": "2026-11-25",
-      "name": "Jaylen Brown",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-      "return_date": "2026-12-17",
-      "pre_alerted": true
-    },
     "2528426": {
       "last": "2026-11-29",
       "name": "Jordan Clarkson",
@@ -914,17 +899,6 @@
       "return_date": "2026-12-19",
       "pre_alerted": true
     },
-    "3064560": {
-      "last": "2026-12-14",
-      "name": "Luke Kornet",
-      "team": "SA",
-      "tid": "24",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-      "return_date": "2026-12-18"
-    },
     "5041953": {
       "last": "2026-12-13",
       "name": "Koa Peat",
@@ -1082,18 +1056,6 @@
       "alerted": false,
       "comment": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
       "return_date": "2026-12-19",
-      "pre_alerted": true
-    },
-    "3912848": {
-      "last": "2026-11-25",
-      "name": "Dean Wade",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-      "return_date": "2026-12-17",
       "pre_alerted": true
     },
     "4395702": {
