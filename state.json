@@ -5,7 +5,7 @@
     "2530530:Day-To-Day",
     "2596112:Out",
     "2990962:Out",
-    "2991139:Day-To-Day",
+    "2991139:Out",
     "2991235:Day-To-Day",
     "2991350:Day-To-Day",
     "3064290:Day-To-Day",
@@ -20,7 +20,7 @@
     "3913174:Out",
     "3917376:Out",
     "3934673:Out",
-    "3936099:Day-To-Day",
+    "3936099:Out",
     "3975:Day-To-Day",
     "3995:Out",
     "4065654:Out",
@@ -28,7 +28,7 @@
     "4066259:Out",
     "4066354:Out",
     "4066436:Day-To-Day",
-    "4066648:Day-To-Day",
+    "4066648:Out",
     "4222252:Day-To-Day",
     "4251:Day-To-Day",
     "4278078:Out",
@@ -980,7 +980,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
-      "return_date": "2026-12-22",
+      "return_date": "2027-02-26",
       "pre_alerted": true
     },
     "5041955": {
@@ -1263,6 +1263,39 @@
       "alerted": false,
       "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
       "return_date": "2026-12-20"
+    },
+    "4066648": {
+      "last": "2026-12-17",
+      "name": "Rui Hachimura",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+      "return_date": "2026-12-19"
+    },
+    "3936099": {
+      "last": "2026-12-17",
+      "name": "Derrick Jones Jr.",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+      "return_date": "2026-12-19"
+    },
+    "2991139": {
+      "last": "2026-12-17",
+      "name": "Kris Dunn",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+      "return_date": "2026-12-19"
     }
   },
   "mine_cache": {
