@@ -95,7 +95,7 @@
     "5148538:Out",
     "5157066:Out",
     "5160992:Day-To-Day",
-    "5164559:Day-To-Day",
+    "5164559:Out",
     "5170947:Day-To-Day",
     "5175643:Day-To-Day",
     "5214637:Out",
@@ -1012,10 +1012,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
-      "return_date": "2026-12-18"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ament (back) is listed as out for Friday's game against the Suns.",
+      "return_date": "2026-12-20"
     },
     "3975": {
       "last": "2026-12-15",
