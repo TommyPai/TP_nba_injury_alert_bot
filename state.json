@@ -109,7 +109,7 @@
     "6442:Day-To-Day",
     "6450:Out",
     "6580:Out",
-    "6589:Day-To-Day",
+    "6589:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1258,6 +1258,17 @@
       "alerted": true,
       "comment": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
       "return_date": "2026-12-19"
+    },
+    "6589": {
+      "last": "2026-12-17",
+      "name": "Draymond Green",
+      "team": "GS",
+      "tid": "9",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
