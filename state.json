@@ -23,7 +23,7 @@
     "4065733:Out",
     "4066259:Out",
     "4066354:Out",
-    "4066436:Day-To-Day",
+    "4066436:Out",
     "4066648:Day-To-Day",
     "4277847:Day-To-Day",
     "4278053:Day-To-Day",
@@ -844,7 +844,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
-      "return_date": "2026-12-18"
+      "return_date": ""
     },
     "5231919": {
       "last": "2026-11-26",
@@ -911,7 +911,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Hansen (ankle) won't play in Thursday's game against the Pacers.",
+      "comment": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
       "return_date": "2026-12-19",
       "pre_alerted": true
     },
@@ -1068,10 +1068,10 @@
       "team": "GS",
       "tid": "9",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
-      "return_date": "2026-12-18"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Melton (knee) has been ruled out for Friday's game at Toronto.",
+      "return_date": "2026-12-20"
     },
     "4593016": {
       "last": "2026-12-12",
