@@ -41,7 +41,7 @@
     "4431684:Out",
     "4431690:Out",
     "4431823:Out",
-    "4431893:Day-To-Day",
+    "4431893:Out",
     "4432166:Out",
     "4432171:Out",
     "4432446:Day-To-Day",
@@ -82,7 +82,6 @@
     "5041955:Out",
     "5061575:Out",
     "5061603:Out",
-    "5093267:Out",
     "5095151:Out",
     "5101845:Out",
     "5105462:Out",
@@ -835,17 +834,6 @@
       "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
       "return_date": "2026-12-26"
     },
-    "5093267": {
-      "last": "2026-12-11",
-      "name": "Collin Murray-Boyles",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
-      "return_date": ""
-    },
     "5231919": {
       "last": "2026-11-26",
       "name": "Karim Lopez",
@@ -1057,10 +1045,10 @@
       "team": "TOR",
       "tid": "28",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
-      "return_date": "2026-12-18"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
+      "return_date": "2026-12-20"
     },
     "4066436": {
       "last": "2026-12-15",
@@ -1169,7 +1157,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ",
+      "comment": "White (left calf) is out for Friday's game against the Thunder.",
       "return_date": "2026-12-19"
     },
     "3064290": {
