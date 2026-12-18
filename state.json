@@ -27,7 +27,7 @@
     "4066436:Out",
     "4066648:Day-To-Day",
     "4277847:Out",
-    "4278053:Day-To-Day",
+    "4278053:Out",
     "4278078:Out",
     "4278562:Out",
     "4278585:Out",
@@ -1280,7 +1280,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
+      "comment": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
       "return_date": "2026-12-19"
     },
     "6583": {
@@ -1292,6 +1292,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Davis (back) has been ruled out for Friday's game against the Knicks.",
+      "return_date": "2026-12-20"
+    },
+    "4278053": {
+      "last": "2026-12-17",
+      "name": "Davion Mitchell",
+      "team": "MIA",
+      "tid": "14",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
       "return_date": "2026-12-20"
     }
   },
