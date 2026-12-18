@@ -26,7 +26,7 @@
     "4066354:Out",
     "4066436:Out",
     "4066648:Day-To-Day",
-    "4277847:Day-To-Day",
+    "4277847:Out",
     "4278053:Day-To-Day",
     "4278078:Out",
     "4278562:Out",
@@ -89,7 +89,6 @@
     "5105550:Out",
     "5105571:Out",
     "5105806:Day-To-Day",
-    "5106040:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
     "5148538:Out",
@@ -261,7 +260,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
+      "comment": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls.",
       "return_date": "2026-12-19",
       "pre_alerted": true
     },
@@ -273,8 +272,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
-      "return_date": "2026-12-22",
+      "comment": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
+      "return_date": "2026-12-19",
       "pre_alerted": true
     },
     "4432166": {
@@ -1082,7 +1081,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
+      "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
       "return_date": "2026-12-22"
     },
     "4396993": {
@@ -1271,6 +1270,17 @@
       "alerted": false,
       "comment": "Shamet won't play Friday against the Wizards due to a right calf injury.",
       "return_date": "2026-12-21"
+    },
+    "4277847": {
+      "last": "2026-12-17",
+      "name": "Wendell Carter Jr.",
+      "team": "ORL",
+      "tid": "19",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
+      "return_date": "2026-12-19"
     }
   },
   "mine_cache": {
