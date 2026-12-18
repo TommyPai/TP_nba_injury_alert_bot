@@ -14,6 +14,7 @@
     "3133628:Out",
     "3907387:Out",
     "3913174:Out",
+    "3914044:Out",
     "3934673:Out",
     "3936099:Day-To-Day",
     "3945274:Day-To-Day",
@@ -92,7 +93,6 @@
     "5107251:Out",
     "5148538:Out",
     "5157066:Out",
-    "5160992:Day-To-Day",
     "5164559:Out",
     "5170947:Day-To-Day",
     "5175643:Out",
@@ -108,6 +108,7 @@
     "6442:Out",
     "6450:Out",
     "6580:Out",
+    "6583:Day-To-Day",
     "6589:Out",
     "6606:Out"
   ],
@@ -956,7 +957,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+      "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
       "return_date": "2026-12-25"
     },
     "4278078": {
@@ -1256,6 +1257,17 @@
       "alerted": false,
       "comment": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
       "return_date": "2026-12-20"
+    },
+    "3914044": {
+      "last": "2026-12-17",
+      "name": "Landry Shamet",
+      "team": "NY",
+      "tid": "18",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Shamet won't play Friday against the Wizards due to a right calf injury.",
+      "return_date": "2026-12-21"
     }
   },
   "mine_cache": {
@@ -1456,6 +1468,8 @@
     "5175643": "2026-12-18",
     "3059319": "2026-12-18",
     "4278053": "2026-12-18",
-    "2991043": "2026-12-18"
+    "2991043": "2026-12-18",
+    "3914044": "2026-12-18",
+    "6583": "2026-12-18"
   }
 }
