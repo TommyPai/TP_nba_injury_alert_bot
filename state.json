@@ -54,7 +54,7 @@
     "4433134:Out",
     "4433255:Out",
     "4566434:Out",
-    "4576086:Day-To-Day",
+    "4576086:Out",
     "4578893:Out",
     "4592427:Out",
     "4592829:Out",
@@ -1269,6 +1269,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Wiggins (personal) is out for Friday's game against the Clippers.",
+      "return_date": "2026-12-20"
+    },
+    "4576086": {
+      "last": "2026-12-17",
+      "name": "Bryce McGowens",
+      "team": "NO",
+      "tid": "3",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "McGowens (illness) is out for Friday's game against the Kings.",
       "return_date": "2026-12-20"
     }
   },
