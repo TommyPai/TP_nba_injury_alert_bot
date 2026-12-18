@@ -23,7 +23,6 @@
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
-    "4066354:Out",
     "4066436:Out",
     "4066648:Day-To-Day",
     "4277847:Out",
@@ -61,7 +60,7 @@
     "4592829:Out",
     "4593016:Day-To-Day",
     "4593803:Out",
-    "4593841:Day-To-Day",
+    "4593841:Out",
     "4594268:Out",
     "4594327:Out",
     "4596528:Day-To-Day",
@@ -1063,17 +1062,6 @@
       "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
       "return_date": "2026-12-18"
     },
-    "4066354": {
-      "last": "2026-12-12",
-      "name": "Payton Pritchard",
-      "team": "BOS",
-      "tid": "2",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
-      "return_date": "2026-12-18"
-    },
     "6442": {
       "last": "2026-12-17",
       "name": "Kyrie Irving",
@@ -1303,6 +1291,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
+      "return_date": "2026-12-20"
+    },
+    "4593841": {
+      "last": "2026-12-17",
+      "name": "Baylor Scheierman",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
       "return_date": "2026-12-20"
     }
   },
