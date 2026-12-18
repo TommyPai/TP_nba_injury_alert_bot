@@ -112,8 +112,7 @@
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
   "fix_offers": {
-    "4277847": "2026-12-18T23:10:32.394430+00:00",
-    "4278053": "2026-12-18T23:20:34.689081+00:00"
+    "4277847": "2026-12-18T23:10:32.394430+00:00"
   },
   "ellis_drop_done": true,
   "stream_chain": {
@@ -889,8 +888,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Kennard (back) won't play in Friday's game against the Bucks.",
-      "return_date": "2026-12-18"
+      "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
+      "return_date": "2026-12-20"
     },
     "5217746": {
       "last": "2026-11-26",
