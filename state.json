@@ -88,8 +88,8 @@
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
-    "5105806:Out",
-    "5106040:Out",
+    "5105806:Day-To-Day",
+    "5106040:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
     "5148538:Out",
@@ -105,7 +105,7 @@
     "5279133:Out",
     "5289900:Day-To-Day",
     "6430:Out",
-    "6442:Out",
+    "6442:Day-To-Day",
     "6450:Out",
     "6580:Out",
     "6589:Day-To-Day",
@@ -1010,8 +1010,8 @@
       "team": "DAL",
       "tid": "6",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
       "return_date": "2026-12-19",
       "pre_alerted": true
@@ -1055,8 +1055,8 @@
       "team": "DAL",
       "tid": "6",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
       "return_date": "2026-12-19",
       "pre_alerted": true
@@ -1133,8 +1133,8 @@
       "team": "DAL",
       "tid": "6",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
       "return_date": "2026-12-19"
     },
@@ -1272,7 +1272,7 @@
     }
   },
   "mine_cache": {
-    "t": 1797531922.9334648,
+    "t": 1797567943.385209,
     "ids": [
       "3133603",
       "3934719",
