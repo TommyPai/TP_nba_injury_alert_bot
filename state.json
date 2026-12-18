@@ -35,7 +35,7 @@
     "4395723:Out",
     "4395725:Day-To-Day",
     "4396818:Out",
-    "4396993:Day-To-Day",
+    "4396993:Out",
     "4397183:Day-To-Day",
     "4411057:Day-To-Day",
     "4431684:Out",
@@ -1112,10 +1112,10 @@
       "team": "IND",
       "tid": "11",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-      "return_date": "2026-12-20"
+      "return_date": "2027-01-02"
     },
     "4066648": {
       "last": "2026-12-17",
