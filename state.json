@@ -11,7 +11,6 @@
     "3064290:Out",
     "3102531:Out",
     "3133628:Out",
-    "3134907:Out",
     "3907387:Out",
     "3913174:Out",
     "3934673:Out",
@@ -779,17 +778,6 @@
       "alerted": false,
       "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
       "return_date": "2027-01-01"
-    },
-    "3134907": {
-      "last": "2026-12-11",
-      "name": "Kyle Kuzma",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
-      "return_date": "2026-12-18"
     },
     "4431823": {
       "last": "2026-12-11",
