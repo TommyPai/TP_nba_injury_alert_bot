@@ -108,13 +108,14 @@
     "6442:Out",
     "6450:Out",
     "6580:Out",
-    "6583:Day-To-Day",
+    "6583:Out",
     "6589:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
   "fix_offers": {
-    "4277847": "2026-12-18T23:10:32.394430+00:00"
+    "4277847": "2026-12-18T23:10:32.394430+00:00",
+    "4278053": "2026-12-18T23:20:34.689081+00:00"
   },
   "ellis_drop_done": true,
   "stream_chain": {
@@ -1281,6 +1282,17 @@
       "alerted": false,
       "comment": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
       "return_date": "2026-12-19"
+    },
+    "6583": {
+      "last": "2026-12-17",
+      "name": "Anthony Davis",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Davis (back) has been ruled out for Friday's game against the Knicks.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
