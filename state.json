@@ -11,7 +11,6 @@
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
-    "3150844:Out",
     "3907387:Out",
     "3913174:Out",
     "3934673:Out",
@@ -96,6 +95,7 @@
     "5157066:Out",
     "5164559:Day-To-Day",
     "5170947:Day-To-Day",
+    "5175643:Day-To-Day",
     "5214637:Out",
     "5217746:Out",
     "5231919:Out",
@@ -189,18 +189,6 @@
       "alerted": false,
       "comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
       "return_date": "2027-07-01"
-    },
-    "3150844": {
-      "last": "2026-11-26",
-      "name": "Moritz Wagner",
-      "team": "BKN",
-      "tid": "17",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
-      "return_date": "2026-12-18",
-      "pre_alerted": true
     },
     "5279130": {
       "last": "2026-11-21",
@@ -809,7 +797,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "McBride (groin) won't play Wednesday in New Orleans.",
+      "comment": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
       "return_date": "2026-12-21"
     },
     "4066259": {
@@ -990,7 +978,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
+      "comment": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
       "return_date": "2026-12-21"
     },
     "4278078": {
@@ -1465,6 +1453,7 @@
     "4395651": "2026-12-18",
     "4433247": "2026-12-18",
     "4395725": "2026-12-18",
-    "4397183": "2026-12-18"
+    "4397183": "2026-12-18",
+    "5175643": "2026-12-18"
   }
 }
