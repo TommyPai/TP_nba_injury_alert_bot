@@ -36,7 +36,7 @@
     "4395725:Day-To-Day",
     "4396818:Out",
     "4396993:Out",
-    "4397183:Out",
+    "4397183:Day-To-Day",
     "4411057:Day-To-Day",
     "4431684:Out",
     "4431690:Out",
@@ -719,7 +719,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
+      "comment": "Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.",
       "return_date": "2026-12-19",
       "pre_alerted": true
     },
@@ -1233,8 +1233,8 @@
       "team": "ATL",
       "tid": "1",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
       "return_date": "2026-12-20"
     },
