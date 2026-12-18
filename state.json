@@ -103,7 +103,7 @@
     "5279129:Out",
     "5279130:Out",
     "5279133:Out",
-    "5289900:Day-To-Day",
+    "5289900:Out",
     "6430:Out",
     "6442:Day-To-Day",
     "6450:Out",
@@ -988,10 +988,10 @@
       "team": "NY",
       "tid": "18",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-      "return_date": "2026-12-18"
+      "return_date": "2026-12-21"
     },
     "4278078": {
       "last": "2026-12-15",
@@ -1272,7 +1272,7 @@
     }
   },
   "mine_cache": {
-    "t": 1797567943.385209,
+    "t": 1797607862.4323294,
     "ids": [
       "3133603",
       "3934719",
