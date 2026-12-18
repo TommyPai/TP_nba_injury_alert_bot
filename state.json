@@ -88,7 +88,6 @@
     "5105550:Out",
     "5105571:Out",
     "5105806:Day-To-Day",
-    "5106040:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
     "5148538:Out",
@@ -106,7 +105,7 @@
     "5279133:Out",
     "5289900:Out",
     "6430:Out",
-    "6442:Day-To-Day",
+    "6442:Out",
     "6450:Out",
     "6580:Out",
     "6589:Out",
@@ -958,7 +957,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
-      "return_date": "2026-12-21"
+      "return_date": "2026-12-25"
     },
     "4278078": {
       "last": "2026-12-15",
@@ -1015,18 +1014,6 @@
       "alerted": true,
       "comment": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
       "return_date": "2026-12-18"
-    },
-    "5106040": {
-      "last": "2026-11-15",
-      "name": "Tobi Lawal",
-      "team": "DAL",
-      "tid": "6",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
-      "return_date": "2026-12-19",
-      "pre_alerted": true
     },
     "4395702": {
       "last": "2026-12-15",
@@ -1089,10 +1076,10 @@
       "team": "DAL",
       "tid": "6",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
-      "return_date": "2026-12-19"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+      "return_date": "2026-12-22"
     },
     "4396993": {
       "last": "2026-12-17",
