@@ -34,6 +34,7 @@
     "4395725:Day-To-Day",
     "4396818:Out",
     "4396993:Out",
+    "4397183:Out",
     "4411057:Day-To-Day",
     "4431684:Out",
     "4431690:Out",
@@ -1257,6 +1258,17 @@
       "alerted": false,
       "comment": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
       "return_date": "2026-12-20"
+    },
+    "4397183": {
+      "last": "2026-12-15",
+      "name": "Aaron Wiggins",
+      "team": "ATL",
+      "tid": "1",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wiggins had 18 points (6-14 FG, 4-8 3Pt, 2-2 FT), one rebound, two assists and one steal over 28 minutes during Monday's 124-106 loss to the Suns.",
+      "return_date": "2026-12-19"
     }
   },
   "mine_cache": {
@@ -1452,6 +1464,7 @@
     "4593841": "2026-12-18",
     "4395651": "2026-12-18",
     "4433247": "2026-12-18",
-    "4395725": "2026-12-18"
+    "4395725": "2026-12-18",
+    "4397183": "2026-12-18"
   }
 }
