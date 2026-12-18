@@ -94,6 +94,7 @@
     "5107251:Out",
     "5148538:Out",
     "5157066:Out",
+    "5160992:Day-To-Day",
     "5164559:Day-To-Day",
     "5170947:Day-To-Day",
     "5175643:Day-To-Day",
@@ -766,7 +767,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
-      "return_date": "2026-12-18"
+      "return_date": "2026-12-20"
     },
     "4395723": {
       "last": "2026-12-09",
@@ -821,7 +822,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
-      "return_date": "2026-12-18"
+      "return_date": "2026-12-21"
     },
     "4566434": {
       "last": "2026-12-11",
@@ -1434,7 +1435,7 @@
     "4278585": "2026-12-18",
     "4596528": "2026-12-18",
     "3078576": "2026-12-17",
-    "5160992": "2026-12-16",
+    "5160992": "2026-12-18",
     "5164559": "2026-12-18",
     "4997528": "2026-12-16",
     "4432194": "2026-12-16",
