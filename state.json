@@ -39,6 +39,7 @@
     "4397189:Day-To-Day",
     "4397424:Day-To-Day",
     "4411057:Day-To-Day",
+    "4431675:Day-To-Day",
     "4431684:Out",
     "4431687:Day-To-Day",
     "4431690:Day-To-Day",
@@ -724,7 +725,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings.",
+      "comment": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.",
       "return_date": "2026-12-26",
       "pre_alerted": true
     },
@@ -1517,6 +1518,7 @@
     "4397189": "2026-12-19",
     "5060631": "2026-12-19",
     "4432241": "2026-12-19",
-    "5238230": "2026-12-19"
+    "5238230": "2026-12-19",
+    "4431675": "2026-12-19"
   }
 }
