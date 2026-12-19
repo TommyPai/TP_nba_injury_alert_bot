@@ -17,7 +17,6 @@
     "3914044:Out",
     "3934673:Out",
     "3936099:Day-To-Day",
-    "3945274:Day-To-Day",
     "3995:Out",
     "4065654:Out",
     "4065733:Out",
@@ -67,6 +66,7 @@
     "4683688:Out",
     "4683692:Out",
     "4683774:Out",
+    "4698719:Out",
     "4701230:Out",
     "4701232:Out",
     "4712863:Out",
@@ -1322,6 +1322,17 @@
       "alerted": false,
       "comment": "Herro (foot) has been ruled out for Friday's game against the Suns.",
       "return_date": "2026-12-20"
+    },
+    "4698719": {
+      "last": "2026-12-18",
+      "name": "Trevon Brazile",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+      "return_date": "2026-12-21"
     }
   },
   "mine_cache": {
@@ -1520,6 +1531,7 @@
     "4278053": "2026-12-19",
     "2991043": "2026-12-19",
     "3914044": "2026-12-19",
-    "6583": "2026-12-19"
+    "6583": "2026-12-19",
+    "4698719": "2026-12-19"
   }
 }
