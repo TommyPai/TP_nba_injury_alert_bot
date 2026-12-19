@@ -58,7 +58,7 @@
     "4433134:Out",
     "4433255:Out",
     "4433287:Day-To-Day",
-    "4433621:Day-To-Day",
+    "4433621:Out",
     "4566434:Out",
     "4576086:Out",
     "4578893:Out",
@@ -1375,6 +1375,17 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Ingram won't return to Friday's game against the Heat after suffering a head contusion, Tomer Azarly of ClutchPoints.com reports.",
+      "return_date": "2026-12-20"
+    },
+    "4433621": {
+      "last": "2026-12-17",
+      "name": "Jalen Duren",
+      "team": "DET",
+      "tid": "8",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports.",
       "return_date": "2026-12-20"
     }
   },
