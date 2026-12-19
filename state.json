@@ -20,6 +20,7 @@
     "3913176:Day-To-Day",
     "3914044:Day-To-Day",
     "3934673:Out",
+    "3945274:Out",
     "3995:Out",
     "4065654:Out",
     "4065733:Out",
@@ -860,8 +861,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "James (illness) is listed as out for Friday's game in Minnesota.",
-      "return_date": "2026-12-19",
+      "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
+      "return_date": "2026-12-21",
       "pre_alerted": true
     },
     "5041953": {
@@ -1340,6 +1341,17 @@
       "alerted": false,
       "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
       "return_date": "2027-10-01"
+    },
+    "3945274": {
+      "last": "2026-12-19",
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+      "return_date": "2026-12-21"
     }
   },
   "mine_cache": {
