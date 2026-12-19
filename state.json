@@ -13,7 +13,7 @@
     "3102531:Out",
     "3133628:Out",
     "3134908:Day-To-Day",
-    "3155526:Day-To-Day",
+    "3155526:Out",
     "3907387:Out",
     "3907498:Day-To-Day",
     "3913174:Out",
@@ -1354,6 +1354,17 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
+      "return_date": "2026-12-20"
+    },
+    "3155526": {
+      "last": "2026-12-17",
+      "name": "Dillon Brooks",
+      "team": "PHX",
+      "tid": "21",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Brooks went back to the locker room with an apparent left leg injury during Friday's game versus the Bucks, Kellan Olson of ArizonaSports.com reports.",
       "return_date": "2026-12-20"
     }
   },
