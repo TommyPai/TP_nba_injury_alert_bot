@@ -5,7 +5,6 @@
     "2596112:Out",
     "2990962:Out",
     "2991043:Day-To-Day",
-    "2991139:Day-To-Day",
     "2991235:Day-To-Day",
     "2991350:Day-To-Day",
     "3059319:Day-To-Day",
@@ -79,7 +78,7 @@
     "4712863:Out",
     "4871141:Out",
     "4873201:Out",
-    "4900671:Out",
+    "4900671:Day-To-Day",
     "4914336:Out",
     "4997537:Out",
     "4997538:Out",
@@ -1075,17 +1074,6 @@
       "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
       "return_date": "2026-12-19"
     },
-    "2991139": {
-      "last": "2026-12-17",
-      "name": "Kris Dunn",
-      "team": "DEN",
-      "tid": "7",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-      "return_date": "2026-12-19"
-    },
     "4433134": {
       "last": "2026-12-17",
       "name": "Scottie Barnes",
@@ -1367,8 +1355,8 @@
       "team": "OKC",
       "tid": "25",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two",
       "return_date": "2027-10-01"
     }
