@@ -106,7 +106,6 @@
     "5164559:Day-To-Day",
     "5170947:Day-To-Day",
     "5214637:Out",
-    "5217746:Out",
     "5231919:Out",
     "5242496:Day-To-Day",
     "5279129:Out",
@@ -716,7 +715,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
-      "return_date": "2026-12-19",
+      "return_date": "",
       "pre_alerted": true
     },
     "2596112": {
@@ -887,18 +886,6 @@
       "alerted": false,
       "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
       "return_date": "2026-12-20"
-    },
-    "5217746": {
-      "last": "2026-11-26",
-      "name": "Yang Hansen",
-      "team": "POR",
-      "tid": "22",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
-      "return_date": "",
-      "pre_alerted": true
     },
     "6450": {
       "last": "2026-10-23",
