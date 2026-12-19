@@ -17,7 +17,7 @@
     "3907387:Out",
     "3907498:Day-To-Day",
     "3913174:Out",
-    "3913176:Day-To-Day",
+    "3913176:Out",
     "3914044:Out",
     "3934673:Out",
     "3936099:Day-To-Day",
@@ -1365,6 +1365,17 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Brooks went back to the locker room with an apparent left leg injury during Friday's game versus the Bucks, Kellan Olson of ArizonaSports.com reports.",
+      "return_date": "2026-12-20"
+    },
+    "3913176": {
+      "last": "2026-12-17",
+      "name": "Brandon Ingram",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ingram won't return to Friday's game against the Heat after suffering a head contusion, Tomer Azarly of ClutchPoints.com reports.",
       "return_date": "2026-12-20"
     }
   },
