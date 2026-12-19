@@ -21,7 +21,6 @@
     "3914044:Day-To-Day",
     "3934673:Out",
     "3945274:Out",
-    "3995:Out",
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
@@ -59,7 +58,6 @@
     "4433076:Out",
     "4433134:Out",
     "4433255:Out",
-    "4433287:Day-To-Day",
     "4433621:Day-To-Day",
     "4566434:Out",
     "4576086:Day-To-Day",
@@ -705,18 +703,6 @@
       "alerted": false,
       "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
       "return_date": "2027-03-02"
-    },
-    "3995": {
-      "last": "2026-12-04",
-      "name": "Jrue Holiday",
-      "team": "POR",
-      "tid": "22",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
-      "return_date": "",
-      "pre_alerted": true
     },
     "2596112": {
       "last": "2026-12-03",
