@@ -63,7 +63,7 @@
     "4576086:Day-To-Day",
     "4578893:Out",
     "4592829:Out",
-    "4593016:Day-To-Day",
+    "4593016:Out",
     "4593803:Out",
     "4594268:Out",
     "4594327:Out",
@@ -380,7 +380,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+      "comment": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
       "return_date": "2026-12-20",
       "pre_alerted": true
     },
@@ -825,7 +825,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.",
+      "comment": "Lopez (hamstring) has been ruled out for Sunday's game against Phoenix.",
       "return_date": "2026-12-21",
       "pre_alerted": true
     },
@@ -1004,10 +1004,10 @@
       "team": "MEM",
       "tid": "29",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Post (ankle) has been ruled out for Friday's game against Houston.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
+      "return_date": "2026-12-21"
     },
     "6442": {
       "last": "2026-12-17",
