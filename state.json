@@ -18,7 +18,7 @@
     "3907498:Day-To-Day",
     "3913174:Out",
     "3913176:Day-To-Day",
-    "3914044:Out",
+    "3914044:Day-To-Day",
     "3934673:Out",
     "3936099:Day-To-Day",
     "3995:Out",
@@ -1240,8 +1240,8 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Shamet won't play Friday against the Wizards due to a right calf injury.",
       "return_date": "2026-12-21"
     },
@@ -1390,12 +1390,13 @@
     }
   },
   "mine_cache": {
-    "t": 1797632072.622522,
+    "t": 1797655828.463904,
     "ids": [
       "3934719",
       "4066328",
       "4277847",
       "4278053",
+      "4278402",
       "4395628",
       "4431767",
       "4432166",
@@ -1405,8 +1406,7 @@
       "4869780",
       "5082206",
       "5105565",
-      "5142718",
-      "6430"
+      "5142718"
     ]
   },
   "episodes": {
