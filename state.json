@@ -44,7 +44,7 @@
     "4431823:Out",
     "4431893:Out",
     "4432166:Out",
-    "4432170:Day-To-Day",
+    "4432170:Out",
     "4432171:Out",
     "4432446:Day-To-Day",
     "4432573:Out",
@@ -1342,6 +1342,17 @@
       "alerted": false,
       "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
       "return_date": "2026-12-21"
+    },
+    "4432170": {
+      "last": "2026-12-17",
+      "name": "Isaiah Jackson",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
