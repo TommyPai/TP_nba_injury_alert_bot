@@ -104,7 +104,6 @@
     "5157066:Out",
     "5164559:Day-To-Day",
     "5170947:Day-To-Day",
-    "5175643:Day-To-Day",
     "5214637:Out",
     "5217746:Out",
     "5231919:Out",
@@ -1165,17 +1164,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "McGowens (illness) is out for Friday's game against the Kings.",
-      "return_date": "2026-12-20"
-    },
-    "5175643": {
-      "last": "2026-12-17",
-      "name": "Egor Demin",
-      "team": "BKN",
-      "tid": "17",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
       "return_date": "2026-12-20"
     },
     "3914044": {
