@@ -48,6 +48,7 @@
     "4432166:Out",
     "4432170:Day-To-Day",
     "4432171:Out",
+    "4432241:Day-To-Day",
     "4432446:Day-To-Day",
     "4432573:Out",
     "4432811:Out",
@@ -56,7 +57,7 @@
     "4432848:Out",
     "4432907:Out",
     "4433076:Out",
-    "4433134:Day-To-Day",
+    "4433134:Out",
     "4433255:Out",
     "4433287:Day-To-Day",
     "4433621:Day-To-Day",
@@ -1062,10 +1063,10 @@
       "team": "TOR",
       "tid": "28",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Barnes (knee) is out for Friday's game against the Warriors.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Barnes (knee) is out for Sunday's tilt with the Rockets.",
+      "return_date": "2026-12-22"
     },
     "3064290": {
       "last": "2026-12-16",
@@ -1552,6 +1553,7 @@
     "4871145": "2026-12-19",
     "4431687": "2026-12-19",
     "4397189": "2026-12-19",
-    "5060631": "2026-12-19"
+    "5060631": "2026-12-19",
+    "4432241": "2026-12-19"
   }
 }
