@@ -2,7 +2,6 @@
   "seen": [
     "2490149:Out",
     "2528426:Out",
-    "2595516:Day-To-Day",
     "2596112:Out",
     "2990962:Out",
     "2991043:Day-To-Day",
@@ -30,12 +29,11 @@
     "4278078:Out",
     "4278562:Out",
     "4278585:Day-To-Day",
-    "4395626:Day-To-Day",
     "4395723:Out",
     "4396818:Out",
     "4396993:Out",
     "4397183:Out",
-    "4397189:Day-To-Day",
+    "4397189:Out",
     "4397424:Day-To-Day",
     "4411057:Day-To-Day",
     "4431675:Day-To-Day",
@@ -106,7 +104,7 @@
     "5214637:Out",
     "5231919:Out",
     "5238230:Day-To-Day",
-    "5242496:Day-To-Day",
+    "5242496:Out",
     "5279129:Out",
     "5279130:Out",
     "5279133:Out",
@@ -1180,10 +1178,10 @@
       "team": "CHI",
       "tid": "4",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Essengue (neck) is out for Friday's game against the Spurs.",
-      "return_date": "2026-12-19"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+      "return_date": "2026-12-21"
     },
     "2991235": {
       "last": "2026-12-17",
@@ -1282,6 +1280,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+      "return_date": "2026-12-21"
+    },
+    "4397189": {
+      "last": "2026-12-19",
+      "name": "Jalen Smith",
+      "team": "CHI",
+      "tid": "4",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
       "return_date": "2026-12-21"
     }
   },
