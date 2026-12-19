@@ -67,7 +67,7 @@
     "4593016:Day-To-Day",
     "4593803:Out",
     "4594268:Out",
-    "4594327:Day-To-Day",
+    "4594327:Out",
     "4596528:Day-To-Day",
     "4606840:Out",
     "4683634:Out",
@@ -1092,10 +1092,10 @@
       "team": "SAC",
       "tid": "23",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray (ankle) has been ruled out for Sunday's game against the Heat.",
+      "return_date": "2026-12-21"
     },
     "4397183": {
       "last": "2026-12-15",
