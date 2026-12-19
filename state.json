@@ -6,7 +6,7 @@
     "2596112:Out",
     "2990962:Out",
     "2991043:Day-To-Day",
-    "2991235:Day-To-Day",
+    "2991235:Out",
     "2991350:Day-To-Day",
     "3059319:Day-To-Day",
     "3064290:Day-To-Day",
@@ -1202,10 +1202,10 @@
       "team": "HOU",
       "tid": "10",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Adams (back) has been ruled out for Friday's game at Memphis.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Adams (back) won't play Sunday in Toronto.",
+      "return_date": "2026-12-23"
     },
     "2991043": {
       "last": "2026-12-17",
