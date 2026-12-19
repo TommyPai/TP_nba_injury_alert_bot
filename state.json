@@ -65,7 +65,6 @@
     "4592829:Out",
     "4593016:Day-To-Day",
     "4593803:Out",
-    "4593841:Day-To-Day",
     "4594268:Out",
     "4594327:Day-To-Day",
     "4596528:Day-To-Day",
@@ -1182,17 +1181,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
-      "return_date": "2026-12-20"
-    },
-    "4593841": {
-      "last": "2026-12-17",
-      "name": "Baylor Scheierman",
-      "team": "BOS",
-      "tid": "2",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
       "return_date": "2026-12-20"
     },
     "5242496": {
