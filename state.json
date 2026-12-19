@@ -12,6 +12,7 @@
     "3064290:Out",
     "3102531:Out",
     "3133628:Out",
+    "3134908:Out",
     "3155526:Day-To-Day",
     "3907387:Out",
     "3913174:Out",
@@ -1337,6 +1338,17 @@
       "alerted": false,
       "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
       "return_date": "2026-12-21"
+    },
+    "3134908": {
+      "last": "2026-12-17",
+      "name": "Jakob Poeltl",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Poeltl totaled 24 points (11-16 FG, 2-5 FT), four rebounds, one assist, one steal and one block over 30 minutes in Wednesday's 106-93 loss to the Spurs.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
@@ -1539,6 +1551,7 @@
     "4698719": "2026-12-19",
     "4900671": "2026-12-19",
     "4432170": "2026-12-19",
-    "3155526": "2026-12-19"
+    "3155526": "2026-12-19",
+    "3134908": "2026-12-19"
   }
 }
