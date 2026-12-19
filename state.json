@@ -55,7 +55,7 @@
     "4578893:Out",
     "4592427:Out",
     "4592829:Out",
-    "4593016:Day-To-Day",
+    "4593016:Out",
     "4593803:Out",
     "4593841:Out",
     "4594268:Out",
@@ -1032,10 +1032,10 @@
       "team": "MEM",
       "tid": "29",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
-      "return_date": "2026-12-18"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Post (ankle) is doubtful for Friday's game against Houston.",
+      "return_date": "2026-12-20"
     },
     "6442": {
       "last": "2026-12-17",
