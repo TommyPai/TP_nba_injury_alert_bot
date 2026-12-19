@@ -30,7 +30,6 @@
     "4278562:Out",
     "4278585:Out",
     "4395651:Out",
-    "4395702:Day-To-Day",
     "4395723:Out",
     "4395725:Day-To-Day",
     "4396818:Out",
@@ -1004,17 +1003,6 @@
       "alerted": false,
       "comment": "Ament (back) is listed as out for Friday's game against the Suns.",
       "return_date": "2026-12-20"
-    },
-    "4395702": {
-      "last": "2026-12-15",
-      "name": "Isaiah Joe",
-      "team": "DET",
-      "tid": "8",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
-      "return_date": "2026-12-18"
     },
     "4431893": {
       "last": "2026-12-15",
