@@ -36,7 +36,7 @@
     "4397183:Out",
     "4397189:Out",
     "4397424:Day-To-Day",
-    "4431675:Out",
+    "4431675:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
     "4432166:Out",
@@ -54,6 +54,7 @@
     "4433255:Out",
     "4433621:Out",
     "4566434:Out",
+    "4576086:Day-To-Day",
     "4578893:Out",
     "4592829:Out",
     "4593016:Out",
@@ -1321,8 +1322,8 @@
       "team": "NO",
       "tid": "3",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",
       "return_date": "2026-12-21"
     }
