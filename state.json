@@ -11,7 +11,7 @@
     "3064290:Out",
     "3102531:Out",
     "3133628:Out",
-    "3134908:Day-To-Day",
+    "3134908:Out",
     "3155526:Day-To-Day",
     "3907387:Out",
     "3907498:Day-To-Day",
@@ -39,7 +39,6 @@
     "4431675:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
-    "4431893:Day-To-Day",
     "4432166:Out",
     "4432170:Day-To-Day",
     "4432171:Out",
@@ -978,17 +977,6 @@
       "comment": "Ament (back) has been ruled out for Sunday's game against Golden State.",
       "return_date": "2026-12-21"
     },
-    "4431893": {
-      "last": "2026-12-15",
-      "name": "Jamison Battle",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
-      "return_date": "2026-12-20"
-    },
     "4066436": {
       "last": "2026-12-15",
       "name": "De'Anthony Melton",
@@ -1041,7 +1029,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Barnes (knee) is out for Sunday's tilt with the Rockets.",
+      "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
       "return_date": "2026-12-28"
     },
     "3064290": {
@@ -1318,6 +1306,17 @@
       "alerted": true,
       "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
       "return_date": "2026-12-21"
+    },
+    "3134908": {
+      "last": "2026-12-19",
+      "name": "Jakob Poeltl",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets.",
+      "return_date": "2026-12-22"
     }
   },
   "mine_cache": {
