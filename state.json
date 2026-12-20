@@ -8,7 +8,7 @@
     "2991235:Out",
     "2991350:Out",
     "3059319:Day-To-Day",
-    "3064290:Day-To-Day",
+    "3064290:Out",
     "3102531:Out",
     "3133628:Out",
     "3134908:Day-To-Day",
@@ -38,7 +38,6 @@
     "4411057:Day-To-Day",
     "4431675:Day-To-Day",
     "4431684:Out",
-    "4431690:Day-To-Day",
     "4431823:Out",
     "4431893:Day-To-Day",
     "4432166:Out",
@@ -1049,21 +1048,10 @@
       "team": "LAC",
       "tid": "12",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
-      "return_date": "2026-12-20"
-    },
-    "4431690": {
-      "last": "2026-12-13",
-      "name": "Zeke Nnaji",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Gordon (reconditioning) is out for Sunday's game against the Pacers.",
+      "return_date": "2026-12-21"
     },
     "2991350": {
       "last": "2026-12-17",
@@ -1331,13 +1319,13 @@
     }
   },
   "mine_cache": {
-    "t": 1797707732.390538,
+    "t": 1797730541.229772,
     "ids": [
+      "3147657",
       "3934719",
       "4066328",
       "4277847",
       "4278053",
-      "4278402",
       "4395628",
       "4431767",
       "4432166",
