@@ -8,7 +8,6 @@
     "2991235:Out",
     "2991350:Out",
     "3059318:Day-To-Day",
-    "3059319:Day-To-Day",
     "3064290:Out",
     "3102531:Out",
     "3133628:Out",
@@ -26,7 +25,6 @@
     "4065733:Out",
     "4066259:Out",
     "4066436:Day-To-Day",
-    "4278053:Day-To-Day",
     "4278078:Out",
     "4278562:Out",
     "4278585:Out",
@@ -1112,17 +1110,6 @@
       "comment": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
       "return_date": "2026-12-20"
     },
-    "3059319": {
-      "last": "2026-12-17",
-      "name": "Andrew Wiggins",
-      "team": "MIA",
-      "tid": "14",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Wiggins (personal) is out for Friday's game against the Clippers.",
-      "return_date": "2026-12-20"
-    },
     "4576086": {
       "last": "2026-12-17",
       "name": "Bryce McGowens",
@@ -1154,17 +1141,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Davis (back) has been ruled out for Friday's game against the Knicks.",
-      "return_date": "2026-12-20"
-    },
-    "4278053": {
-      "last": "2026-12-17",
-      "name": "Davion Mitchell",
-      "team": "MIA",
-      "tid": "14",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
       "return_date": "2026-12-20"
     },
     "5242496": {
