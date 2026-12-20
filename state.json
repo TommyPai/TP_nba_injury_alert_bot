@@ -36,7 +36,7 @@
     "4396993:Out",
     "4397183:Out",
     "4397189:Out",
-    "4397424:Day-To-Day",
+    "4397424:Out",
     "4431675:Out",
     "4431684:Out",
     "4431823:Out",
@@ -1348,6 +1348,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports.",
+      "return_date": "2026-12-23"
+    },
+    "4397424": {
+      "last": "2026-12-19",
+      "name": "Neemias Queta",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
       "return_date": "2026-12-23"
     }
   },
