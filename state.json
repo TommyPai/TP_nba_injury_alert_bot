@@ -7,7 +7,7 @@
     "2991043:Out",
     "2991235:Out",
     "2991350:Out",
-    "3059318:Day-To-Day",
+    "3059318:Out",
     "3064290:Out",
     "3102531:Out",
     "3133628:Out",
@@ -1302,10 +1302,21 @@
       "alerted": false,
       "comment": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
       "return_date": "2026-12-22"
+    },
+    "3059318": {
+      "last": "2026-12-18",
+      "name": "Joel Embiid",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
-    "t": 1797780643.8542683,
+    "t": 1797804327.2847362,
     "ids": [
       "3147657",
       "3934719",
