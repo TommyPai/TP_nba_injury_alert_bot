@@ -93,6 +93,7 @@
     "5105550:Out",
     "5105571:Out",
     "5105806:Out",
+    "5105854:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
     "5148538:Out",
@@ -905,7 +906,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
+      "comment": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
       "return_date": "2026-12-20",
       "pre_alerted": true
     },
@@ -1537,6 +1538,7 @@
     "4432241": "2026-12-20",
     "5238230": "2026-12-20",
     "4431675": "2026-12-20",
-    "4997536": "2026-12-20"
+    "4997536": "2026-12-20",
+    "5105854": "2026-12-20"
   }
 }
