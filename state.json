@@ -14,7 +14,7 @@
     "3134908:Day-To-Day",
     "3155526:Day-To-Day",
     "3907387:Out",
-    "3907498:Day-To-Day",
+    "3907498:Out",
     "3913174:Out",
     "3913176:Day-To-Day",
     "3914044:Day-To-Day",
@@ -84,7 +84,7 @@
     "5041935:Out",
     "5041953:Out",
     "5041955:Out",
-    "5060631:Day-To-Day",
+    "5060631:Out",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -1304,6 +1304,28 @@
       "status": "Out",
       "alerted": false,
       "comment": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports.",
+      "return_date": "2026-12-21"
+    },
+    "3907498": {
+      "last": "2026-12-19",
+      "name": "Matisse Thybulle",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+      "return_date": "2026-12-21"
+    },
+    "5060631": {
+      "last": "2026-12-19",
+      "name": "Adou Thiero",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
       "return_date": "2026-12-21"
     }
   },
