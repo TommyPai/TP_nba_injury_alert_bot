@@ -54,7 +54,7 @@
     "4433076:Out",
     "4433134:Out",
     "4433255:Out",
-    "4433621:Day-To-Day",
+    "4433621:Out",
     "4566434:Out",
     "4576086:Day-To-Day",
     "4578893:Out",
@@ -426,7 +426,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+      "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
       "return_date": "2027-01-03"
     },
     "4594268": {
@@ -1226,10 +1226,10 @@
       "team": "DET",
       "tid": "8",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
+      "return_date": "2026-12-22"
     },
     "4900671": {
       "last": "2026-12-19",
