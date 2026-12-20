@@ -110,6 +110,7 @@
     "5279133:Out",
     "5289900:Out",
     "6430:Out",
+    "6440:Out",
     "6442:Out",
     "6450:Out",
     "6580:Out",
@@ -860,8 +861,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
-      "return_date": "2026-12-20"
+      "comment": "Peat (ankle) has been ruled out for Sunday's game against the Grizzlies.",
+      "return_date": "2026-12-21"
     },
     "3913174": {
       "last": "2026-12-06",
@@ -918,7 +919,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
+      "comment": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis.",
       "return_date": "2026-12-21"
     },
     "5289900": {
@@ -1295,6 +1296,17 @@
       "alerted": false,
       "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
       "return_date": "2026-12-21"
+    },
+    "6440": {
+      "last": "2026-12-19",
+      "name": "Tobias Harris",
+      "team": "SA",
+      "tid": "24",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Harris recorded 10 points (5-10 FG, 0-2 3Pt), 12 rebounds, one assist and two steals across 23 minutes during Friday's 111-107 loss to the Bulls.",
+      "return_date": "2026-12-21"
     }
   },
   "mine_cache": {
@@ -1375,7 +1387,7 @@
     "4914336": "2026-12-20",
     "3064440": "2026-12-13",
     "3907387": "2026-12-20",
-    "6440": "2026-12-17",
+    "6440": "2026-12-20",
     "5101845": "2026-12-20",
     "6450": "2026-12-20",
     "4395625": "2026-12-15",
