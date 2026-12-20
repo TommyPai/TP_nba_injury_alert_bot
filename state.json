@@ -115,7 +115,7 @@
     "6450:Out",
     "6580:Out",
     "6583:Day-To-Day",
-    "6589:Day-To-Day",
+    "6589:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1105,10 +1105,10 @@
       "team": "GS",
       "tid": "9",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Green (abdomen) is questionable to face the Bucks on Sunday.",
+      "return_date": "2026-12-22"
     },
     "4576086": {
       "last": "2026-12-17",
