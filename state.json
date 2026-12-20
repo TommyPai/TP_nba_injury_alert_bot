@@ -61,7 +61,6 @@
     "4593803:Out",
     "4594268:Out",
     "4594327:Out",
-    "4595400:Day-To-Day",
     "4596528:Day-To-Day",
     "4606840:Out",
     "4683634:Out",
@@ -102,7 +101,7 @@
     "5170947:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
-    "5238230:Day-To-Day",
+    "5238230:Out",
     "5242496:Day-To-Day",
     "5279129:Out",
     "5279130:Out",
@@ -113,7 +112,6 @@
     "6442:Day-To-Day",
     "6450:Out",
     "6580:Out",
-    "6583:Day-To-Day",
     "6589:Out",
     "6606:Out"
   ],
@@ -1120,17 +1118,6 @@
       "comment": "Shamet won't play Friday against the Wizards due to a right calf injury.",
       "return_date": "2026-12-21"
     },
-    "6583": {
-      "last": "2026-12-17",
-      "name": "Anthony Davis",
-      "team": "WSH",
-      "tid": "27",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Davis (back) has been ruled out for Friday's game against the Knicks.",
-      "return_date": "2026-12-20"
-    },
     "5242496": {
       "last": "2026-12-17",
       "name": "Noa Essengue",
@@ -1316,6 +1303,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
+      "return_date": "2026-12-22"
+    },
+    "5238230": {
+      "last": "2026-12-19",
+      "name": "Tre Johnson",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
       "return_date": "2026-12-22"
     }
   },
