@@ -4,7 +4,7 @@
     "2528426:Out",
     "2596112:Out",
     "2990962:Out",
-    "2991043:Day-To-Day",
+    "2991043:Out",
     "2991235:Out",
     "2991350:Out",
     "3059318:Day-To-Day",
@@ -99,7 +99,7 @@
     "5108024:Out",
     "5148538:Out",
     "5157066:Out",
-    "5164559:Day-To-Day",
+    "5164559:Out",
     "5170947:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
@@ -973,10 +973,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Ament (back) is listed as out for Friday's game against the Suns.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ament (back) has been ruled out for Sunday's game against Golden State.",
+      "return_date": "2026-12-21"
     },
     "4431893": {
       "last": "2026-12-15",
@@ -1171,10 +1171,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "LeVert (knee) won't play Friday against the Suns.",
-      "return_date": "2026-12-20"
+      "status": "Out",
+      "alerted": false,
+      "comment": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+      "return_date": "2026-12-21"
     },
     "4698719": {
       "last": "2026-12-18",
