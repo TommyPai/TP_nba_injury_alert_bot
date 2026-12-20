@@ -28,7 +28,7 @@
     "4278053:Day-To-Day",
     "4278078:Out",
     "4278562:Out",
-    "4278585:Day-To-Day",
+    "4278585:Out",
     "4395723:Out",
     "4396818:Out",
     "4396993:Out",
@@ -916,10 +916,10 @@
       "team": "PHX",
       "tid": "21",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
-      "return_date": "2026-12-20"
+      "return_date": "2026-12-21"
     },
     "5289900": {
       "last": "2026-12-15",
