@@ -42,7 +42,7 @@
     "4432171:Out",
     "4432446:Day-To-Day",
     "4432573:Out",
-    "4432639:Day-To-Day",
+    "4432639:Out",
     "4432811:Out",
     "4432823:Day-To-Day",
     "4432847:Out",
@@ -1313,6 +1313,17 @@
       "alerted": false,
       "comment": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
       "return_date": "2026-12-29"
+    },
+    "4432639": {
+      "last": "2026-12-19",
+      "name": "Jabari Smith Jr.",
+      "team": "HOU",
+      "tid": "10",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",
+      "return_date": "2026-12-23"
     }
   },
   "mine_cache": {
