@@ -29,7 +29,7 @@
     "4278078:Out",
     "4278562:Out",
     "4278585:Out",
-    "4348700:Out",
+    "4348700:Day-To-Day",
     "4395723:Out",
     "4396818:Out",
     "4396993:Out",
@@ -1336,14 +1336,14 @@
       "team": "ORL",
       "tid": "19",
       "pos": "C",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
       "return_date": "2026-12-21"
     }
   },
   "mine_cache": {
-    "t": 1797730541.229772,
+    "t": 1797780643.8542683,
     "ids": [
       "3147657",
       "3934719",
@@ -1354,12 +1354,11 @@
       "4431767",
       "4432166",
       "4433249",
-      "4601025",
       "4683021",
       "4869780",
-      "5082206",
       "5105565",
-      "5142718"
+      "5142718",
+      "6430"
     ]
   },
   "episodes": {
