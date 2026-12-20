@@ -12,7 +12,7 @@
     "3102531:Out",
     "3133628:Out",
     "3134908:Out",
-    "3155526:Day-To-Day",
+    "3155526:Out",
     "3907387:Out",
     "3907498:Day-To-Day",
     "3913174:Out",
@@ -1179,9 +1179,9 @@
       "team": "PHX",
       "tid": "21",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
       "return_date": "2026-12-21"
     },
     "3913176": {
