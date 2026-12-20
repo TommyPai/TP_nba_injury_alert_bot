@@ -17,7 +17,8 @@
     "3907387:Out",
     "3907498:Day-To-Day",
     "3913176:Day-To-Day",
-    "3914044:Day-To-Day",
+    "3914044:Out",
+    "3934672:Out",
     "3934673:Out",
     "3945274:Day-To-Day",
     "3975:Day-To-Day",
@@ -768,8 +769,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
-      "return_date": "2026-12-21"
+      "comment": "McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports.",
+      "return_date": "2026-12-23"
     },
     "4066259": {
       "last": "2026-12-09",
@@ -1079,10 +1080,10 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Shamet won't play Friday against the Wizards due to a right calf injury.",
-      "return_date": "2026-12-21"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Shamet (calf) is out for Monday's game against the Cavaliers.",
+      "return_date": "2026-12-23"
     },
     "5242496": {
       "last": "2026-12-17",
@@ -1336,6 +1337,17 @@
       "alerted": false,
       "comment": "Williams (back) is out for Sunday's game against the Hawks.",
       "return_date": "2026-12-22"
+    },
+    "3934672": {
+      "last": "2026-12-19",
+      "name": "Jalen Brunson",
+      "team": "NY",
+      "tid": "18",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports.",
+      "return_date": "2026-12-23"
     }
   },
   "mine_cache": {
@@ -1472,7 +1484,7 @@
     "4870562": "2026-12-20",
     "4701208": "2026-12-14",
     "5203685": "2026-12-15",
-    "3934672": "2026-12-15",
+    "3934672": "2026-12-20",
     "5214640": "2026-12-17",
     "5231919": "2026-12-20",
     "6585": "2026-12-15",
