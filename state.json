@@ -8,6 +8,7 @@
     "2991235:Out",
     "2991350:Out",
     "3059318:Out",
+    "3059319:Out",
     "3064290:Out",
     "3102531:Out",
     "3133628:Out",
@@ -40,9 +41,8 @@
     "4432166:Out",
     "4432170:Day-To-Day",
     "4432171:Out",
-    "4432446:Day-To-Day",
     "4432573:Out",
-    "4432639:Out",
+    "4432639:Day-To-Day",
     "4432811:Out",
     "4432823:Day-To-Day",
     "4432847:Out",
@@ -85,6 +85,7 @@
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
+    "5099752:Day-To-Day",
     "5101845:Out",
     "5105462:Out",
     "5105550:Out",
@@ -1039,17 +1040,6 @@
       "comment": "Caruso (ankle) is out for Sunday's game in Atlanta.",
       "return_date": "2026-12-22"
     },
-    "4432446": {
-      "last": "2026-12-15",
-      "name": "Jabari Walker",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Walker (illness) is out Thursday against Dallas.",
-      "return_date": "2026-12-21"
-    },
     "4594327": {
       "last": "2026-12-17",
       "name": "Keegan Murray",
@@ -1311,7 +1301,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
+      "comment": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
       "return_date": "2026-12-29"
     },
     "4432639": {
@@ -1320,10 +1310,21 @@
       "team": "HOU",
       "tid": "10",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",
       "return_date": "2026-12-23"
+    },
+    "3059319": {
+      "last": "2026-12-17",
+      "name": "Andrew Wiggins",
+      "team": "MIA",
+      "tid": "14",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wiggins (personal) is available for Sunday's game against the Kings.",
+      "return_date": "2026-12-21"
     }
   },
   "mine_cache": {
@@ -1537,6 +1538,7 @@
     "5105854": "2026-12-20",
     "4348700": "2026-12-20",
     "4595400": "2026-12-20",
-    "4432639": "2026-12-20"
+    "4432639": "2026-12-20",
+    "5099752": "2026-12-20"
   }
 }
