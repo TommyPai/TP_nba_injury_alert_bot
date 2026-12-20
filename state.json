@@ -95,6 +95,7 @@
     "5105854:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
+    "5108024:Out",
     "5148538:Out",
     "5157066:Out",
     "5164559:Day-To-Day",
@@ -1316,6 +1317,17 @@
       "alerted": false,
       "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
       "return_date": "2026-12-21"
+    },
+    "5108024": {
+      "last": "2026-12-19",
+      "name": "Yanic Konan Niederhauser",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Niederhauser totaled nine points (3-8 FG, 0-2 3Pt, 3-5 FT), seven rebounds and two blocks over 20 minutes during Friday's 117-106 loss to the Heat.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
@@ -1364,7 +1376,7 @@
     "4396993": "2026-12-20",
     "5157066": "2026-12-20",
     "4433076": "2026-12-20",
-    "5108024": "2026-12-17",
+    "5108024": "2026-12-20",
     "6580": "2026-12-20",
     "4396818": "2026-12-20",
     "5041935": "2026-12-20",
