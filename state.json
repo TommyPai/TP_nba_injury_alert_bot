@@ -45,7 +45,7 @@
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
-    "4432194:Day-To-Day",
+    "4432194:Out",
     "4432573:Out",
     "4432639:Day-To-Day",
     "4432810:Day-To-Day",
@@ -1359,10 +1359,21 @@
       "alerted": false,
       "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
       "return_date": "2026-12-23"
+    },
+    "4432194": {
+      "last": "2026-12-20",
+      "name": "Day'Ron Sharpe",
+      "team": "BKN",
+      "tid": "17",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
+      "return_date": "2026-12-23"
     }
   },
   "mine_cache": {
-    "t": 1797866747.1066804,
+    "t": 1797890137.6635268,
     "ids": [
       "3147657",
       "3934719",
