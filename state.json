@@ -3,7 +3,7 @@
     "2490149:Out",
     "2528426:Out",
     "2990962:Out",
-    "2991043:Day-To-Day",
+    "2991043:Out",
     "2991235:Day-To-Day",
     "2991350:Day-To-Day",
     "3059318:Out",
@@ -102,7 +102,6 @@
     "5107251:Out",
     "5108024:Out",
     "5148538:Out",
-    "5164559:Out",
     "5175643:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
@@ -815,7 +814,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jaquez (ankle) won't play Sunday against the Warriors.",
+      "comment": "Jaquez (ankle) has been ruled out for Monday's game against the Spurs.",
       "return_date": "2026-12-23"
     },
     "5041953": {
@@ -907,17 +906,6 @@
       "alerted": false,
       "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
       "return_date": "2026-12-25"
-    },
-    "5164559": {
-      "last": "2026-12-15",
-      "name": "Nate Ament",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Ament (back) has been ruled out for Sunday's game against Golden State.",
-      "return_date": ""
     },
     "4066436": {
       "last": "2026-12-15",
@@ -1068,10 +1056,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
-      "return_date": "2026-12-21"
+      "status": "Out",
+      "alerted": false,
+      "comment": "LeVert (knee) has been ruled out for Monday's game against San Antonio due to left patellar tendinopathy.",
+      "return_date": "2026-12-23"
     },
     "4698719": {
       "last": "2026-12-18",
@@ -1368,7 +1356,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Kuzma had 17 points (7-13 FG, 1-2 3Pt, 2-3 FT), five rebounds, five assists and one block across 34 minutes during Friday's 119-113 loss to Phoenix.",
+      "comment": "Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio.",
       "return_date": "2026-12-23"
     }
   },
