@@ -103,7 +103,6 @@
     "5279133:Out",
     "5289900:Out",
     "6430:Out",
-    "6440:Out",
     "6442:Day-To-Day",
     "6450:Out",
     "6580:Out",
@@ -1118,17 +1117,6 @@
       "alerted": false,
       "comment": "Smith (calf) has been ruled out for Monday's game at Miami.",
       "return_date": "2026-12-23"
-    },
-    "6440": {
-      "last": "2026-12-19",
-      "name": "Tobias Harris",
-      "team": "SA",
-      "tid": "24",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports.",
-      "return_date": ""
     },
     "3907498": {
       "last": "2026-12-19",
