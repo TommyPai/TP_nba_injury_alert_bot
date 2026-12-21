@@ -8,7 +8,6 @@
     "2991235:Day-To-Day",
     "2991350:Day-To-Day",
     "3059318:Out",
-    "3059319:Day-To-Day",
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
@@ -1183,17 +1182,6 @@
       "alerted": true,
       "comment": "Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",
       "return_date": "2026-12-23"
-    },
-    "3059319": {
-      "last": "2026-12-17",
-      "name": "Andrew Wiggins",
-      "team": "MIA",
-      "tid": "14",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
-      "return_date": "2026-12-21"
     },
     "4431675": {
       "last": "2026-12-19",
