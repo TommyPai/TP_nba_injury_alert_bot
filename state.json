@@ -86,7 +86,7 @@
     "5041935:Out",
     "5041953:Out",
     "5041955:Out",
-    "5060631:Day-To-Day",
+    "5060631:Out",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -1122,10 +1122,10 @@
       "team": "LAL",
       "tid": "13",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
-      "return_date": "2026-12-21"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+      "return_date": "2026-12-23"
     },
     "4348700": {
       "last": "2026-12-20",
