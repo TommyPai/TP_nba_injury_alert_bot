@@ -22,7 +22,6 @@
     "4065733:Out",
     "4066259:Out",
     "4066436:Out",
-    "4278067:Day-To-Day",
     "4278078:Out",
     "4278104:Day-To-Day",
     "4278585:Out",
@@ -106,7 +105,6 @@
     "5214637:Out",
     "5231919:Out",
     "5238230:Day-To-Day",
-    "5242496:Day-To-Day",
     "5279129:Out",
     "5279130:Out",
     "5279133:Out",
@@ -1017,17 +1015,6 @@
       "comment": "Shamet (calf) is out for Monday's game against the Cavaliers.",
       "return_date": "2026-12-23"
     },
-    "5242496": {
-      "last": "2026-12-17",
-      "name": "Noa Essengue",
-      "team": "CHI",
-      "tid": "4",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-      "return_date": "2026-12-21"
-    },
     "2991235": {
       "last": "2026-12-17",
       "name": "Steven Adams",
@@ -1212,7 +1199,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports.",
+      "comment": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday.",
       "return_date": "2026-12-23"
     },
     "4397424": {
