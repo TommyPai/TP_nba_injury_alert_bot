@@ -2,7 +2,6 @@
   "seen": [
     "2490149:Out",
     "2528426:Out",
-    "2596112:Out",
     "2990962:Out",
     "2991043:Out",
     "2991235:Out",
@@ -28,11 +27,10 @@
     "4066436:Day-To-Day",
     "4278067:Day-To-Day",
     "4278078:Out",
-    "4278562:Out",
     "4278585:Out",
     "4348700:Out",
     "4395723:Out",
-    "4395725:Day-To-Day",
+    "4395725:Out",
     "4396818:Out",
     "4396993:Out",
     "4397183:Out",
@@ -705,18 +703,6 @@
       "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
       "return_date": "2027-03-02"
     },
-    "2596112": {
-      "last": "2026-12-03",
-      "name": "Javonte Green",
-      "team": "DET",
-      "tid": "8",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Green (adductor) is questionable for Sunday's game against the Celtics.",
-      "return_date": "2026-12-20",
-      "pre_alerted": true
-    },
     "4997538": {
       "last": "2026-12-01",
       "name": "Karlo Matkovic",
@@ -739,18 +725,6 @@
       "alerted": false,
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
       "return_date": "2027-01-03"
-    },
-    "4278562": {
-      "last": "2026-12-06",
-      "name": "Paul Reed",
-      "team": "DET",
-      "tid": "8",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Reed (ankle) is questionable to face the Celtics on Sunday.",
-      "return_date": "2026-12-20",
-      "pre_alerted": true
     },
     "4395723": {
       "last": "2026-12-09",
@@ -1361,6 +1335,17 @@
       "alerted": false,
       "comment": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
       "return_date": "2026-12-23"
+    },
+    "4395725": {
+      "last": "2026-12-17",
+      "name": "Tyler Herro",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+      "return_date": "2026-12-21"
     }
   },
   "mine_cache": {
