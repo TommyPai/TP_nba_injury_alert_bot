@@ -19,7 +19,6 @@
     "3914044:Out",
     "3934672:Out",
     "3934673:Out",
-    "3945274:Day-To-Day",
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
@@ -65,7 +64,6 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
-    "4683774:Out",
     "4698719:Out",
     "4701230:Out",
     "4701232:Out",
@@ -813,18 +811,6 @@
       "comment": "Jaquez (ankle) won't play Sunday against the Warriors.",
       "return_date": "2026-12-21"
     },
-    "4683774": {
-      "last": "2026-11-19",
-      "name": "Bronny James",
-      "team": "LAL",
-      "tid": "13",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
-      "return_date": "2026-12-21",
-      "pre_alerted": true
-    },
     "5041953": {
       "last": "2026-12-13",
       "name": "Koa Peat",
@@ -1100,7 +1086,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+      "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
       "return_date": "2026-12-23"
     },
     "4432170": {
@@ -1157,17 +1143,6 @@
       "alerted": false,
       "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
       "return_date": "2027-10-01"
-    },
-    "3945274": {
-      "last": "2026-12-19",
-      "name": "Luka Doncic",
-      "team": "LAL",
-      "tid": "13",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-      "return_date": "2026-12-21"
     },
     "4397189": {
       "last": "2026-12-19",
