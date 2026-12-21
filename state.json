@@ -6,7 +6,7 @@
     "2990962:Out",
     "2991043:Out",
     "2991235:Day-To-Day",
-    "2991350:Day-To-Day",
+    "2991350:Out",
     "3059318:Out",
     "3102531:Out",
     "3133628:Out",
@@ -54,7 +54,7 @@
     "4433076:Out",
     "4433134:Out",
     "4433255:Out",
-    "4433621:Day-To-Day",
+    "4433621:Out",
     "4566434:Out",
     "4576087:Day-To-Day",
     "4578893:Out",
@@ -965,10 +965,10 @@
       "team": "OKC",
       "tid": "25",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Caruso (ankle) is out for Sunday's game in Atlanta.",
-      "return_date": "2026-12-22"
+      "return_date": "2026-12-23"
     },
     "4594327": {
       "last": "2026-12-17",
@@ -1064,10 +1064,10 @@
       "team": "DET",
       "tid": "8",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
-      "return_date": "2026-12-22"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder.",
+      "return_date": "2026-12-23"
     },
     "4900671": {
       "last": "2026-12-19",
