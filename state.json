@@ -11,6 +11,7 @@
     "3064290:Out",
     "3102531:Out",
     "3133628:Out",
+    "3134907:Out",
     "3134908:Day-To-Day",
     "3155526:Day-To-Day",
     "3907387:Out",
@@ -381,7 +382,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Boozer (ankle) is listed as questionable for Monday's game against New Orleans.",
+      "comment": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
       "return_date": "2026-12-21",
       "pre_alerted": true
     },
@@ -1279,7 +1280,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+      "comment": "Herro (back) has been ruled out for Monday's game against the Spurs.",
       "return_date": "2026-12-23"
     },
     "5105854": {
@@ -1358,6 +1359,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
+      "return_date": "2026-12-23"
+    },
+    "3134907": {
+      "last": "2026-12-21",
+      "name": "Kyle Kuzma",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kuzma had 17 points (7-13 FG, 1-2 3Pt, 2-3 FT), five rebounds, five assists and one block across 34 minutes during Friday's 119-113 loss to Phoenix.",
       "return_date": "2026-12-23"
     }
   },
@@ -1470,7 +1482,7 @@
     "4702670": "2026-12-14",
     "6589": "2026-12-21",
     "4066436": "2026-12-21",
-    "3134907": "2026-12-18",
+    "3134907": "2026-12-21",
     "4431823": "2026-12-21",
     "4066259": "2026-12-21",
     "6442": "2026-12-21",
