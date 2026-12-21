@@ -803,8 +803,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Lopez (hamstring) has been ruled out for Sunday's game against Phoenix.",
-      "return_date": "2026-12-21",
+      "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
+      "return_date": "2026-12-29",
       "pre_alerted": true
     },
     "4432848": {
@@ -938,8 +938,8 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
-      "return_date": "2026-12-21"
+      "comment": "Post (ankle) has been ruled out for Monday's game against New Orleans.",
+      "return_date": "2026-12-23"
     },
     "6442": {
       "last": "2026-12-17",
