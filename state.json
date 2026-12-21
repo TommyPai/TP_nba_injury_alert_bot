@@ -86,6 +86,7 @@
     "5061603:Out",
     "5095151:Out",
     "5099752:Out",
+    "5101761:Out",
     "5101845:Out",
     "5104157:Out",
     "5105462:Out",
@@ -1331,6 +1332,17 @@
       "alerted": false,
       "comment": "Murphy contributed 22 points (6-9 FG, 5-8 3Pt, 5-6 FT), two assists and two steals over 33 minutes during Sunday's 105-102 win over Washington.",
       "return_date": "2026-12-23"
+    },
+    "5101761": {
+      "last": "2026-12-20",
+      "name": "Mikel Brown Jr.",
+      "team": "BKN",
+      "tid": "17",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Brown ended with 20 points (7-14 FG, 4-7 3Pt, 2-2 FT), eight rebounds, four assists and one steal across 32 minutes in Sunday's 105-102 victory over Washington.",
+      "return_date": "2026-12-23"
     }
   },
   "mine_cache": {
@@ -1541,6 +1553,7 @@
     "5099752": "2026-12-21",
     "4278067": "2026-12-21",
     "4576087": "2026-12-21",
-    "4395630": "2026-12-21"
+    "4395630": "2026-12-21",
+    "5101761": "2026-12-21"
   }
 }
