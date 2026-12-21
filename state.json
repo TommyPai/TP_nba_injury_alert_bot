@@ -103,7 +103,7 @@
     "5279133:Out",
     "5289900:Out",
     "6430:Out",
-    "6442:Day-To-Day",
+    "6442:Out",
     "6450:Out",
     "6580:Out",
     "6589:Day-To-Day",
@@ -937,10 +937,10 @@
       "team": "DAL",
       "tid": "6",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-      "return_date": "2026-12-22"
+      "return_date": "2026-12-26"
     },
     "4396993": {
       "last": "2026-12-17",
