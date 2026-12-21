@@ -15,7 +15,6 @@
     "3155526:Out",
     "3907387:Out",
     "3907498:Day-To-Day",
-    "3913176:Day-To-Day",
     "3914044:Out",
     "3934672:Out",
     "3934673:Out",
@@ -38,7 +37,6 @@
     "4431684:Out",
     "4431823:Out",
     "4432166:Out",
-    "4432170:Day-To-Day",
     "4432171:Out",
     "4432573:Out",
     "4432639:Day-To-Day",
@@ -1089,17 +1087,6 @@
       "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
       "return_date": "2026-12-23"
     },
-    "4432170": {
-      "last": "2026-12-17",
-      "name": "Isaiah Jackson",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
-      "return_date": "2026-12-20"
-    },
     "3155526": {
       "last": "2026-12-17",
       "name": "Dillon Brooks",
@@ -1110,17 +1097,6 @@
       "alerted": false,
       "comment": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
       "return_date": "2026-12-21"
-    },
-    "3913176": {
-      "last": "2026-12-17",
-      "name": "Brandon Ingram",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Ingram won't return to Friday's game against the Heat after suffering a head contusion, Tomer Azarly of ClutchPoints.com reports.",
-      "return_date": "2026-12-20"
     },
     "4433621": {
       "last": "2026-12-17",
