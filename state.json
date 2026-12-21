@@ -27,6 +27,7 @@
     "4278078:Out",
     "4278585:Out",
     "4348700:Out",
+    "4395630:Out",
     "4395723:Out",
     "4395725:Day-To-Day",
     "4396818:Out",
@@ -85,6 +86,7 @@
     "5095151:Out",
     "5099752:Out",
     "5101845:Out",
+    "5104157:Out",
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
@@ -1292,9 +1294,31 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte.",
+      "comment": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
       "return_date": "2026-12-23",
       "pre_alerted": true
+    },
+    "5104157": {
+      "last": "2026-12-21",
+      "name": "Victor Wembanyama",
+      "team": "SA",
+      "tid": "24",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
+      "return_date": "2026-12-21"
+    },
+    "4395630": {
+      "last": "2026-12-21",
+      "name": "Devin Vassell",
+      "team": "SA",
+      "tid": "24",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Vassell notched 21 points (8-15 FG, 3-7 3Pt, 2-2 FT), six rebounds, five assists and two steals in 31 minutes during Sunday's 109-96 win over the Pelicans.",
+      "return_date": "2026-12-23"
     }
   },
   "mine_cache": {
@@ -1400,7 +1424,7 @@
     "4278078": "2026-12-21",
     "4432847": "2026-12-21",
     "5279133": "2026-12-21",
-    "5104157": "2026-12-17",
+    "5104157": "2026-12-21",
     "3913174": "2026-12-20",
     "4277843": "2026-12-14",
     "4702670": "2026-12-14",
@@ -1504,6 +1528,7 @@
     "4432639": "2026-12-21",
     "5099752": "2026-12-21",
     "4278067": "2026-12-21",
-    "4576087": "2026-12-21"
+    "4576087": "2026-12-21",
+    "4395630": "2026-12-21"
   }
 }
