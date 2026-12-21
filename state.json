@@ -48,7 +48,6 @@
     "4432810:Day-To-Day",
     "4432811:Out",
     "4432823:Day-To-Day",
-    "4432847:Out",
     "4432848:Out",
     "4432907:Out",
     "4433076:Out",
@@ -757,17 +756,6 @@
       "alerted": false,
       "comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
       "return_date": "2027-01-06"
-    },
-    "4432847": {
-      "last": "2026-12-11",
-      "name": "Terrence Shannon Jr.",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Shannon (wrist) is questionable for Monday's game against Phoenix.",
-      "return_date": ""
     },
     "4566434": {
       "last": "2026-12-11",
