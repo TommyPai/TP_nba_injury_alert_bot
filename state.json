@@ -35,6 +35,7 @@
     "4397183:Out",
     "4397189:Out",
     "4397424:Day-To-Day",
+    "4397688:Out",
     "4431675:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
@@ -1317,7 +1318,18 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Vassell notched 21 points (8-15 FG, 3-7 3Pt, 2-2 FT), six rebounds, five assists and two steals in 31 minutes during Sunday's 109-96 win over the Pelicans.",
+      "comment": "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
+      "return_date": "2026-12-23"
+    },
+    "4397688": {
+      "last": "2026-12-20",
+      "name": "Trey Murphy III",
+      "team": "BKN",
+      "tid": "17",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murphy contributed 22 points (6-9 FG, 5-8 3Pt, 5-6 FT), two assists and two steals over 33 minutes during Sunday's 105-102 win over Washington.",
       "return_date": "2026-12-23"
     }
   },
@@ -1437,7 +1449,7 @@
     "5044385": "2026-12-16",
     "4251": "2026-12-17",
     "4397424": "2026-12-21",
-    "4397688": "2026-12-15",
+    "4397688": "2026-12-21",
     "4594327": "2026-12-21",
     "4566434": "2026-12-21",
     "4701230": "2026-12-21",
