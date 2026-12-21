@@ -25,6 +25,7 @@
     "4066436:Out",
     "4278067:Day-To-Day",
     "4278078:Out",
+    "4278104:Day-To-Day",
     "4278585:Out",
     "4348700:Out",
     "4395630:Out",
@@ -42,6 +43,7 @@
     "4432166:Out",
     "4432170:Day-To-Day",
     "4432171:Out",
+    "4432194:Day-To-Day",
     "4432573:Out",
     "4432639:Day-To-Day",
     "4432811:Out",
@@ -56,7 +58,7 @@
     "4566434:Out",
     "4576087:Day-To-Day",
     "4578893:Out",
-    "4592492:Day-To-Day",
+    "4592492:Out",
     "4592829:Out",
     "4593016:Out",
     "4593803:Out",
@@ -99,6 +101,7 @@
     "5108024:Out",
     "5148538:Out",
     "5164559:Out",
+    "5175643:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
     "5238230:Day-To-Day",
@@ -1330,7 +1333,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Murphy contributed 22 points (6-9 FG, 5-8 3Pt, 5-6 FT), two assists and two steals over 33 minutes during Sunday's 105-102 win over Washington.",
+      "comment": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.",
       "return_date": "2026-12-23"
     },
     "5101761": {
@@ -1341,7 +1344,18 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Brown ended with 20 points (7-14 FG, 4-7 3Pt, 2-2 FT), eight rebounds, four assists and one steal across 32 minutes in Sunday's 105-102 victory over Washington.",
+      "comment": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
+      "return_date": "2026-12-23"
+    },
+    "4592492": {
+      "last": "2026-12-19",
+      "name": "Bones Hyland",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
       "return_date": "2026-12-23"
     }
   },
@@ -1494,7 +1508,7 @@
     "5160992": "2026-12-18",
     "5164559": "2026-12-21",
     "4997528": "2026-12-16",
-    "4432194": "2026-12-16",
+    "4432194": "2026-12-21",
     "3975": "2026-12-21",
     "5170947": "2026-12-21",
     "4431893": "2026-12-20",
@@ -1523,7 +1537,7 @@
     "4433247": "2026-12-18",
     "4395725": "2026-12-21",
     "4397183": "2026-12-21",
-    "5175643": "2026-12-19",
+    "5175643": "2026-12-21",
     "3059319": "2026-12-21",
     "4278053": "2026-12-20",
     "2991043": "2026-12-21",
@@ -1554,6 +1568,7 @@
     "4278067": "2026-12-21",
     "4576087": "2026-12-21",
     "4395630": "2026-12-21",
-    "5101761": "2026-12-21"
+    "5101761": "2026-12-21",
+    "4278104": "2026-12-21"
   }
 }
