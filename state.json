@@ -11,7 +11,7 @@
     "3064290:Out",
     "3102531:Out",
     "3133628:Out",
-    "3134908:Out",
+    "3134908:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
     "3907498:Day-To-Day",
@@ -244,7 +244,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
+      "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
       "return_date": "2026-12-26",
       "pre_alerted": true
     },
@@ -1169,8 +1169,8 @@
       "team": "TOR",
       "tid": "28",
       "pos": "C",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
       "return_date": "2026-12-22"
     },
@@ -1286,7 +1286,7 @@
     }
   },
   "mine_cache": {
-    "t": 1797828334.5064385,
+    "t": 1797866747.1066804,
     "ids": [
       "3147657",
       "3934719",
