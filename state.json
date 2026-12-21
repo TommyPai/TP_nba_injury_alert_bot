@@ -83,7 +83,7 @@
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
-    "5099752:Day-To-Day",
+    "5099752:Out",
     "5101845:Out",
     "5105462:Out",
     "5105550:Out",
@@ -1283,6 +1283,18 @@
       "alerted": true,
       "comment": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
       "return_date": "2026-12-21"
+    },
+    "5099752": {
+      "last": "2026-12-03",
+      "name": "Rayan Rupert",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte.",
+      "return_date": "2026-12-23",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
