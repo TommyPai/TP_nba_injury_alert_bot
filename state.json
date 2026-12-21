@@ -87,7 +87,7 @@
     "5105550:Out",
     "5105571:Out",
     "5105806:Out",
-    "5105854:Day-To-Day",
+    "5105854:Out",
     "5106268:Out",
     "5107251:Out",
     "5108024:Out",
@@ -1283,6 +1283,17 @@
       "alerted": false,
       "comment": "Herro (back) is listed as out for Sunday's game against the Warriors.",
       "return_date": "2026-12-21"
+    },
+    "5105854": {
+      "last": "2026-12-18",
+      "name": "Braden Smith",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+      "return_date": "2026-12-20"
     }
   },
   "mine_cache": {
