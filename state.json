@@ -92,7 +92,6 @@
     "5107251:Out",
     "5108024:Out",
     "5148538:Out",
-    "5157066:Out",
     "5164559:Out",
     "5170947:Day-To-Day",
     "5214637:Out",
@@ -843,18 +842,6 @@
       "alerted": false,
       "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
       "return_date": "2026-12-23"
-    },
-    "5157066": {
-      "last": "",
-      "name": "Johnny Furphy",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
-      "return_date": "2026-12-20",
-      "pre_alerted": true
     },
     "4278585": {
       "last": "2026-12-15",
