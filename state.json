@@ -31,7 +31,7 @@
     "4348700:Out",
     "4395630:Out",
     "4395723:Out",
-    "4395725:Day-To-Day",
+    "4395725:Out",
     "4396818:Out",
     "4396993:Out",
     "4397183:Out",
@@ -381,7 +381,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+      "comment": "Boozer (ankle) is listed as questionable for Monday's game against New Orleans.",
       "return_date": "2026-12-21",
       "pre_alerted": true
     },
@@ -1277,10 +1277,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Herro (back) is listed as out for Sunday's game against the Warriors.",
-      "return_date": "2026-12-21"
+      "return_date": "2026-12-23"
     },
     "5105854": {
       "last": "2026-12-18",
