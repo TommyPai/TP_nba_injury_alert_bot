@@ -8,6 +8,7 @@
     "2991350:Day-To-Day",
     "3059318:Out",
     "3059319:Day-To-Day",
+    "3064290:Out",
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
@@ -32,7 +33,6 @@
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
-    "4396907:Out",
     "4396993:Out",
     "4397183:Out",
     "4397189:Out",
@@ -100,6 +100,7 @@
     "5105854:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
+    "5108024:Out",
     "5148538:Out",
     "5175643:Day-To-Day",
     "5214637:Out",
@@ -1336,16 +1337,27 @@
       "comment": "Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio.",
       "return_date": "2026-12-23"
     },
-    "4396907": {
-      "last": "2026-12-21",
-      "name": "Darius Garland",
+    "5108024": {
+      "last": "2026-12-19",
+      "name": "Yanic Konan Niederhauser",
       "team": "LAC",
       "tid": "12",
-      "pos": "G",
+      "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Garland accumulated 18 points (8-21 FG, 1-7 3Pt, 1-1 FT), three rebounds and 13 assists over 37 minutes during Sunday's 132-124 loss to the Pacers.",
-      "return_date": "2026-12-23"
+      "comment": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",
+      "return_date": ""
+    },
+    "3064290": {
+      "last": "2026-12-16",
+      "name": "Aaron Gordon",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Gordon (reconditioning) is out for Sunday's game against the Pacers.",
+      "return_date": ""
     }
   },
   "mine_cache": {
