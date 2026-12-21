@@ -66,7 +66,7 @@
     "4683688:Out",
     "4683692:Out",
     "4683774:Out",
-    "4698719:Day-To-Day",
+    "4698719:Out",
     "4701230:Out",
     "4701232:Out",
     "4712863:Out",
@@ -1098,10 +1098,10 @@
       "team": "DEN",
       "tid": "7",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-      "return_date": "2026-12-21"
+      "return_date": "2026-12-23"
     },
     "4432170": {
       "last": "2026-12-17",
