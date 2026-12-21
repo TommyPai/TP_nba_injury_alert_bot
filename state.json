@@ -75,7 +75,6 @@
     "4873201:Out",
     "4900671:Out",
     "4914336:Out",
-    "4997536:Day-To-Day",
     "4997537:Out",
     "4997538:Out",
     "5041935:Out",
@@ -947,7 +946,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
+      "comment": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
       "return_date": "2026-12-22"
     },
     "4593016": {
