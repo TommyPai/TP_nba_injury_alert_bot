@@ -104,7 +104,6 @@
     "5164559:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
-    "5238230:Day-To-Day",
     "5242496:Day-To-Day",
     "5279129:Out",
     "5279130:Out",
@@ -1093,17 +1092,6 @@
       "alerted": false,
       "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
       "return_date": "2026-12-23"
-    },
-    "5238230": {
-      "last": "2026-12-19",
-      "name": "Tre Johnson",
-      "team": "WSH",
-      "tid": "27",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
-      "return_date": "2026-12-22"
     },
     "3059318": {
       "last": "2026-12-18",
