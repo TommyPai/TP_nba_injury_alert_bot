@@ -23,7 +23,6 @@
     "4066259:Out",
     "4066436:Out",
     "4278078:Out",
-    "4278104:Day-To-Day",
     "4278585:Out",
     "4348700:Out",
     "4395630:Out",
@@ -36,7 +35,6 @@
     "4397189:Out",
     "4397424:Day-To-Day",
     "4397688:Out",
-    "4431675:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
     "4432166:Out",
@@ -863,7 +861,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
-      "return_date": "2026-12-22",
+      "return_date": "2026-12-23",
       "pre_alerted": true
     },
     "5279133": {
