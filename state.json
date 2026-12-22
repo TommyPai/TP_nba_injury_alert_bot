@@ -12,7 +12,6 @@
     "3102531:Out",
     "3133628:Out",
     "3134903:Day-To-Day",
-    "3134907:Out",
     "3134908:Out",
     "3155526:Day-To-Day",
     "3213:Out",
@@ -102,6 +101,7 @@
     "5107251:Out",
     "5112087:Day-To-Day",
     "5148538:Out",
+    "5164559:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
     "5238230:Day-To-Day",
@@ -792,8 +792,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jaquez (ankle) has been ruled out for Monday's game against the Spurs.",
-      "return_date": "2026-12-23"
+      "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
+      "return_date": "2026-12-27"
     },
     "5041953": {
       "last": "2026-12-13",
@@ -1003,8 +1003,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "LeVert (knee) has been ruled out for Monday's game against San Antonio due to left patellar tendinopathy.",
-      "return_date": "2026-12-23"
+      "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota.",
+      "return_date": "2026-12-27"
     },
     "4698719": {
       "last": "2026-12-18",
@@ -1168,7 +1168,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Herro (back) has been ruled out for Monday's game against the Spurs.",
+      "comment": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
       "return_date": "2026-12-23"
     },
     "5105854": {
@@ -1203,17 +1203,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
-      "return_date": "2026-12-23"
-    },
-    "3134907": {
-      "last": "2026-12-21",
-      "name": "Kyle Kuzma",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio.",
       "return_date": "2026-12-23"
     },
     "4432170": {
@@ -1479,7 +1468,7 @@
     "4596528": "2026-12-22",
     "3078576": "2026-12-17",
     "5160992": "2026-12-18",
-    "5164559": "2026-12-21",
+    "5164559": "2026-12-22",
     "4997528": "2026-12-16",
     "4432194": "2026-12-22",
     "3975": "2026-12-22",
