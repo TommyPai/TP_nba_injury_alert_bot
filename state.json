@@ -13,7 +13,7 @@
     "3134907:Out",
     "3134908:Day-To-Day",
     "3155526:Day-To-Day",
-    "3213:Day-To-Day",
+    "3213:Out",
     "3907387:Out",
     "3908845:Day-To-Day",
     "3914044:Day-To-Day",
@@ -40,6 +40,7 @@
     "4397189:Out",
     "4397424:Day-To-Day",
     "4397688:Day-To-Day",
+    "4397886:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
     "4432166:Out",
@@ -112,7 +113,7 @@
     "6442:Out",
     "6450:Out",
     "6580:Out",
-    "6589:Day-To-Day",
+    "6589:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -274,7 +275,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
-      "return_date": "2026-12-22",
+      "return_date": "2026-12-23",
       "pre_alerted": true
     },
     "4432166": {
@@ -975,10 +976,10 @@
       "team": "GS",
       "tid": "9",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
-      "return_date": "2026-12-22"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+      "return_date": "2026-12-23"
     },
     "3914044": {
       "last": "2026-12-17",
@@ -1341,7 +1342,18 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
+      "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+      "return_date": "2026-12-23"
+    },
+    "3213": {
+      "last": "2026-12-21",
+      "name": "Al Horford",
+      "team": "GS",
+      "tid": "9",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
       "return_date": "2026-12-23"
     }
   },
@@ -1560,6 +1572,7 @@
     "4279888": "2026-12-22",
     "5112087": "2026-12-22",
     "5105337": "2026-12-22",
-    "3908845": "2026-12-22"
+    "3908845": "2026-12-22",
+    "4397886": "2026-12-22"
   }
 }
