@@ -30,7 +30,6 @@
     "4278594:Day-To-Day",
     "4279888:Day-To-Day",
     "4348700:Out",
-    "4395630:Day-To-Day",
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
@@ -90,7 +89,6 @@
     "5099752:Day-To-Day",
     "5101761:Day-To-Day",
     "5101845:Out",
-    "5104157:Day-To-Day",
     "5105337:Day-To-Day",
     "5105462:Out",
     "5105550:Out",
@@ -1190,28 +1188,6 @@
       "comment": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
       "return_date": "2026-12-23",
       "pre_alerted": true
-    },
-    "5104157": {
-      "last": "2026-12-21",
-      "name": "Victor Wembanyama",
-      "team": "SA",
-      "tid": "24",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
-      "return_date": "2026-12-23"
-    },
-    "4395630": {
-      "last": "2026-12-21",
-      "name": "Devin Vassell",
-      "team": "SA",
-      "tid": "24",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
-      "return_date": "2026-12-23"
     },
     "4397688": {
       "last": "2026-12-20",
