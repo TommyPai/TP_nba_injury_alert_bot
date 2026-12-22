@@ -18,7 +18,7 @@
     "3213:Out",
     "3907387:Out",
     "3908845:Day-To-Day",
-    "3914044:Day-To-Day",
+    "3914044:Out",
     "3934672:Day-To-Day",
     "3934673:Out",
     "3975:Out",
@@ -739,7 +739,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports.",
-      "return_date": "2026-12-23"
+      "return_date": "2026-12-25"
     },
     "4066259": {
       "last": "2026-12-09",
@@ -992,10 +992,10 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Shamet (calf) is out for Monday's game against the Cavaliers.",
-      "return_date": "2026-12-23"
+      "return_date": "2026-12-25"
     },
     "2991043": {
       "last": "2026-12-17",
@@ -1363,7 +1363,7 @@
     }
   },
   "mine_cache": {
-    "t": 1797952550.2340336,
+    "t": 1797978328.664929,
     "ids": [
       "3147657",
       "3934719",
