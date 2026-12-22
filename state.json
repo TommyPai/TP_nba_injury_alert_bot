@@ -13,7 +13,7 @@
     "3133628:Out",
     "3134903:Day-To-Day",
     "3134907:Out",
-    "3134908:Day-To-Day",
+    "3134908:Out",
     "3155526:Day-To-Day",
     "3213:Out",
     "3907387:Out",
@@ -1089,10 +1089,10 @@
       "team": "TOR",
       "tid": "28",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
-      "return_date": "2026-12-22"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+      "return_date": "2026-12-23"
     },
     "5238230": {
       "last": "2026-12-19",
