@@ -1,5 +1,6 @@
 {
   "seen": [
+    "1966:Out",
     "2490149:Out",
     "2528426:Out",
     "2530530:Day-To-Day",
@@ -56,6 +57,7 @@
     "4433076:Out",
     "4433134:Out",
     "4433192:Day-To-Day",
+    "4433249:Out",
     "4433255:Out",
     "4433621:Out",
     "4566434:Out",
@@ -72,6 +74,7 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
+    "4683747:Day-To-Day",
     "4698719:Day-To-Day",
     "4701230:Out",
     "4701232:Out",
@@ -1335,6 +1338,28 @@
       "alerted": false,
       "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
       "return_date": "2026-12-23"
+    },
+    "4433249": {
+      "last": "2026-12-22",
+      "name": "Moussa Diabate",
+      "team": "CHA",
+      "tid": "30",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Diabate (concussion) is out for Wednesday's game against the Magic.",
+      "return_date": "2026-12-26"
+    },
+    "1966": {
+      "last": "2026-12-22",
+      "name": "LeBron James",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "James amassed 21 points (8-16 FG, 5-10 3Pt), nine assists, five rebounds and one steal over 34 minutes during Monday's 107-96 loss to the Hornets.",
+      "return_date": "2026-12-25"
     }
   },
   "mine_cache": {
@@ -1555,6 +1580,9 @@
     "3908845": "2026-12-22",
     "4397886": "2026-12-22",
     "2990992": "2026-12-22",
-    "4433192": "2026-12-22"
+    "4433192": "2026-12-22",
+    "4433249": "2026-12-22",
+    "4683747": "2026-12-22",
+    "1966": "2026-12-22"
   }
 }
