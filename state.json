@@ -81,6 +81,7 @@
     "4871141:Out",
     "4873201:Out",
     "4900671:Out",
+    "4903027:Day-To-Day",
     "4914336:Out",
     "4997537:Out",
     "4997538:Out",
@@ -904,7 +905,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Post (ankle) has been ruled out for Monday's game against New Orleans.",
+      "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
       "return_date": "2026-12-26"
     },
     "6442": {
@@ -1537,6 +1538,7 @@
     "4433192": "2026-12-22",
     "4433249": "2026-12-22",
     "4683747": "2026-12-22",
-    "1966": "2026-12-22"
+    "1966": "2026-12-22",
+    "4903027": "2026-12-22"
   }
 }
