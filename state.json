@@ -5,7 +5,6 @@
     "2530530:Day-To-Day",
     "2990962:Out",
     "2991043:Out",
-    "2991235:Day-To-Day",
     "2991350:Out",
     "3059318:Out",
     "3102531:Out",
@@ -47,7 +46,7 @@
     "4432171:Out",
     "4432194:Day-To-Day",
     "4432573:Out",
-    "4432639:Day-To-Day",
+    "4432639:Out",
     "4432811:Out",
     "4432823:Day-To-Day",
     "4432848:Out",
@@ -991,17 +990,6 @@
       "comment": "Shamet (calf) is out for Monday's game against the Cavaliers.",
       "return_date": "2026-12-23"
     },
-    "2991235": {
-      "last": "2026-12-17",
-      "name": "Steven Adams",
-      "team": "HOU",
-      "tid": "10",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Adams (back) won't play Sunday in Toronto.",
-      "return_date": "2026-12-23"
-    },
     "2991043": {
       "last": "2026-12-17",
       "name": "Caris LeVert",
@@ -1129,10 +1117,10 @@
       "team": "HOU",
       "tid": "10",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",
-      "return_date": "2026-12-23"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
+      "return_date": "2026-12-27"
     },
     "4432823": {
       "last": "2026-12-19",
