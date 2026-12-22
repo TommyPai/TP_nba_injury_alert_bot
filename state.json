@@ -2,7 +2,7 @@
   "seen": [
     "2490149:Out",
     "2528426:Out",
-    "2530530:Day-To-Day",
+    "2530530:Out",
     "2990962:Out",
     "2991043:Out",
     "2991235:Day-To-Day",
@@ -98,7 +98,6 @@
     "5107251:Out",
     "5144126:Day-To-Day",
     "5148538:Out",
-    "5157066:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
     "5238230:Day-To-Day",
@@ -1307,6 +1306,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Watson (back) has been ruled out for Monday's game against New York, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+      "return_date": "2026-12-23"
+    },
+    "2530530": {
+      "last": "2026-12-21",
+      "name": "T.J. McConnell",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
       "return_date": "2026-12-23"
     }
   },
