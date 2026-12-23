@@ -25,6 +25,7 @@
     "4065733:Out",
     "4066211:Day-To-Day",
     "4066259:Out",
+    "4066383:Day-To-Day",
     "4066436:Out",
     "4278078:Out",
     "4278585:Out",
@@ -107,6 +108,7 @@
     "5164559:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
+    "5239561:Out",
     "5242496:Day-To-Day",
     "5254165:Out",
     "5279130:Out",
@@ -1314,8 +1316,19 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks.",
+      "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
       "return_date": "2026-12-25"
+    },
+    "5239561": {
+      "last": "2026-12-22",
+      "name": "Jase Richardson",
+      "team": "ORL",
+      "tid": "19",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
+      "return_date": "2026-12-26"
     }
   },
   "mine_cache": {
@@ -1537,6 +1550,8 @@
     "4395650": "2026-12-23",
     "3155942": "2026-12-23",
     "4279318": "2026-12-23",
-    "4702745": "2026-12-23"
+    "4702745": "2026-12-23",
+    "5239561": "2026-12-23",
+    "4066383": "2026-12-23"
   }
 }
