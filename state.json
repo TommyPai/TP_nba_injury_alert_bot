@@ -40,11 +40,11 @@
     "4397189:Out",
     "4397424:Day-To-Day",
     "4431684:Out",
+    "4431687:Day-To-Day",
     "4431823:Out",
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
-    "4432194:Day-To-Day",
     "4432573:Out",
     "4432639:Out",
     "4432811:Out",
@@ -76,6 +76,7 @@
     "4698719:Out",
     "4701230:Out",
     "4701232:Out",
+    "4702745:Out",
     "4712863:Out",
     "4871141:Out",
     "4873201:Out",
@@ -230,7 +231,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat.",
+      "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
       "return_date": "2026-12-26",
       "pre_alerted": true
     },
@@ -1195,17 +1196,6 @@
       "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
       "return_date": "2026-12-26"
     },
-    "4432194": {
-      "last": "2026-12-20",
-      "name": "Day'Ron Sharpe",
-      "team": "BKN",
-      "tid": "17",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
-      "return_date": "2026-12-23"
-    },
     "4576087": {
       "last": "2026-12-20",
       "name": "Peyton Watson",
@@ -1304,6 +1294,17 @@
       "alerted": false,
       "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
       "return_date": "2026-12-26"
+    },
+    "4702745": {
+      "last": "2026-12-13",
+      "name": "Amari Williams",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
+      "return_date": "2026-12-25"
     }
   },
   "mine_cache": {
@@ -1485,7 +1486,7 @@
     "3907498": "2026-12-22",
     "3913176": "2026-12-21",
     "4871145": "2026-12-20",
-    "4431687": "2026-12-20",
+    "4431687": "2026-12-23",
     "4397189": "2026-12-23",
     "5060631": "2026-12-23",
     "4432241": "2026-12-20",
@@ -1524,6 +1525,7 @@
     "5254165": "2026-12-23",
     "4395650": "2026-12-23",
     "3155942": "2026-12-23",
-    "4279318": "2026-12-23"
+    "4279318": "2026-12-23",
+    "4702745": "2026-12-23"
   }
 }
