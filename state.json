@@ -5,7 +5,6 @@
     "2528426:Out",
     "2530530:Day-To-Day",
     "2990962:Out",
-    "2990992:Day-To-Day",
     "2991043:Out",
     "2991350:Out",
     "3059318:Out",
@@ -56,7 +55,6 @@
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
-    "4433192:Day-To-Day",
     "4433249:Out",
     "4433255:Out",
     "4433621:Out",
@@ -118,7 +116,7 @@
     "6442:Out",
     "6450:Out",
     "6580:Out",
-    "6583:Day-To-Day",
+    "6583:Out",
     "6589:Out",
     "6606:Out"
   ],
@@ -1330,6 +1328,17 @@
       "alerted": false,
       "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
       "return_date": "2026-12-27"
+    },
+    "6583": {
+      "last": "2026-12-23",
+      "name": "Anthony Davis",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+      "return_date": "2026-12-26"
     }
   },
   "mine_cache": {
