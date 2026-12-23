@@ -49,7 +49,7 @@
     "4432639:Out",
     "4432811:Out",
     "4432823:Day-To-Day",
-    "4432847:Day-To-Day",
+    "4432847:Out",
     "4432848:Out",
     "4432907:Out",
     "4433076:Out",
@@ -1304,6 +1304,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
+      "return_date": "2026-12-25"
+    },
+    "4432847": {
+      "last": "2026-12-22",
+      "name": "Terrence Shannon Jr.",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks.",
       "return_date": "2026-12-25"
     }
   },
