@@ -11,7 +11,7 @@
     "3102531:Out",
     "3133603:Day-To-Day",
     "3133628:Out",
-    "3134908:Day-To-Day",
+    "3134908:Out",
     "3155526:Out",
     "3907387:Out",
     "3914044:Out",
@@ -1080,10 +1080,10 @@
       "team": "TOR",
       "tid": "28",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-      "return_date": "2026-12-23"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site.",
+      "return_date": "2026-12-26"
     },
     "3059318": {
       "last": "2026-12-18",
