@@ -52,7 +52,7 @@
     "4432573:Out",
     "4432639:Out",
     "4432811:Out",
-    "4432823:Day-To-Day",
+    "4432823:Out",
     "4432847:Out",
     "4432848:Out",
     "4432907:Out",
@@ -1120,10 +1120,10 @@
       "team": "OKC",
       "tid": "25",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
-      "return_date": "2026-12-23"
+      "return_date": "2026-12-25"
     },
     "3934672": {
       "last": "2026-12-19",
