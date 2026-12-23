@@ -34,7 +34,6 @@
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
-    "4396907:Day-To-Day",
     "4396993:Out",
     "4397183:Out",
     "4397189:Out",
@@ -43,7 +42,7 @@
     "4431684:Out",
     "4431823:Out",
     "4432166:Out",
-    "4432170:Day-To-Day",
+    "4432170:Out",
     "4432171:Out",
     "4432194:Day-To-Day",
     "4432573:Out",
@@ -74,7 +73,7 @@
     "4683688:Out",
     "4683692:Out",
     "4683747:Day-To-Day",
-    "4698719:Day-To-Day",
+    "4698719:Out",
     "4701230:Out",
     "4701232:Out",
     "4712863:Out",
@@ -108,6 +107,7 @@
     "5214637:Out",
     "5231919:Out",
     "5242496:Day-To-Day",
+    "5254165:Out",
     "5279129:Out",
     "5279130:Out",
     "5279133:Out",
@@ -1015,10 +1015,10 @@
       "team": "DEN",
       "tid": "7",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
-      "return_date": "2026-12-23"
+      "return_date": "2026-12-25"
     },
     "3155526": {
       "last": "2026-12-17",
@@ -1203,21 +1203,10 @@
       "team": "LAC",
       "tid": "12",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
-      "return_date": "2026-12-23"
-    },
-    "4396907": {
-      "last": "2026-12-21",
-      "name": "Darius Garland",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
-      "return_date": "2026-12-23"
+      "return_date": "2026-12-26"
     },
     "4432194": {
       "last": "2026-12-20",
@@ -1317,6 +1306,17 @@
       "alerted": false,
       "comment": "James (back) won't play in Wednesday's game against the Rockets.",
       "return_date": "2026-12-25"
+    },
+    "5254165": {
+      "last": "2026-12-22",
+      "name": "Keaton Wagler",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+      "return_date": "2026-12-26"
     }
   },
   "mine_cache": {
@@ -1532,6 +1532,7 @@
     "4683747": "2026-12-23",
     "1966": "2026-12-23",
     "4903027": "2026-12-23",
-    "4017837": "2026-12-23"
+    "4017837": "2026-12-23",
+    "5254165": "2026-12-23"
   }
 }
