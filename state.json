@@ -28,7 +28,6 @@
     "4066436:Out",
     "4278078:Out",
     "4278585:Out",
-    "4278594:Day-To-Day",
     "4279318:Day-To-Day",
     "4279888:Day-To-Day",
     "4348700:Out",
@@ -109,7 +108,6 @@
     "5231919:Out",
     "5242496:Day-To-Day",
     "5254165:Out",
-    "5279129:Out",
     "5279130:Out",
     "5279133:Out",
     "5289900:Out",
@@ -258,18 +256,6 @@
       "alerted": false,
       "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
       "return_date": "2026-12-26",
-      "pre_alerted": true
-    },
-    "5279129": {
-      "last": "2026-10-26",
-      "name": "Sergio de Larrea",
-      "team": "DAL",
-      "tid": "6",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-      "return_date": "2026-12-22",
       "pre_alerted": true
     },
     "5148538": {
