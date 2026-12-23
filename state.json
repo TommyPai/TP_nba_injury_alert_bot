@@ -36,7 +36,6 @@
     "4396993:Out",
     "4397183:Out",
     "4397189:Out",
-    "4397424:Day-To-Day",
     "4397886:Day-To-Day",
     "4431684:Out",
     "4431687:Out",
@@ -96,6 +95,7 @@
     "5105571:Out",
     "5105806:Out",
     "5105854:Day-To-Day",
+    "5106040:Out",
     "5106268:Out",
     "5107251:Out",
     "5112087:Day-To-Day",
@@ -1118,17 +1118,6 @@
       "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
       "return_date": "2026-12-25"
     },
-    "4397424": {
-      "last": "2026-12-19",
-      "name": "Neemias Queta",
-      "team": "BOS",
-      "tid": "2",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
-      "return_date": "2026-12-23"
-    },
     "4395725": {
       "last": "2026-12-17",
       "name": "Tyler Herro",
@@ -1348,6 +1337,18 @@
       "alerted": false,
       "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
       "return_date": "2026-12-26"
+    },
+    "5106040": {
+      "last": "2026-11-15",
+      "name": "Tobi Lawal",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Lawal (ankle) is off the injury report for Saturday's game against the Bulls.",
+      "return_date": "2026-12-26",
+      "pre_alerted": true
     }
   },
   "mine_cache": {
@@ -1491,7 +1492,7 @@
     "4395702": "2026-12-19",
     "4873090": "2026-12-17",
     "4592492": "2026-12-23",
-    "5106040": "2026-12-18",
+    "5106040": "2026-12-23",
     "4593016": "2026-12-23",
     "5113969": "2026-12-17",
     "4277847": "2026-12-19",
