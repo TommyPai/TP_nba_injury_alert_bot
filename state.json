@@ -16,7 +16,6 @@
     "3155526:Out",
     "3907387:Out",
     "3914044:Out",
-    "3934672:Day-To-Day",
     "3934673:Out",
     "3975:Day-To-Day",
     "4017837:Day-To-Day",
@@ -94,7 +93,6 @@
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
-    "5099752:Day-To-Day",
     "5101845:Out",
     "5105337:Day-To-Day",
     "5105462:Out",
@@ -1124,17 +1122,6 @@
       "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
       "return_date": "2026-12-25"
     },
-    "3934672": {
-      "last": "2026-12-19",
-      "name": "Jalen Brunson",
-      "team": "NY",
-      "tid": "18",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday.",
-      "return_date": "2026-12-23"
-    },
     "4397424": {
       "last": "2026-12-19",
       "name": "Neemias Queta",
@@ -1167,18 +1154,6 @@
       "alerted": true,
       "comment": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
       "return_date": "2026-12-23"
-    },
-    "5099752": {
-      "last": "2026-12-03",
-      "name": "Rayan Rupert",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
-      "return_date": "2026-12-23",
-      "pre_alerted": true
     },
     "4592492": {
       "last": "2026-12-19",
