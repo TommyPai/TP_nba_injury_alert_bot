@@ -14,6 +14,7 @@
     "3134903:Day-To-Day",
     "3134908:Out",
     "3155526:Out",
+    "3155942:Day-To-Day",
     "3213:Out",
     "3907387:Out",
     "3914044:Out",
@@ -29,8 +30,10 @@
     "4278078:Out",
     "4278585:Out",
     "4278594:Day-To-Day",
+    "4279318:Day-To-Day",
     "4279888:Day-To-Day",
     "4348700:Out",
+    "4395650:Day-To-Day",
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
@@ -962,8 +965,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Murray (ankle) has been ruled out for Monday's game against the Magic.",
-      "return_date": "2026-12-23"
+      "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
+      "return_date": "2026-12-27"
     },
     "4397183": {
       "last": "2026-12-15",
@@ -1017,7 +1020,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
+      "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
       "return_date": "2026-12-25"
     },
     "3155526": {
@@ -1205,7 +1208,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
+      "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
       "return_date": "2026-12-26"
     },
     "4432194": {
@@ -1533,6 +1536,9 @@
     "1966": "2026-12-23",
     "4903027": "2026-12-23",
     "4017837": "2026-12-23",
-    "5254165": "2026-12-23"
+    "5254165": "2026-12-23",
+    "4395650": "2026-12-23",
+    "3155942": "2026-12-23",
+    "4279318": "2026-12-23"
   }
 }
