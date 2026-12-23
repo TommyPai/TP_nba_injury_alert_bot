@@ -14,7 +14,6 @@
     "3134903:Day-To-Day",
     "3134908:Out",
     "3155526:Out",
-    "3155942:Day-To-Day",
     "3213:Out",
     "3907387:Out",
     "3914044:Out",
@@ -30,10 +29,8 @@
     "4278078:Out",
     "4278585:Out",
     "4278594:Day-To-Day",
-    "4279318:Day-To-Day",
     "4279888:Day-To-Day",
     "4348700:Out",
-    "4395650:Day-To-Day",
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
@@ -965,7 +962,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
+      "comment": "Murray (ankle) has been ruled out for Monday's game against the Magic.",
       "return_date": "2026-12-27"
     },
     "4397183": {
