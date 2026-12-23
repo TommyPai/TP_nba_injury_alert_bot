@@ -73,7 +73,7 @@
     "4683634:Out",
     "4683688:Out",
     "4683692:Out",
-    "4683747:Day-To-Day",
+    "4683747:Out",
     "4698719:Out",
     "4701230:Out",
     "4701232:Out",
@@ -118,6 +118,7 @@
     "6442:Out",
     "6450:Out",
     "6580:Out",
+    "6583:Day-To-Day",
     "6589:Out",
     "6606:Out"
   ],
@@ -1329,6 +1330,17 @@
       "alerted": false,
       "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
       "return_date": "2026-12-26"
+    },
+    "4683747": {
+      "last": "2026-12-17",
+      "name": "Jaylon Tyson",
+      "team": "CLE",
+      "tid": "5",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
+      "return_date": "2026-12-31"
     }
   },
   "mine_cache": {
@@ -1499,7 +1511,7 @@
     "4278053": "2026-12-20",
     "2991043": "2026-12-23",
     "3914044": "2026-12-23",
-    "6583": "2026-12-20",
+    "6583": "2026-12-23",
     "4698719": "2026-12-23",
     "4900671": "2026-12-23",
     "4432170": "2026-12-23",
