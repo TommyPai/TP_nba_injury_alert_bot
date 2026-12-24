@@ -14,7 +14,6 @@
     "3155526:Out",
     "3907387:Out",
     "3914044:Out",
-    "3934673:Out",
     "3945274:Day-To-Day",
     "4065654:Out",
     "4065733:Out",
@@ -31,6 +30,7 @@
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
+    "4396907:Day-To-Day",
     "4396993:Out",
     "4397183:Out",
     "4397189:Out",
@@ -387,17 +387,6 @@
       "alerted": false,
       "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and ",
       "return_date": "2027-01-12"
-    },
-    "3934673": {
-      "last": "",
-      "name": "Donte DiVincenzo",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-      "return_date": "2027-01-03"
     },
     "4594268": {
       "last": "2026-10-26",
@@ -1321,7 +1310,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798060233.3178086,
+    "t": 1798127431.1362295,
     "ids": [
       "3147657",
       "3934719",
@@ -1514,7 +1503,7 @@
     "4278104": "2026-12-22",
     "4278402": "2026-12-21",
     "4432810": "2026-12-22",
-    "4396907": "2026-12-23",
+    "4396907": "2026-12-24",
     "5144126": "2026-12-22",
     "4278594": "2026-12-24",
     "3213": "2026-12-23",
