@@ -28,7 +28,7 @@
     "4348700:Out",
     "4395628:Out",
     "4395650:Out",
-    "4395651:Out",
+    "4395651:Day-To-Day",
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
@@ -1328,8 +1328,8 @@
       "team": "CHA",
       "tid": "30",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
       "return_date": "2026-12-26"
     }
