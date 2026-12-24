@@ -10,6 +10,7 @@
     "3102531:Out",
     "3133628:Out",
     "3134908:Out",
+    "3135045:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
     "3914044:Out",
@@ -26,6 +27,7 @@
     "4348700:Out",
     "4395628:Out",
     "4395650:Out",
+    "4395651:Out",
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
@@ -1318,6 +1320,17 @@
       "alerted": false,
       "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
       "return_date": "2026-12-27"
+    },
+    "4395651": {
+      "last": "2026-12-22",
+      "name": "Coby White",
+      "team": "CHA",
+      "tid": "30",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+      "return_date": "2026-12-26"
     }
   },
   "mine_cache": {
