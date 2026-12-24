@@ -58,7 +58,6 @@
     "4433621:Out",
     "4566434:Out",
     "4578893:Out",
-    "4592492:Day-To-Day",
     "4592829:Out",
     "4593016:Out",
     "4593803:Out",
@@ -1138,17 +1137,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
-      "return_date": "2026-12-23"
-    },
-    "4592492": {
-      "last": "2026-12-19",
-      "name": "Bones Hyland",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
       "return_date": "2026-12-23"
     },
     "4432170": {
