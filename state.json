@@ -30,7 +30,6 @@
     "4348700:Out",
     "4395628:Out",
     "4395650:Out",
-    "4395651:Day-To-Day",
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
@@ -948,8 +947,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
-      "return_date": "2026-12-27"
+      "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
+      "return_date": "2026-12-31"
     },
     "4397183": {
       "last": "2026-12-15",
