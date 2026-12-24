@@ -5,7 +5,6 @@
     "2528426:Out",
     "2990962:Out",
     "2991043:Out",
-    "2991350:Out",
     "3059318:Out",
     "3102531:Out",
     "3133628:Out",
@@ -911,17 +910,6 @@
       "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
       "return_date": "2026-12-28"
     },
-    "2991350": {
-      "last": "2026-12-17",
-      "name": "Alex Caruso",
-      "team": "OKC",
-      "tid": "25",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-      "return_date": "2026-12-27"
-    },
     "4594327": {
       "last": "2026-12-17",
       "name": "Keegan Murray",
@@ -1073,8 +1061,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
-      "return_date": "2026-12-25"
+      "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
+      "return_date": "2026-12-27"
     },
     "4395725": {
       "last": "2026-12-17",
