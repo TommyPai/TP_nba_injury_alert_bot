@@ -58,6 +58,7 @@
     "4433621:Out",
     "4566434:Out",
     "4578893:Out",
+    "4592492:Day-To-Day",
     "4592829:Out",
     "4593016:Out",
     "4593803:Out",
@@ -100,7 +101,7 @@
     "5112087:Day-To-Day",
     "5148538:Out",
     "5157066:Day-To-Day",
-    "5164559:Day-To-Day",
+    "5164559:Out",
     "5214637:Out",
     "5231919:Out",
     "5239561:Out",
@@ -1348,6 +1349,17 @@
       "alerted": false,
       "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
       "return_date": "2026-12-26"
+    },
+    "5164559": {
+      "last": "2026-12-22",
+      "name": "Nate Ament",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
+      "return_date": "2026-12-27"
     }
   },
   "mine_cache": {
