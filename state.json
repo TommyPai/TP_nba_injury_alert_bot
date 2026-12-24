@@ -1,6 +1,6 @@
 {
   "seen": [
-    "1966:Out",
+    "1966:Day-To-Day",
     "2490149:Out",
     "2528426:Out",
     "2990962:Out",
@@ -45,7 +45,7 @@
     "4432639:Out",
     "4432811:Out",
     "4432823:Out",
-    "4432847:Out",
+    "4432847:Day-To-Day",
     "4432848:Out",
     "4432907:Out",
     "4433076:Out",
@@ -920,7 +920,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-      "return_date": "2026-12-27"
+      "return_date": "2026-12-25"
     },
     "4594327": {
       "last": "2026-12-17",
@@ -1137,8 +1137,8 @@
       "team": "PHI",
       "tid": "20",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "James (back) won't play in Wednesday's game against the Rockets.",
       "return_date": "2026-12-25"
     },
@@ -1170,8 +1170,8 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
       "return_date": "2026-12-25"
     },
