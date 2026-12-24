@@ -15,7 +15,6 @@
     "3907387:Out",
     "3914044:Out",
     "3934673:Out",
-    "3975:Day-To-Day",
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
@@ -34,7 +33,6 @@
     "4396993:Out",
     "4397183:Out",
     "4397189:Out",
-    "4397886:Day-To-Day",
     "4431684:Out",
     "4431687:Out",
     "4431823:Out",
@@ -108,7 +106,6 @@
     "6450:Out",
     "6580:Out",
     "6583:Out",
-    "6589:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -957,17 +954,6 @@
       "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
       "return_date": "2027-01-10"
     },
-    "6589": {
-      "last": "2026-12-17",
-      "name": "Draymond Green",
-      "team": "GS",
-      "tid": "9",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
-      "return_date": "2026-12-23"
-    },
     "3914044": {
       "last": "2026-12-17",
       "name": "Landry Shamet",
@@ -1143,17 +1129,6 @@
       "alerted": false,
       "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
       "return_date": "2026-12-26"
-    },
-    "3975": {
-      "last": "2026-12-21",
-      "name": "Stephen Curry",
-      "team": "GS",
-      "tid": "9",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-      "return_date": "2026-12-23"
     },
     "4433249": {
       "last": "2026-12-22",
