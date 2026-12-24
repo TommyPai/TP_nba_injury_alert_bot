@@ -78,7 +78,6 @@
     "4997538:Out",
     "5041953:Out",
     "5041955:Out",
-    "5060631:Day-To-Day",
     "5061575:Out",
     "5061603:Out",
     "5095151:Out",
@@ -1043,17 +1042,6 @@
       "alerted": false,
       "comment": "Smith (left calf strain) is out for Wednesday's game against the Heat.",
       "return_date": "2026-12-26"
-    },
-    "5060631": {
-      "last": "2026-12-19",
-      "name": "Adou Thiero",
-      "team": "LAL",
-      "tid": "13",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
-      "return_date": "2026-12-23"
     },
     "4348700": {
       "last": "2026-12-20",
