@@ -15,6 +15,7 @@
     "3914044:Out",
     "3934673:Out",
     "3945274:Day-To-Day",
+    "3978:Out",
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
@@ -1321,6 +1322,17 @@
       "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
       "return_date": "2026-12-25",
       "pre_alerted": true
+    },
+    "3978": {
+      "last": "2026-12-24",
+      "name": "DeMar DeRozan",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
@@ -1544,6 +1556,7 @@
     "4395628": "2026-12-24",
     "3133603": "2026-12-24",
     "3135045": "2026-12-24",
-    "5241364": "2026-12-24"
+    "5241364": "2026-12-24",
+    "3978": "2026-12-24"
   }
 }
