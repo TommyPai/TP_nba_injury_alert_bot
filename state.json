@@ -260,8 +260,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
-      "return_date": "2026-12-23",
+      "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+      "return_date": "2026-12-26",
       "pre_alerted": true
     },
     "4432166": {
@@ -1340,7 +1340,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+      "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
       "return_date": "2026-12-26"
     }
   },
