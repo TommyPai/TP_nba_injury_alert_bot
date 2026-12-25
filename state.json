@@ -14,7 +14,7 @@
     "3907387:Out",
     "3914044:Out",
     "3934673:Out",
-    "3945274:Day-To-Day",
+    "3945274:Out",
     "3975:Day-To-Day",
     "3978:Out",
     "4065654:Out",
@@ -1359,7 +1359,18 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers.",
+      "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+      "return_date": "2026-12-27"
+    },
+    "3945274": {
+      "last": "2026-12-24",
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
       "return_date": "2026-12-27"
     }
   },
