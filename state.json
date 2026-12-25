@@ -1,6 +1,5 @@
 {
   "seen": [
-    "1966:Day-To-Day",
     "2490149:Out",
     "2990962:Out",
     "2991043:Out",
@@ -1113,17 +1112,6 @@
       "alerted": true,
       "comment": "Diabate (concussion) is out for Wednesday's game against the Magic.",
       "return_date": "2026-12-26"
-    },
-    "1966": {
-      "last": "2026-12-22",
-      "name": "LeBron James",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "James (back) won't play in Wednesday's game against the Rockets.",
-      "return_date": "2026-12-25"
     },
     "5254165": {
       "last": "2026-12-22",
