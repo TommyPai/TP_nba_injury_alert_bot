@@ -40,7 +40,7 @@
     "4431823:Out",
     "4431893:Day-To-Day",
     "4432166:Out",
-    "4432170:Out",
+    "4432170:Day-To-Day",
     "4432171:Out",
     "4432573:Out",
     "4432639:Out",
@@ -1034,7 +1034,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
+      "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
       "return_date": "2026-12-29"
     },
     "4432639": {
@@ -1087,8 +1087,8 @@
       "team": "LAC",
       "tid": "12",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
       "return_date": "2026-12-26"
     },
