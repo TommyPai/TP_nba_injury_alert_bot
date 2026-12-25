@@ -51,7 +51,7 @@
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
-    "4433247:Day-To-Day",
+    "4433247:Out",
     "4433249:Day-To-Day",
     "4433255:Out",
     "4433621:Out",
@@ -1356,6 +1356,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+      "return_date": "2026-12-27"
+    },
+    "4433247": {
+      "last": "2026-12-24",
+      "name": "Jonathan Kuminga",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
       "return_date": "2026-12-27"
     }
   },
