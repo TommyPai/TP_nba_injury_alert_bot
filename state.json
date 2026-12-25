@@ -11,7 +11,6 @@
     "3155526:Out",
     "3907387:Out",
     "3914044:Out",
-    "3934673:Out",
     "3945274:Out",
     "3975:Day-To-Day",
     "3978:Out",
@@ -24,7 +23,6 @@
     "4278585:Out",
     "4278594:Day-To-Day",
     "4348700:Out",
-    "4395628:Day-To-Day",
     "4395650:Out",
     "4395651:Out",
     "4395723:Out",
@@ -1159,17 +1157,6 @@
       "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
       "return_date": "2026-12-31"
     },
-    "4395628": {
-      "last": "2026-12-22",
-      "name": "Zion Williamson",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-      "return_date": "2026-12-26"
-    },
     "4395650": {
       "last": "2026-12-22",
       "name": "Leaky Black",
@@ -1346,17 +1333,6 @@
       "alerted": false,
       "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
       "return_date": "2026-12-27"
-    },
-    "3934673": {
-      "last": "",
-      "name": "Donte DiVincenzo",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-      "return_date": ""
     }
   },
   "mine_cache": {
