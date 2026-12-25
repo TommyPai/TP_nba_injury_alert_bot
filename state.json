@@ -26,7 +26,7 @@
     "4348700:Out",
     "4395628:Day-To-Day",
     "4395650:Out",
-    "4395651:Day-To-Day",
+    "4395651:Out",
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
@@ -630,7 +630,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
-      "return_date": "2026-12-28",
+      "return_date": "2026-12-26",
       "pre_alerted": true
     },
     "4431684": {
@@ -1101,7 +1101,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Diabate (concussion) is out for Wednesday's game against the Magic.",
+      "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
       "return_date": "2026-12-27"
     },
     "5254165": {
@@ -1254,10 +1254,10 @@
       "team": "CHA",
       "tid": "30",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
-      "return_date": "2026-12-26"
+      "status": "Out",
+      "alerted": false,
+      "comment": "White (groin) has been ruled out for Saturday's game against the Hawks.",
+      "return_date": "2026-12-27"
     },
     "4278594": {
       "last": "2026-12-23",
