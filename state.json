@@ -2,7 +2,6 @@
   "seen": [
     "1966:Day-To-Day",
     "2490149:Out",
-    "2528426:Out",
     "2990962:Out",
     "2991043:Out",
     "3059318:Out",
@@ -611,18 +610,6 @@
       "alerted": false,
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.",
       "return_date": "2027-04-02"
-    },
-    "2528426": {
-      "last": "2026-11-29",
-      "name": "Jordan Clarkson",
-      "team": "NY",
-      "tid": "18",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-      "return_date": "2026-12-25",
-      "pre_alerted": true
     },
     "4432811": {
       "last": "2026-11-29",
@@ -1376,7 +1363,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798153831.9315238,
+    "t": 1798211129.535532,
     "ids": [
       "3147657",
       "3934719",
@@ -1387,9 +1374,9 @@
       "4431767",
       "4432166",
       "4433249",
-      "4593125",
       "4683021",
       "4869780",
+      "4870562",
       "5105565",
       "5142718",
       "6430"
