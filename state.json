@@ -11,6 +11,7 @@
     "3155526:Out",
     "3907387:Out",
     "3914044:Out",
+    "3934673:Out",
     "3945274:Out",
     "3975:Day-To-Day",
     "3978:Out",
@@ -881,7 +882,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
-      "return_date": "2026-12-26"
+      "return_date": "2026-12-29"
     },
     "4396993": {
       "last": "2026-12-17",
@@ -1345,6 +1346,17 @@
       "alerted": false,
       "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
       "return_date": "2026-12-27"
+    },
+    "3934673": {
+      "last": "",
+      "name": "Donte DiVincenzo",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
+      "return_date": ""
     }
   },
   "mine_cache": {
