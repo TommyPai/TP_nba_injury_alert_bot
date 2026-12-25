@@ -20,6 +20,7 @@
     "4065733:Out",
     "4066259:Out",
     "4066436:Out",
+    "4066648:Out",
     "4278078:Out",
     "4278585:Out",
     "4278594:Day-To-Day",
@@ -1367,6 +1368,17 @@
       "alerted": false,
       "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
       "return_date": "2026-12-27"
+    },
+    "4066648": {
+      "last": "2026-12-24",
+      "name": "Rui Hachimura",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hachimura amassed 12 points (5-13 FG, 2-7 3Pt), six rebounds and two steals in 30 minutes during Wednesday's 132-110 win over the Lakers.",
+      "return_date": "2026-12-27"
     }
   },
   "mine_cache": {
@@ -1504,7 +1516,7 @@
     "4433134": "2026-12-25",
     "2991235": "2026-12-22",
     "5242496": "2026-12-25",
-    "4066648": "2026-12-19",
+    "4066648": "2026-12-25",
     "3936099": "2026-12-19",
     "2991139": "2026-12-19",
     "4431690": "2026-12-20",
