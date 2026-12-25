@@ -11,7 +11,6 @@
     "3155526:Out",
     "3907387:Out",
     "3914044:Out",
-    "3934673:Out",
     "3945274:Out",
     "3975:Day-To-Day",
     "3978:Out",
@@ -1280,18 +1279,6 @@
       "alerted": false,
       "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
       "return_date": "2026-12-27"
-    },
-    "3934673": {
-      "last": "",
-      "name": "Donte DiVincenzo",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-      "return_date": "2026-12-25",
-      "pre_alerted": true
     },
     "3978": {
       "last": "2026-12-24",
