@@ -58,6 +58,7 @@
     "4433621:Out",
     "4566434:Out",
     "4578893:Out",
+    "4592427:Out",
     "4592492:Out",
     "4592829:Out",
     "4593016:Out",
@@ -971,7 +972,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
+      "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
       "return_date": "2026-12-27"
     },
     "3155526": {
@@ -1349,6 +1350,17 @@
       "alerted": false,
       "comment": "Green (abdomen) is probable for Friday's game against the Nuggets.",
       "return_date": "2026-12-25"
+    },
+    "4592427": {
+      "last": "2026-12-24",
+      "name": "Spencer Jones",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers.",
+      "return_date": "2026-12-27"
     }
   },
   "mine_cache": {
@@ -1385,7 +1397,7 @@
     "4683688": "2026-12-25",
     "5279129": "2026-12-23",
     "5148538": "2026-12-25",
-    "4592427": "2026-12-19",
+    "4592427": "2026-12-25",
     "4278562": "2026-12-21",
     "4433621": "2026-12-25",
     "4432166": "2026-12-25",
