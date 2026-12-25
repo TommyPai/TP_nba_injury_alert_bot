@@ -23,7 +23,6 @@
     "4278078:Out",
     "4278585:Out",
     "4278594:Day-To-Day",
-    "4279888:Day-To-Day",
     "4348700:Out",
     "4395628:Day-To-Day",
     "4395650:Out",
@@ -1090,17 +1089,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-      "return_date": "2026-12-26"
-    },
-    "4279888": {
-      "last": "2026-12-19",
-      "name": "Ja Morant",
-      "team": "POR",
-      "tid": "22",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
       "return_date": "2026-12-26"
     },
     "4433249": {
