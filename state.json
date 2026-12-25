@@ -15,6 +15,7 @@
     "3914044:Out",
     "3934673:Out",
     "3945274:Day-To-Day",
+    "3975:Day-To-Day",
     "3978:Out",
     "4065654:Out",
     "4065733:Out",
@@ -110,6 +111,7 @@
     "6450:Out",
     "6580:Out",
     "6583:Out",
+    "6589:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1336,6 +1338,17 @@
       "alerted": false,
       "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
       "return_date": "2027-01-02"
+    },
+    "6589": {
+      "last": "2026-12-24",
+      "name": "Draymond Green",
+      "team": "GS",
+      "tid": "9",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Green (abdomen) is available for Wednesday's game against the Clippers.",
+      "return_date": "2026-12-25"
     }
   },
   "mine_cache": {
@@ -1433,7 +1446,7 @@
     "5279133": "2026-12-25",
     "5104157": "2026-12-22",
     "3913174": "2026-12-20",
-    "6589": "2026-12-24",
+    "6589": "2026-12-25",
     "4066436": "2026-12-25",
     "3134907": "2026-12-22",
     "4431823": "2026-12-25",
@@ -1461,7 +1474,7 @@
     "5160992": "2026-12-18",
     "5164559": "2026-12-25",
     "4432194": "2026-12-23",
-    "3975": "2026-12-24",
+    "3975": "2026-12-25",
     "5170947": "2026-12-21",
     "4431893": "2026-12-25",
     "4395702": "2026-12-19",
