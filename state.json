@@ -23,7 +23,7 @@
     "4278585:Out",
     "4278594:Day-To-Day",
     "4348700:Out",
-    "4395650:Day-To-Day",
+    "4395650:Out",
     "4395651:Out",
     "4395723:Out",
     "4395725:Out",
@@ -1118,10 +1118,10 @@
       "team": "SAC",
       "tid": "23",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-      "return_date": "2026-12-27"
+      "return_date": "2026-12-29"
     },
     "6583": {
       "last": "2026-12-23",
