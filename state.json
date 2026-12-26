@@ -9,7 +9,7 @@
     "3133628:Out",
     "3134907:Out",
     "3134908:Out",
-    "3135045:Out",
+    "3135045:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
     "3914044:Out",
@@ -25,7 +25,7 @@
     "4278594:Day-To-Day",
     "4348700:Out",
     "4395650:Out",
-    "4395651:Out",
+    "4395651:Day-To-Day",
     "4395723:Out",
     "4396818:Out",
     "4396907:Out",
@@ -35,7 +35,7 @@
     "4431684:Out",
     "4431687:Out",
     "4431823:Out",
-    "4431893:Day-To-Day",
+    "4431893:Out",
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
@@ -111,9 +111,7 @@
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
-  "fix_offers": {
-    "4433249": "2026-12-25T22:30:46.920927+00:00"
-  },
+  "fix_offers": {},
   "ellis_drop_done": true,
   "stream_chain": {
     "2026-11-09": "Jaylen Wells",
@@ -1165,8 +1163,8 @@
       "team": "TOR",
       "tid": "28",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic.",
       "return_date": "2026-12-28"
     },
@@ -1176,8 +1174,8 @@
       "team": "CHA",
       "tid": "30",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
       "return_date": "2026-12-29"
     },
@@ -1297,8 +1295,8 @@
       "team": "CHA",
       "tid": "30",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
       "return_date": "2026-12-27"
     },
