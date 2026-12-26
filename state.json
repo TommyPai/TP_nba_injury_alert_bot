@@ -65,7 +65,6 @@
     "4594327:Out",
     "4596528:Day-To-Day",
     "4606840:Out",
-    "4683634:Out",
     "4683688:Out",
     "4683692:Out",
     "4683747:Out",
@@ -79,7 +78,6 @@
     "4900671:Out",
     "4914336:Out",
     "4997537:Out",
-    "4997538:Out",
     "5041953:Out",
     "5041955:Out",
     "5061575:Out",
@@ -621,18 +619,6 @@
       "return_date": "2026-12-30",
       "pre_alerted": true
     },
-    "4683634": {
-      "last": "2026-12-01",
-      "name": "Bennedict Mathurin",
-      "team": "NO",
-      "tid": "3",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
-      "return_date": "",
-      "pre_alerted": true
-    },
     "4431684": {
       "last": "2026-12-02",
       "name": "Trayce Jackson-Davis",
@@ -655,18 +641,6 @@
       "alerted": false,
       "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
       "return_date": "2027-03-02"
-    },
-    "4997538": {
-      "last": "2026-12-01",
-      "name": "Karlo Matkovic",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
-      "return_date": "",
-      "pre_alerted": true
     },
     "4065733": {
       "last": "2026-12-06",
