@@ -30,7 +30,7 @@
     "4395723:Out",
     "4395725:Out",
     "4396818:Out",
-    "4396907:Day-To-Day",
+    "4396907:Out",
     "4396993:Out",
     "4397183:Out",
     "4397189:Out",
@@ -39,7 +39,7 @@
     "4431823:Out",
     "4431893:Day-To-Day",
     "4432166:Out",
-    "4432170:Day-To-Day",
+    "4432170:Out",
     "4432171:Out",
     "4432573:Out",
     "4432639:Out",
@@ -102,7 +102,6 @@
     "5231919:Out",
     "5239561:Day-To-Day",
     "5242496:Day-To-Day",
-    "5254165:Day-To-Day",
     "5279130:Out",
     "5279133:Out",
     "5289900:Out",
@@ -1093,10 +1092,10 @@
       "team": "LAC",
       "tid": "12",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-      "return_date": "2026-12-26"
+      "return_date": "2026-12-27"
     },
     "4433249": {
       "last": "2026-12-22",
@@ -1108,17 +1107,6 @@
       "alerted": false,
       "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
       "return_date": "2026-12-27"
-    },
-    "5254165": {
-      "last": "2026-12-22",
-      "name": "Keaton Wagler",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-      "return_date": "2026-12-26"
     },
     "4702745": {
       "last": "2026-12-13",
@@ -1339,6 +1327,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
+      "return_date": "2026-12-27"
+    },
+    "4396907": {
+      "last": "2026-12-24",
+      "name": "Darius Garland",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
       "return_date": "2026-12-27"
     }
   },
