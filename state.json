@@ -72,7 +72,7 @@
     "4698719:Out",
     "4701230:Out",
     "4701232:Out",
-    "4702745:Out",
+    "4702745:Day-To-Day",
     "4712863:Out",
     "4871141:Out",
     "4873201:Out",
@@ -95,7 +95,7 @@
     "5106268:Out",
     "5107251:Out",
     "5148538:Out",
-    "5164559:Out",
+    "5164559:Day-To-Day",
     "5174563:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
@@ -1101,8 +1101,8 @@
       "team": "BOS",
       "tid": "2",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
       "return_date": "2026-12-28"
     },
@@ -1212,8 +1212,8 @@
       "team": "MIL",
       "tid": "15",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
       "return_date": "2026-12-27"
     },
@@ -1329,7 +1329,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798237841.869565,
+    "t": 1798302927.070991,
     "ids": [
       "3147657",
       "3934719",
@@ -1342,9 +1342,9 @@
       "4433249",
       "4683021",
       "4869780",
-      "4870562",
       "5105565",
       "5142718",
+      "5211175",
       "6430"
     ]
   },
