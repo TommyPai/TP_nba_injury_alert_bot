@@ -8,7 +8,6 @@
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
-    "3134908:Out",
     "3135045:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
@@ -976,17 +975,6 @@
       "alerted": false,
       "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
       "return_date": "2027-10-01"
-    },
-    "3134908": {
-      "last": "2026-12-19",
-      "name": "Jakob Poeltl",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Poeltl (oblique) is questionable for Saturday's game against Orlando.",
-      "return_date": "2026-12-26"
     },
     "3059318": {
       "last": "2026-12-18",
