@@ -19,6 +19,7 @@
     "4066259:Out",
     "4066436:Out",
     "4066648:Day-To-Day",
+    "4278073:Out",
     "4278078:Out",
     "4278585:Out",
     "4348700:Out",
@@ -80,7 +81,6 @@
     "5041955:Out",
     "5061575:Out",
     "5061603:Out",
-    "5095151:Out",
     "5101845:Out",
     "5104157:Day-To-Day",
     "5105337:Day-To-Day",
@@ -207,18 +207,6 @@
       "alerted": false,
       "comment": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
       "return_date": "2026-12-29",
-      "pre_alerted": true
-    },
-    "5095151": {
-      "last": "2026-11-12",
-      "name": "Caleb Wilson",
-      "team": "CHI",
-      "tid": "4",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
-      "return_date": "",
       "pre_alerted": true
     },
     "5106268": {
@@ -1007,7 +995,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
-      "return_date": "2026-12-27"
+      "return_date": "2026-12-29"
     },
     "4432170": {
       "last": "2026-12-21",
@@ -1295,6 +1283,17 @@
       "alerted": false,
       "comment": "Dieng (finger) won't play in Sunday's game against the Magic.",
       "return_date": "2026-12-29"
+    },
+    "4278073": {
+      "last": "2026-12-26",
+      "name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "tid": "25",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Gilgeous-Alexander ended with 38 points (15-23 FG, 2-5 3Pt, 6-6 FT), four rebounds, seven assists, three steals and three blocks across 38 minutes in Friday's 114-107 victory over Minnesota.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
@@ -1513,6 +1512,7 @@
     "4432247": "2026-12-26",
     "4278129": "2026-12-26",
     "4997526": "2026-12-26",
-    "5105623": "2026-12-26"
+    "5105623": "2026-12-26",
+    "4278073": "2026-12-26"
   }
 }
