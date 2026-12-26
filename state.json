@@ -26,6 +26,7 @@
     "4395650:Out",
     "4395651:Out",
     "4395723:Out",
+    "4395725:Out",
     "4396818:Out",
     "4396907:Out",
     "4396993:Out",
@@ -75,7 +76,6 @@
     "4873201:Out",
     "4900671:Out",
     "4914336:Out",
-    "4997526:Out",
     "4997537:Out",
     "5041953:Out",
     "5041955:Out",
@@ -92,6 +92,7 @@
     "5106268:Out",
     "5107251:Out",
     "5148538:Out",
+    "5164559:Day-To-Day",
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
@@ -1310,16 +1311,16 @@
       "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
       "return_date": "2026-12-27"
     },
-    "4997526": {
-      "last": "2026-12-24",
-      "name": "Ousmane Dieng",
+    "4395725": {
+      "last": "2026-12-17",
+      "name": "Tyler Herro",
       "team": "MIL",
       "tid": "15",
-      "pos": "F",
+      "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Dieng notched 12 points (5-10 FG, 0-3 3Pt, 2-2 FT), four rebounds, six assists and one steal across 27 minutes during Monday's 118-103 loss to San Antonio.",
-      "return_date": "2026-12-29"
+      "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
+      "return_date": ""
     }
   },
   "mine_cache": {
