@@ -91,7 +91,6 @@
     "5105550:Out",
     "5105571:Out",
     "5105806:Out",
-    "5105854:Day-To-Day",
     "5106040:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
@@ -1073,17 +1072,6 @@
       "alerted": false,
       "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
       "return_date": "2026-12-27"
-    },
-    "5105854": {
-      "last": "2026-12-18",
-      "name": "Braden Smith",
-      "team": "IND",
-      "tid": "11",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-      "return_date": "2026-12-26"
     },
     "4432170": {
       "last": "2026-12-21",
