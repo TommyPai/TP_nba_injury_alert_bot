@@ -21,6 +21,7 @@
     "4066436:Out",
     "4066648:Day-To-Day",
     "4278078:Out",
+    "4278129:Out",
     "4278585:Out",
     "4278594:Day-To-Day",
     "4348700:Out",
@@ -96,7 +97,7 @@
     "5107251:Out",
     "5148538:Out",
     "5164559:Day-To-Day",
-    "5174563:Day-To-Day",
+    "5174563:Out",
     "5214637:Out",
     "5231919:Out",
     "5239561:Out",
@@ -108,7 +109,7 @@
     "6442:Out",
     "6450:Out",
     "6580:Out",
-    "6583:Day-To-Day",
+    "6583:Out",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1156,9 +1157,9 @@
       "team": "WSH",
       "tid": "27",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
       "return_date": "2026-12-26"
     },
     "4431687": {
@@ -1326,6 +1327,28 @@
       "alerted": true,
       "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
       "return_date": "2026-12-27"
+    },
+    "5174563": {
+      "last": "2026-12-24",
+      "name": "Kyshawn George",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "George (groin) is questionable for Saturday's game against Portland.",
+      "return_date": "2026-12-27"
+    },
+    "4278129": {
+      "last": "2026-12-24",
+      "name": "Deandre Ayton",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Ayton had eight points (4-5 FG), 11 rebounds and two blocks over 19 minutes during Friday's 108-105 win over the Knicks.",
+      "return_date": "2026-12-26"
     }
   },
   "mine_cache": {
@@ -1541,6 +1564,7 @@
     "5174563": "2026-12-26",
     "4066336": "2026-12-26",
     "3102530": "2026-12-26",
-    "4432247": "2026-12-26"
+    "4432247": "2026-12-26",
+    "4278129": "2026-12-26"
   }
 }
