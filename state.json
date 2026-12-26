@@ -21,7 +21,6 @@
     "4066436:Out",
     "4066648:Day-To-Day",
     "4278078:Out",
-    "4278129:Out",
     "4278585:Out",
     "4278594:Day-To-Day",
     "4348700:Out",
@@ -224,7 +223,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
+      "comment": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
       "return_date": "2026-12-26",
       "pre_alerted": true
     },
@@ -1338,17 +1337,6 @@
       "alerted": false,
       "comment": "George (groin) has been ruled out for Saturday's game against Portland.",
       "return_date": "2026-12-27"
-    },
-    "4278129": {
-      "last": "2026-12-24",
-      "name": "Deandre Ayton",
-      "team": "WSH",
-      "tid": "27",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Ayton is questionable to face the Trail Blazers on Saturday due to an illness.",
-      "return_date": "2026-12-26"
     }
   },
   "mine_cache": {
