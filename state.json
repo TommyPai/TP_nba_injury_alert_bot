@@ -99,7 +99,7 @@
     "5174563:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
-    "5239561:Day-To-Day",
+    "5239561:Out",
     "5242496:Day-To-Day",
     "5279130:Out",
     "5279133:Out",
@@ -1123,10 +1123,10 @@
       "team": "ORL",
       "tid": "19",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
-      "return_date": "2026-12-26"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
+      "return_date": "2026-12-27"
     },
     "4683747": {
       "last": "2026-12-17",
