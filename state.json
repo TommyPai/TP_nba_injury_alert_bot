@@ -4,7 +4,7 @@
     "2990962:Out",
     "2991043:Out",
     "3059318:Out",
-    "3102530:Day-To-Day",
+    "3102530:Out",
     "3102531:Out",
     "3133628:Out",
     "3134908:Out",
@@ -17,7 +17,6 @@
     "4065654:Out",
     "4065733:Out",
     "4066259:Out",
-    "4066336:Day-To-Day",
     "4066436:Out",
     "4066648:Day-To-Day",
     "4278078:Out",
@@ -1321,6 +1320,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
+      "return_date": "2026-12-27"
+    },
+    "3102530": {
+      "last": "2026-12-24",
+      "name": "Jusuf Nurkic",
+      "team": "UTAH",
+      "tid": "26",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
       "return_date": "2026-12-27"
     }
   },
