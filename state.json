@@ -672,7 +672,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
+      "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
       "return_date": "2026-12-30",
       "pre_alerted": true
     },
@@ -788,8 +788,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-      "return_date": "2026-12-27"
+      "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
+      "return_date": "2026-12-30"
     },
     "4278078": {
       "last": "2026-12-15",
@@ -911,7 +911,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Shamet (calf) won't play Friday against the Spurs.",
+      "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
       "return_date": "2026-12-27"
     },
     "2991043": {
