@@ -35,7 +35,7 @@
     "4431684:Out",
     "4431687:Out",
     "4431823:Out",
-    "4431893:Day-To-Day",
+    "4431893:Out",
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
@@ -1165,10 +1165,10 @@
       "team": "TOR",
       "tid": "28",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
-      "return_date": "2026-12-26"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic.",
+      "return_date": "2026-12-28"
     },
     "4395651": {
       "last": "2026-12-22",
