@@ -7,6 +7,7 @@
     "3102530:Out",
     "3102531:Out",
     "3133628:Out",
+    "3134907:Out",
     "3134908:Out",
     "3135045:Out",
     "3155526:Out",
@@ -26,7 +27,6 @@
     "4395650:Out",
     "4395651:Out",
     "4395723:Out",
-    "4395725:Out",
     "4396818:Out",
     "4396907:Out",
     "4396993:Out",
@@ -76,6 +76,7 @@
     "4873201:Out",
     "4900671:Out",
     "4914336:Out",
+    "4997526:Out",
     "4997537:Out",
     "5041953:Out",
     "5041955:Out",
@@ -87,12 +88,12 @@
     "5105462:Out",
     "5105550:Out",
     "5105571:Out",
+    "5105623:Day-To-Day",
     "5105806:Out",
     "5106040:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
     "5148538:Out",
-    "5164559:Day-To-Day",
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
@@ -731,7 +732,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
+      "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic.",
       "return_date": "2026-12-29",
       "pre_alerted": true
     },
@@ -922,7 +923,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota.",
+      "comment": "LeVert (knee) is probable for Sunday's game against Orlando.",
       "return_date": "2026-12-27"
     },
     "4698719": {
@@ -1311,16 +1312,27 @@
       "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
       "return_date": "2026-12-27"
     },
-    "4395725": {
-      "last": "2026-12-17",
-      "name": "Tyler Herro",
+    "3134907": {
+      "last": "2026-12-24",
+      "name": "Kyle Kuzma",
       "team": "MIL",
       "tid": "15",
-      "pos": "G",
+      "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
-      "return_date": ""
+      "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
+      "return_date": "2026-12-29"
+    },
+    "4997526": {
+      "last": "2026-12-24",
+      "name": "Ousmane Dieng",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Dieng (finger) won't play in Sunday's game against the Magic.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
@@ -1418,7 +1430,7 @@
     "3913174": "2026-12-20",
     "6589": "2026-12-26",
     "4066436": "2026-12-26",
-    "3134907": "2026-12-22",
+    "3134907": "2026-12-26",
     "4431823": "2026-12-26",
     "4066259": "2026-12-26",
     "6442": "2026-12-26",
@@ -1538,6 +1550,7 @@
     "3102530": "2026-12-26",
     "4432247": "2026-12-26",
     "4278129": "2026-12-26",
-    "4997526": "2026-12-26"
+    "4997526": "2026-12-26",
+    "5105623": "2026-12-26"
   }
 }
