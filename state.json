@@ -40,6 +40,7 @@
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
+    "4432247:Out",
     "4432573:Out",
     "4432639:Out",
     "4432811:Out",
@@ -1326,6 +1327,17 @@
       "alerted": false,
       "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
       "return_date": "2026-12-27"
+    },
+    "4432247": {
+      "last": "2026-12-24",
+      "name": "Jaylen Clark",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+      "return_date": "2026-12-27"
     }
   },
   "mine_cache": {
@@ -1540,6 +1552,7 @@
     "5105637": "2026-12-25",
     "5174563": "2026-12-26",
     "4066336": "2026-12-26",
-    "3102530": "2026-12-26"
+    "3102530": "2026-12-26",
+    "4432247": "2026-12-26"
   }
 }
