@@ -39,7 +39,6 @@
     "4396909:Out",
     "4396971:Out",
     "4396993:Out",
-    "4397140:Day-To-Day",
     "4397183:Out",
     "4397189:Out",
     "4397882:Day-To-Day",
@@ -82,7 +81,6 @@
     "4698719:Out",
     "4701230:Out",
     "4701232:Out",
-    "4702745:Day-To-Day",
     "4712863:Out",
     "4845367:Day-To-Day",
     "4871141:Out",
@@ -994,17 +992,6 @@
       "comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
       "return_date": "2026-12-29"
     },
-    "4702745": {
-      "last": "2026-12-13",
-      "name": "Amari Williams",
-      "team": "BOS",
-      "tid": "2",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
-      "return_date": "2026-12-28"
-    },
     "4432847": {
       "last": "2026-12-22",
       "name": "Terrence Shannon Jr.",
@@ -1280,17 +1267,6 @@
       "alerted": false,
       "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
       "return_date": "2026-12-30"
-    },
-    "4397140": {
-      "last": "2026-12-24",
-      "name": "Kevin Porter Jr.",
-      "team": "ORL",
-      "tid": "19",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
-      "return_date": "2026-12-27"
     },
     "4396971": {
       "last": "2026-12-26",
