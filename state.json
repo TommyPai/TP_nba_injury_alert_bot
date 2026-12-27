@@ -23,7 +23,6 @@
     "4222252:Out",
     "4278073:Out",
     "4278078:Out",
-    "4278585:Out",
     "4348700:Out",
     "4395650:Out",
     "4395651:Day-To-Day",
@@ -744,17 +743,6 @@
       "alerted": false,
       "comment": "Peterson (adductor) will be re-evaluated in one week.",
       "return_date": "2027-01-04"
-    },
-    "4278585": {
-      "last": "2026-12-15",
-      "name": "Collin Gillespie",
-      "team": "PHX",
-      "tid": "21",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks.",
-      "return_date": ""
     },
     "5289900": {
       "last": "2026-12-15",
