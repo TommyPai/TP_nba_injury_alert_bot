@@ -104,7 +104,7 @@
     "5106268:Out",
     "5107251:Out",
     "5113969:Day-To-Day",
-    "5157066:Day-To-Day",
+    "5157066:Out",
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
@@ -1375,6 +1375,17 @@
       "alerted": false,
       "comment": "Smith (knee) has been ruled out for Sunday's game against Portland.",
       "return_date": "2026-12-30"
+    },
+    "5157066": {
+      "last": "2026-12-26",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
