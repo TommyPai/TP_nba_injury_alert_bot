@@ -41,7 +41,7 @@
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
-    "4432247:Day-To-Day",
+    "4432247:Out",
     "4432573:Out",
     "4432639:Day-To-Day",
     "4432811:Out",
@@ -966,7 +966,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+      "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
       "return_date": "2026-12-29"
     },
     "4432639": {
@@ -1207,10 +1207,10 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
-      "return_date": "2026-12-27"
+      "return_date": "2026-12-28"
     },
     "5174563": {
       "last": "2026-12-24",
