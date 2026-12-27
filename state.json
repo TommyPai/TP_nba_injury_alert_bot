@@ -5,7 +5,7 @@
     "2991043:Out",
     "2991350:Out",
     "3059318:Out",
-    "3102530:Out",
+    "3102530:Day-To-Day",
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
@@ -1156,7 +1156,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+      "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
       "return_date": "2026-12-28"
     },
     "3945274": {
@@ -1242,8 +1242,8 @@
       "team": "UTAH",
       "tid": "26",
       "pos": "C",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
       "return_date": "2026-12-27"
     },
@@ -1337,7 +1337,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798350330.334683,
+    "t": 1798384831.9809992,
     "ids": [
       "3147657",
       "3934719",
@@ -1352,7 +1352,7 @@
       "4869780",
       "5105565",
       "5142718",
-      "5211175",
+      "5144126",
       "6430"
     ]
   },
