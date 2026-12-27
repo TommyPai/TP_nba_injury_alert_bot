@@ -1,5 +1,6 @@
 {
   "seen": [
+    "1966:Out",
     "2490149:Out",
     "2530530:Day-To-Day",
     "2990962:Out",
@@ -1373,7 +1374,18 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+      "comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
+      "return_date": "2026-12-29"
+    },
+    "1966": {
+      "last": "2026-12-25",
+      "name": "LeBron James",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "James (back) is available for Friday's game against the Lakers, Austin Krell of Vertical 76 reports.",
       "return_date": "2026-12-29"
     }
   },
@@ -1561,7 +1573,7 @@
     "4433192": "2026-12-23",
     "4433249": "2026-12-27",
     "4683747": "2026-12-27",
-    "1966": "2026-12-25",
+    "1966": "2026-12-27",
     "4903027": "2026-12-24",
     "4017837": "2026-12-24",
     "5254165": "2026-12-26",
