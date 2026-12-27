@@ -47,7 +47,6 @@
     "4432171:Out",
     "4432247:Out",
     "4432573:Out",
-    "4432639:Day-To-Day",
     "4432811:Out",
     "4432823:Out",
     "4432847:Out",
@@ -962,17 +961,6 @@
       "alerted": false,
       "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
       "return_date": "2026-12-29"
-    },
-    "4432639": {
-      "last": "2026-12-19",
-      "name": "Jabari Smith Jr.",
-      "team": "HOU",
-      "tid": "10",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
-      "return_date": "2026-12-27"
     },
     "4432823": {
       "last": "2026-12-19",
