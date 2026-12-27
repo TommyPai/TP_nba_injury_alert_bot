@@ -9,6 +9,7 @@
     "3133628:Out",
     "3134907:Out",
     "3134916:Day-To-Day",
+    "3149673:Out",
     "3155526:Out",
     "3907387:Out",
     "3908845:Out",
@@ -100,6 +101,7 @@
     "5107251:Out",
     "5113969:Day-To-Day",
     "5144126:Day-To-Day",
+    "5157066:Day-To-Day",
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
@@ -1337,6 +1339,17 @@
       "alerted": false,
       "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs.",
       "return_date": "2026-12-29"
+    },
+    "3149673": {
+      "last": "2026-12-26",
+      "name": "Pascal Siakam",
+      "team": "IND",
+      "tid": "11",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Siakam finished with 20 points (6-16 FG, 2-7 3Pt, 6-6 FT), five rebounds, eight assists and one block across 34 minutes in Saturday's 118-114 win over Utah.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
@@ -1380,7 +1393,7 @@
     "4432171": "2026-12-27",
     "6430": "2026-12-27",
     "4396993": "2026-12-27",
-    "5157066": "2026-12-24",
+    "5157066": "2026-12-27",
     "4433076": "2026-12-27",
     "5108024": "2026-12-21",
     "6580": "2026-12-27",
@@ -1554,6 +1567,7 @@
     "4396971": "2026-12-27",
     "3134916": "2026-12-27",
     "4397882": "2026-12-27",
-    "4280151": "2026-12-27"
+    "4280151": "2026-12-27",
+    "3149673": "2026-12-27"
   }
 }
