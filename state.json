@@ -90,7 +90,7 @@
     "5105571:Out",
     "5105623:Day-To-Day",
     "5105806:Out",
-    "5106040:Day-To-Day",
+    "5106040:Out",
     "5106268:Out",
     "5107251:Out",
     "5174563:Day-To-Day",
@@ -942,7 +942,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
-      "return_date": "2026-12-29"
+      "return_date": "2027-01-04"
     },
     "4348700": {
       "last": "2026-12-20",
@@ -1093,10 +1093,10 @@
       "team": "DAL",
       "tid": "6",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
-      "return_date": "2026-12-26",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Lawal (ankle) is out for Saturday's game against the Suns.",
+      "return_date": "2026-12-29",
       "pre_alerted": true
     },
     "4431893": {
