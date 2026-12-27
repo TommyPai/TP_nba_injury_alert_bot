@@ -8,6 +8,7 @@
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
+    "3134916:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
     "3908845:Day-To-Day",
@@ -18,6 +19,7 @@
     "3978:Out",
     "4065654:Out",
     "4065733:Out",
+    "4066211:Out",
     "4066259:Out",
     "4066436:Out",
     "4066648:Day-To-Day",
@@ -86,7 +88,7 @@
     "5061575:Out",
     "5061603:Out",
     "5101845:Out",
-    "5104157:Day-To-Day",
+    "5104157:Out",
     "5105337:Day-To-Day",
     "5105462:Out",
     "5105550:Out",
@@ -914,7 +916,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
-      "return_date": "2026-12-27"
+      "return_date": "2026-12-30"
     },
     "4900671": {
       "last": "2026-12-19",
@@ -1319,9 +1321,20 @@
       "team": "SA",
       "tid": "24",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+      "return_date": "2026-12-29"
+    },
+    "4066211": {
+      "last": "2026-12-26",
+      "name": "Robert Williams III",
+      "team": "POR",
+      "tid": "22",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
       "return_date": "2026-12-29"
     }
   },
@@ -1499,7 +1512,7 @@
     "5144126": "2026-12-27",
     "4278594": "2026-12-26",
     "3213": "2026-12-23",
-    "4066211": "2026-12-23",
+    "4066211": "2026-12-27",
     "4279888": "2026-12-25",
     "5112087": "2026-12-24",
     "5105337": "2026-12-27",
@@ -1537,6 +1550,7 @@
     "4397140": "2026-12-27",
     "5113969": "2026-12-27",
     "4888725": "2026-12-27",
-    "4396971": "2026-12-27"
+    "4396971": "2026-12-27",
+    "3134916": "2026-12-27"
   }
 }
