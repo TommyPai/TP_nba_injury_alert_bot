@@ -1,5 +1,6 @@
 {
   "seen": [
+    "1966:Out",
     "2490149:Out",
     "2530530:Day-To-Day",
     "2990962:Out",
@@ -44,6 +45,7 @@
     "4397882:Day-To-Day",
     "4431684:Out",
     "4431687:Day-To-Day",
+    "4431785:Day-To-Day",
     "4431823:Out",
     "4431893:Day-To-Day",
     "4432166:Out",
@@ -70,6 +72,7 @@
     "4593016:Out",
     "4593803:Out",
     "4594268:Out",
+    "4594326:Day-To-Day",
     "4594327:Out",
     "4596528:Day-To-Day",
     "4606840:Out",
@@ -821,8 +824,8 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
-      "return_date": "2026-12-27",
+      "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
+      "return_date": "2026-12-29",
       "pre_alerted": true
     },
     "6442": {
@@ -856,7 +859,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
-      "return_date": "2026-12-28"
+      "return_date": "2026-12-30"
     },
     "4594327": {
       "last": "2026-12-17",
@@ -1375,6 +1378,17 @@
       "alerted": false,
       "comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
       "return_date": "2026-12-29"
+    },
+    "1966": {
+      "last": "2026-12-25",
+      "name": "LeBron James",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "James (back) has been ruled out for Sunday's game against the Clippers.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
@@ -1595,6 +1609,8 @@
     "4280151": "2026-12-27",
     "3149673": "2026-12-27",
     "4396909": "2026-12-27",
-    "4845367": "2026-12-27"
+    "4845367": "2026-12-27",
+    "4431785": "2026-12-27",
+    "4594326": "2026-12-27"
   }
 }
