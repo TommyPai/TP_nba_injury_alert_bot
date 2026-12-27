@@ -105,7 +105,6 @@
     "5106268:Out",
     "5107251:Out",
     "5113969:Day-To-Day",
-    "5144126:Day-To-Day",
     "5157066:Day-To-Day",
     "5174563:Out",
     "5214637:Out",
@@ -1375,7 +1374,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Smith (knee) has been ruled out for Sunday's game against Portland.",
+      "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
       "return_date": "2026-12-30"
     }
   },
