@@ -8,7 +8,6 @@
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
-    "3135045:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
     "3908845:Day-To-Day",
@@ -31,6 +30,7 @@
     "4395723:Out",
     "4396818:Out",
     "4396907:Day-To-Day",
+    "4396971:Out",
     "4396993:Out",
     "4397140:Day-To-Day",
     "4397183:Out",
@@ -86,7 +86,7 @@
     "5061575:Out",
     "5061603:Out",
     "5101845:Out",
-    "5104157:Day-To-Day",
+    "5104157:Out",
     "5105337:Day-To-Day",
     "5105462:Out",
     "5105550:Out",
@@ -1001,7 +1001,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
+      "comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
       "return_date": "2026-12-29"
     },
     "4702745": {
@@ -1301,6 +1301,28 @@
       "alerted": true,
       "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
       "return_date": "2026-12-27"
+    },
+    "4396971": {
+      "last": "2026-12-26",
+      "name": "Naz Reid",
+      "team": "CHA",
+      "tid": "30",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
+      "return_date": "2026-12-29"
+    },
+    "5104157": {
+      "last": "2026-12-25",
+      "name": "Victor Wembanyama",
+      "team": "SA",
+      "tid": "24",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
