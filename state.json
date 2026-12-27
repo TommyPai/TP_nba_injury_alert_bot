@@ -39,7 +39,7 @@
     "4431684:Out",
     "4431687:Out",
     "4431823:Out",
-    "4431893:Out",
+    "4431893:Day-To-Day",
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
@@ -1110,8 +1110,8 @@
       "team": "TOR",
       "tid": "28",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
       "return_date": "2026-12-28"
     },
@@ -1337,7 +1337,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798325134.3593137,
+    "t": 1798350330.334683,
     "ids": [
       "3147657",
       "3934719",
