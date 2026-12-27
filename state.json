@@ -31,6 +31,7 @@
     "4396818:Out",
     "4396907:Out",
     "4396993:Out",
+    "4397140:Day-To-Day",
     "4397183:Out",
     "4397189:Out",
     "4431684:Out",
@@ -798,7 +799,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
+      "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
       "return_date": "2026-12-28"
     },
     "4593016": {
@@ -1507,6 +1508,7 @@
     "4997526": "2026-12-27",
     "5105623": "2026-12-27",
     "4278073": "2026-12-27",
-    "4222252": "2026-12-27"
+    "4222252": "2026-12-27",
+    "4397140": "2026-12-27"
   }
 }
