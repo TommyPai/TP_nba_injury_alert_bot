@@ -8,7 +8,6 @@
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
-    "3135045:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
     "3908845:Day-To-Day",
@@ -31,6 +30,7 @@
     "4395723:Out",
     "4396818:Out",
     "4396907:Day-To-Day",
+    "4396971:Out",
     "4396993:Out",
     "4397140:Day-To-Day",
     "4397183:Out",
@@ -53,7 +53,7 @@
     "4433076:Out",
     "4433134:Out",
     "4433247:Day-To-Day",
-    "4433249:Day-To-Day",
+    "4433249:Out",
     "4433255:Out",
     "4433621:Out",
     "4566434:Out",
@@ -999,10 +999,10 @@
       "team": "CHA",
       "tid": "30",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
-      "return_date": "2026-12-27"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
+      "return_date": "2026-12-29"
     },
     "4702745": {
       "last": "2026-12-13",
@@ -1203,17 +1203,6 @@
       "comment": "George (groin) has been ruled out for Sunday's game at Cleveland.",
       "return_date": "2026-12-30"
     },
-    "3135045": {
-      "last": "2026-12-24",
-      "name": "Grayson Allen",
-      "team": "CHA",
-      "tid": "30",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
-      "return_date": "2026-12-27"
-    },
     "3102530": {
       "last": "2026-12-24",
       "name": "Jusuf Nurkic",
@@ -1312,6 +1301,17 @@
       "alerted": true,
       "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
       "return_date": "2026-12-27"
+    },
+    "4396971": {
+      "last": "2026-12-26",
+      "name": "Naz Reid",
+      "team": "CHA",
+      "tid": "30",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
@@ -1525,6 +1525,7 @@
     "4222252": "2026-12-27",
     "4397140": "2026-12-27",
     "5113969": "2026-12-27",
-    "4888725": "2026-12-27"
+    "4888725": "2026-12-27",
+    "4396971": "2026-12-27"
   }
 }
