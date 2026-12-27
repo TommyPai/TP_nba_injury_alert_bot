@@ -25,7 +25,7 @@
     "4066211:Out",
     "4066259:Out",
     "4066436:Out",
-    "4066648:Day-To-Day",
+    "4066648:Out",
     "4222252:Day-To-Day",
     "4278073:Day-To-Day",
     "4278078:Out",
@@ -1140,10 +1140,10 @@
       "team": "DEN",
       "tid": "7",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
-      "return_date": "2026-12-27"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
+      "return_date": "2026-12-28"
     },
     "4396907": {
       "last": "2026-12-24",
