@@ -9,6 +9,7 @@
     "3133628:Out",
     "3134907:Out",
     "3134916:Day-To-Day",
+    "3149673:Out",
     "3155526:Out",
     "3907387:Out",
     "3908845:Out",
@@ -33,6 +34,7 @@
     "4395723:Out",
     "4396818:Out",
     "4396907:Day-To-Day",
+    "4396909:Out",
     "4396971:Out",
     "4396993:Out",
     "4397140:Day-To-Day",
@@ -100,6 +102,7 @@
     "5107251:Out",
     "5113969:Day-To-Day",
     "5144126:Day-To-Day",
+    "5157066:Day-To-Day",
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
@@ -1337,6 +1340,28 @@
       "alerted": false,
       "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs.",
       "return_date": "2026-12-29"
+    },
+    "4396909": {
+      "last": "2026-12-26",
+      "name": "Aaron Nesmith",
+      "team": "IND",
+      "tid": "11",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Nesmith registered 24 points (7-8 FG, 3-3 3Pt, 7-8 FT), three rebounds, two assists and two steals across 26 minutes during Wednesday's 111-82 win over the Suns.",
+      "return_date": "2026-12-29"
+    },
+    "3149673": {
+      "last": "2026-12-26",
+      "name": "Pascal Siakam",
+      "team": "IND",
+      "tid": "11",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
@@ -1555,6 +1580,7 @@
     "3134916": "2026-12-27",
     "4397882": "2026-12-27",
     "4280151": "2026-12-27",
-    "3149673": "2026-12-27"
+    "3149673": "2026-12-27",
+    "4396909": "2026-12-27"
   }
 }
