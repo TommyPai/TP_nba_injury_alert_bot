@@ -95,6 +95,7 @@
     "5041955:Out",
     "5061575:Out",
     "5061603:Out",
+    "5075626:Day-To-Day",
     "5101845:Out",
     "5104157:Out",
     "5105337:Day-To-Day",
@@ -979,7 +980,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
+      "comment": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia.",
       "return_date": "2026-12-29"
     },
     "4433249": {
@@ -1167,7 +1168,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+      "comment": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
       "return_date": "2026-12-29"
     },
     "4432247": {
@@ -1387,7 +1388,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis.",
+      "comment": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
       "return_date": "2026-12-29"
     }
   },
@@ -1611,6 +1612,7 @@
     "4396909": "2026-12-27",
     "4845367": "2026-12-27",
     "4431785": "2026-12-27",
-    "4594326": "2026-12-27"
+    "4594326": "2026-12-27",
+    "5075626": "2026-12-27"
   }
 }
