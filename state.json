@@ -16,7 +16,6 @@
     "3907387:Out",
     "3908845:Out",
     "3913176:Out",
-    "3914044:Out",
     "3934673:Out",
     "3945274:Day-To-Day",
     "3975:Day-To-Day",
@@ -616,8 +615,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
-      "return_date": "2026-12-28",
+      "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
+      "return_date": "2026-12-30",
       "pre_alerted": true
     },
     "4592829": {
@@ -884,17 +883,6 @@
       "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
       "return_date": "2027-01-10"
     },
-    "3914044": {
-      "last": "2026-12-17",
-      "name": "Landry Shamet",
-      "team": "NY",
-      "tid": "18",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
-      "return_date": "2026-12-27"
-    },
     "4698719": {
       "last": "2026-12-18",
       "name": "Trevon Brazile",
@@ -992,7 +980,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
-      "return_date": "2026-12-27"
+      "return_date": "2026-12-29"
     },
     "4433249": {
       "last": "2026-12-22",
