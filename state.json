@@ -9,7 +9,7 @@
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
-    "3134916:Day-To-Day",
+    "3134916:Out",
     "3149673:Out",
     "3155526:Out",
     "3907387:Out",
@@ -1363,6 +1363,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
+      "return_date": "2026-12-29"
+    },
+    "3134916": {
+      "last": "2026-12-24",
+      "name": "Jordan McLaughlin",
+      "team": "SA",
+      "tid": "24",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
       "return_date": "2026-12-29"
     }
   },
