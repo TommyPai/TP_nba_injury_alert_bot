@@ -48,7 +48,7 @@
     "4432639:Day-To-Day",
     "4432811:Out",
     "4432823:Out",
-    "4432847:Day-To-Day",
+    "4432847:Out",
     "4432848:Out",
     "4432907:Out",
     "4433076:Out",
@@ -1033,10 +1033,10 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
-      "return_date": "2026-12-27"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
+      "return_date": "2026-12-28"
     },
     "5239561": {
       "last": "2026-12-22",
@@ -1135,7 +1135,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+      "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
       "return_date": "2026-12-28"
     },
     "3978": {
