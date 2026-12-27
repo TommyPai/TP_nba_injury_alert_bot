@@ -11,7 +11,7 @@
     "3134916:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
-    "3908845:Day-To-Day",
+    "3908845:Out",
     "3914044:Out",
     "3934673:Out",
     "3945274:Day-To-Day",
@@ -37,6 +37,7 @@
     "4397140:Day-To-Day",
     "4397183:Out",
     "4397189:Out",
+    "4397882:Day-To-Day",
     "4431684:Out",
     "4431687:Day-To-Day",
     "4431823:Out",
@@ -915,7 +916,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
+      "comment": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
       "return_date": "2026-12-30"
     },
     "4900671": {
@@ -1288,10 +1289,10 @@
       "team": "DET",
       "tid": "8",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
-      "return_date": "2026-12-27"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+      "return_date": "2026-12-30"
     },
     "4397140": {
       "last": "2026-12-24",
@@ -1551,6 +1552,7 @@
     "5113969": "2026-12-27",
     "4888725": "2026-12-27",
     "4396971": "2026-12-27",
-    "3134916": "2026-12-27"
+    "3134916": "2026-12-27",
+    "4397882": "2026-12-27"
   }
 }
