@@ -2,7 +2,6 @@
   "seen": [
     "2490149:Out",
     "2990962:Out",
-    "2991043:Out",
     "2991350:Out",
     "3059318:Out",
     "3102530:Day-To-Day",
@@ -880,17 +879,6 @@
       "status": "Out",
       "alerted": false,
       "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
-      "return_date": "2026-12-27"
-    },
-    "2991043": {
-      "last": "2026-12-17",
-      "name": "Caris LeVert",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "LeVert (knee) is probable for Sunday's game against Orlando.",
       "return_date": "2026-12-27"
     },
     "4698719": {
