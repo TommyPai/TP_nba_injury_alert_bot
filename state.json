@@ -4,10 +4,11 @@
     "2990962:Out",
     "2991350:Out",
     "3059318:Out",
-    "3102530:Day-To-Day",
+    "3102530:Out",
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
+    "3135045:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
     "3908845:Day-To-Day",
@@ -30,7 +31,6 @@
     "4395723:Out",
     "4396818:Out",
     "4396907:Day-To-Day",
-    "4396971:Out",
     "4396993:Out",
     "4397140:Day-To-Day",
     "4397183:Out",
@@ -1001,7 +1001,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
+      "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
       "return_date": "2026-12-29"
     },
     "4702745": {
@@ -1209,10 +1209,10 @@
       "team": "UTAH",
       "tid": "26",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
-      "return_date": "2026-12-27"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+      "return_date": "2026-12-30"
     },
     "3134907": {
       "last": "2026-12-24",
@@ -1301,17 +1301,6 @@
       "alerted": true,
       "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
       "return_date": "2026-12-27"
-    },
-    "4396971": {
-      "last": "2026-12-26",
-      "name": "Naz Reid",
-      "team": "CHA",
-      "tid": "30",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
-      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
