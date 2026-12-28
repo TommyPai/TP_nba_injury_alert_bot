@@ -85,7 +85,6 @@
     "4873201:Out",
     "4900671:Out",
     "4914336:Out",
-    "4997526:Day-To-Day",
     "4997537:Out",
     "5041953:Out",
     "5041955:Out",
@@ -720,7 +719,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic.",
+      "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.",
       "return_date": "2027-01-05",
       "pre_alerted": true
     },
@@ -1155,19 +1154,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
+      "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
       "return_date": "2026-12-31"
-    },
-    "4997526": {
-      "last": "2026-12-24",
-      "name": "Ousmane Dieng",
-      "team": "MIL",
-      "tid": "15",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Dieng (finger) won't play in Sunday's game against the Magic.",
-      "return_date": "2026-12-29"
     },
     "4278073": {
       "last": "2026-12-26",
