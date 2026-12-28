@@ -38,13 +38,11 @@
     "4397882:Day-To-Day",
     "4431684:Out",
     "4431823:Out",
-    "4431893:Day-To-Day",
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
     "4432247:Out",
     "4432573:Out",
-    "4432586:Day-To-Day",
     "4432811:Out",
     "4432823:Out",
     "4432847:Out",
@@ -817,7 +815,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
+      "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
       "return_date": "2027-01-03",
       "pre_alerted": true
     },
@@ -1030,17 +1028,6 @@
       "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat.",
       "return_date": "2027-01-01",
       "pre_alerted": true
-    },
-    "4431893": {
-      "last": "2026-12-23",
-      "name": "Jamison Battle",
-      "team": "TOR",
-      "tid": "28",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
-      "return_date": "2026-12-28"
     },
     "4395651": {
       "last": "2026-12-22",
