@@ -98,6 +98,7 @@
     "5105571:Out",
     "5105806:Out",
     "5106040:Day-To-Day",
+    "5106060:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
     "5113969:Day-To-Day",
@@ -692,8 +693,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
-      "return_date": "2026-12-29",
+      "comment": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls.",
+      "return_date": "2026-12-31",
       "pre_alerted": true
     },
     "5231919": {
@@ -1581,6 +1582,7 @@
     "4065663": "2026-12-28",
     "5105565": "2026-12-28",
     "4838721": "2026-12-28",
-    "4432586": "2026-12-28"
+    "4432586": "2026-12-28",
+    "5106060": "2026-12-28"
   }
 }
