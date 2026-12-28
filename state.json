@@ -25,6 +25,7 @@
     "4066436:Out",
     "4066648:Day-To-Day",
     "4222252:Day-To-Day",
+    "4278067:Day-To-Day",
     "4278073:Day-To-Day",
     "4278078:Out",
     "4280151:Day-To-Day",
@@ -41,7 +42,6 @@
     "4397189:Out",
     "4397882:Day-To-Day",
     "4431684:Out",
-    "4431687:Day-To-Day",
     "4431823:Out",
     "4431893:Day-To-Day",
     "4432166:Out",
@@ -801,8 +801,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
-      "return_date": "2026-12-28"
+      "comment": "Beringer (knee) has been ruled out for Monday's game at Denver.",
+      "return_date": "2027-01-05"
     },
     "4066436": {
       "last": "2026-12-15",
@@ -1025,17 +1025,6 @@
       "comment": "Black (ankle) won't play in Sunday's game against the Jazz.",
       "return_date": "2026-12-29"
     },
-    "4431687": {
-      "last": "2026-12-22",
-      "name": "Patrick Williams",
-      "team": "CHI",
-      "tid": "4",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
-      "return_date": "2026-12-29"
-    },
     "5106040": {
       "last": "2026-11-15",
       "name": "Tobi Lawal",
@@ -1089,8 +1078,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
-      "return_date": "2026-12-28"
+      "comment": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
+      "return_date": "2026-12-31"
     },
     "3945274": {
       "last": "2026-12-24",
@@ -1577,7 +1566,7 @@
     "4348700": "2026-12-28",
     "4432639": "2026-12-27",
     "5099752": "2026-12-23",
-    "4278067": "2026-12-21",
+    "4278067": "2026-12-28",
     "4576087": "2026-12-23",
     "4395630": "2026-12-22",
     "5101761": "2026-12-22",
