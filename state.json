@@ -24,7 +24,6 @@
     "4066211:Out",
     "4066259:Out",
     "4066436:Out",
-    "4066457:Day-To-Day",
     "4066648:Out",
     "4222252:Day-To-Day",
     "4278073:Day-To-Day",
@@ -69,7 +68,7 @@
     "4593016:Out",
     "4593803:Out",
     "4594268:Out",
-    "4594326:Day-To-Day",
+    "4594326:Out",
     "4594327:Out",
     "4596528:Day-To-Day",
     "4606840:Out",
@@ -1395,6 +1394,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
+      "return_date": "2026-12-29"
+    },
+    "4594326": {
+      "last": "2026-12-27",
+      "name": "Kris Murray",
+      "team": "MEM",
+      "tid": "29",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
       "return_date": "2026-12-29"
     }
   },
