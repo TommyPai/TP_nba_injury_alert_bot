@@ -17,7 +17,7 @@
     "3908845:Out",
     "3913176:Out",
     "3934673:Out",
-    "3945274:Day-To-Day",
+    "3945274:Out",
     "3975:Day-To-Day",
     "3978:Out",
     "4065654:Out",
@@ -25,6 +25,7 @@
     "4066211:Out",
     "4066259:Out",
     "4066436:Out",
+    "4066457:Day-To-Day",
     "4066648:Out",
     "4222252:Day-To-Day",
     "4278073:Day-To-Day",
@@ -103,7 +104,7 @@
     "5106040:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
-    "5113969:Day-To-Day",
+    "5113969:Out",
     "5157066:Out",
     "5174563:Out",
     "5214637:Out",
@@ -1118,10 +1119,10 @@
       "team": "LAL",
       "tid": "13",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
-      "return_date": "2026-12-27"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+      "return_date": "2026-12-29"
     },
     "4433247": {
       "last": "2026-12-24",
@@ -1386,6 +1387,17 @@
       "alerted": false,
       "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
       "return_date": "2026-12-29"
+    },
+    "5113969": {
+      "last": "2026-12-25",
+      "name": "Cameron Carr",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+      "return_date": "2026-12-29"
     }
   },
   "mine_cache": {
@@ -1600,6 +1612,7 @@
     "4845367": "2026-12-27",
     "4431785": "2026-12-28",
     "4594326": "2026-12-28",
-    "5075626": "2026-12-28"
+    "5075626": "2026-12-28",
+    "4066457": "2026-12-28"
   }
 }
