@@ -21,6 +21,7 @@
     "3975:Day-To-Day",
     "3978:Out",
     "4065654:Out",
+    "4065663:Day-To-Day",
     "4065733:Out",
     "4066211:Out",
     "4066259:Out",
@@ -1407,7 +1408,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
+      "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
       "return_date": "2026-12-29"
     }
   },
@@ -1624,6 +1625,7 @@
     "4431785": "2026-12-28",
     "4594326": "2026-12-28",
     "5075626": "2026-12-28",
-    "4066457": "2026-12-28"
+    "4066457": "2026-12-28",
+    "4065663": "2026-12-28"
   }
 }
