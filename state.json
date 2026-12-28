@@ -59,7 +59,6 @@
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
-    "4433247:Day-To-Day",
     "4433249:Out",
     "4433255:Out",
     "4433621:Out",
@@ -1122,17 +1121,6 @@
       "alerted": false,
       "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
       "return_date": "2026-12-29"
-    },
-    "4433247": {
-      "last": "2026-12-24",
-      "name": "Jonathan Kuminga",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
-      "return_date": "2026-12-27"
     },
     "4066648": {
       "last": "2026-12-24",
