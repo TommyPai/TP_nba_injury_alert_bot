@@ -30,7 +30,7 @@
     "4280151:Day-To-Day",
     "4348700:Out",
     "4395650:Day-To-Day",
-    "4395651:Day-To-Day",
+    "4395651:Out",
     "4395723:Out",
     "4396818:Out",
     "4396907:Day-To-Day",
@@ -1050,10 +1050,10 @@
       "team": "CHA",
       "tid": "30",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-      "return_date": "2026-12-29"
+      "status": "Out",
+      "alerted": false,
+      "comment": "White (groin) won't play Tuesday against the Magic.",
+      "return_date": "2026-12-31"
     },
     "4592492": {
       "last": "2026-12-24",
@@ -1365,7 +1365,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798471236.12087,
+    "t": 1798497040.252661,
     "ids": [
       "3147657",
       "3934719",
