@@ -16,6 +16,7 @@
     "3913176:Out",
     "3934673:Out",
     "3945274:Out",
+    "3975:Out",
     "3978:Out",
     "4065654:Out",
     "4065663:Day-To-Day",
@@ -1396,10 +1397,21 @@
       "alerted": false,
       "comment": "Murray (back) is out for Sunday's game against the Lakers.",
       "return_date": "2026-12-29"
+    },
+    "3975": {
+      "last": "2026-12-28",
+      "name": "Stephen Curry",
+      "team": "GS",
+      "tid": "9",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
+      "return_date": "2026-12-30"
     }
   },
   "mine_cache": {
-    "t": 1798406737.5061264,
+    "t": 1798432833.2044861,
     "ids": [
       "3147657",
       "3934719",
