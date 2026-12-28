@@ -11,6 +11,7 @@
     "3134916:Out",
     "3149673:Out",
     "3155526:Out",
+    "3213:Out",
     "3907387:Out",
     "3908845:Out",
     "3913176:Out",
@@ -810,7 +811,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
+      "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
       "return_date": "2026-12-30"
     },
     "4593016": {
@@ -1408,6 +1409,17 @@
       "alerted": false,
       "comment": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
       "return_date": "2026-12-30"
+    },
+    "3213": {
+      "last": "2026-12-28",
+      "name": "Al Horford",
+      "team": "GS",
+      "tid": "9",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+      "return_date": "2026-12-30"
     }
   },
   "mine_cache": {
@@ -1574,7 +1586,7 @@
     "4396907": "2026-12-28",
     "5144126": "2026-12-28",
     "4278594": "2026-12-26",
-    "3213": "2026-12-23",
+    "3213": "2026-12-28",
     "4066211": "2026-12-28",
     "4279888": "2026-12-25",
     "5112087": "2026-12-24",
