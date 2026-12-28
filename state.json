@@ -15,7 +15,6 @@
     "3907387:Out",
     "3908845:Day-To-Day",
     "3913176:Day-To-Day",
-    "3934673:Day-To-Day",
     "3945274:Day-To-Day",
     "3975:Out",
     "4065654:Out",
@@ -58,14 +57,14 @@
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
-    "4433247:Day-To-Day",
+    "4433247:Out",
     "4433249:Out",
     "4433255:Out",
     "4433621:Out",
     "4566434:Out",
     "4578893:Out",
     "4592427:Out",
-    "4592492:Day-To-Day",
+    "4592492:Out",
     "4592829:Out",
     "4593016:Out",
     "4593803:Out",
@@ -991,7 +990,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
-      "return_date": "2026-12-28"
+      "return_date": "2026-12-31"
     },
     "5239561": {
       "last": "2026-12-22",
@@ -1077,10 +1076,10 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-      "return_date": "2026-12-28"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets.",
+      "return_date": "2026-12-31"
     },
     "4592427": {
       "last": "2026-12-24",
@@ -1213,17 +1212,6 @@
       "alerted": true,
       "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
       "return_date": "2026-12-29"
-    },
-    "3934673": {
-      "last": "2026-12-26",
-      "name": "Donte DiVincenzo",
-      "team": "MIN",
-      "tid": "16",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-      "return_date": "2026-12-28"
     },
     "3908845": {
       "last": "2026-12-24",
@@ -1422,6 +1410,17 @@
       "alerted": false,
       "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
       "return_date": "2026-12-30"
+    },
+    "4433247": {
+      "last": "2026-12-28",
+      "name": "Jonathan Kuminga",
+      "team": "MIN",
+      "tid": "16",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury.",
+      "return_date": "2026-12-31"
     }
   },
   "mine_cache": {
