@@ -2,7 +2,6 @@
   "seen": [
     "1966:Out",
     "2490149:Out",
-    "2530530:Day-To-Day",
     "2990962:Out",
     "2991350:Day-To-Day",
     "3059318:Out",
@@ -93,7 +92,7 @@
     "5041955:Out",
     "5061575:Out",
     "5061603:Out",
-    "5075626:Day-To-Day",
+    "5075626:Out",
     "5101845:Out",
     "5104157:Out",
     "5105337:Day-To-Day",
@@ -1397,6 +1396,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+      "return_date": "2026-12-29"
+    },
+    "5075626": {
+      "last": "2026-12-27",
+      "name": "Baba Miller",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
       "return_date": "2026-12-29"
     }
   },
