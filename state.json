@@ -47,7 +47,7 @@
     "4432166:Out",
     "4432170:Out",
     "4432171:Out",
-    "4432247:Day-To-Day",
+    "4432247:Out",
     "4432573:Out",
     "4432586:Day-To-Day",
     "4432811:Out",
@@ -989,7 +989,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
+      "comment": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
       "return_date": "2026-12-31"
     },
     "5239561": {
@@ -1131,10 +1131,10 @@
       "team": "MIN",
       "tid": "16",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
-      "return_date": "2026-12-28"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
+      "return_date": "2026-12-31"
     },
     "5174563": {
       "last": "2026-12-24",
@@ -1419,7 +1419,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury.",
+      "comment": "Kuminga (shoulder) has been ruled out for Monday's game at Denver.",
       "return_date": "2026-12-31"
     }
   },
