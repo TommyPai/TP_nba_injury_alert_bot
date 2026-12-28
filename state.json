@@ -97,7 +97,7 @@
     "5105565:Day-To-Day",
     "5105571:Out",
     "5105806:Out",
-    "5106040:Day-To-Day",
+    "5106040:Out",
     "5106060:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
@@ -775,8 +775,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
-      "return_date": "2026-12-29"
+      "comment": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat.",
+      "return_date": "2027-01-04"
     },
     "5105806": {
       "last": "2026-12-01",
@@ -832,8 +832,8 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports.",
-      "return_date": "2026-12-29"
+      "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
+      "return_date": "2027-01-01"
     },
     "4396993": {
       "last": "2026-12-17",
@@ -1028,10 +1028,10 @@
       "team": "DAL",
       "tid": "6",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Lawal (ankle) is out for Saturday's game against the Suns.",
-      "return_date": "2026-12-29",
+      "return_date": "2027-01-01",
       "pre_alerted": true
     },
     "4431893": {
