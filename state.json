@@ -220,7 +220,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
-      "return_date": "2026-12-29",
+      "return_date": "2026-12-31",
       "pre_alerted": true
     },
     "5106268": {
@@ -1396,7 +1396,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Kuminga (shoulder) has been ruled out for Monday's game at Denver.",
+      "comment": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN.",
       "return_date": "2027-01-27"
     }
   },
