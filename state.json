@@ -13,7 +13,7 @@
     "3155526:Out",
     "3213:Day-To-Day",
     "3907387:Out",
-    "3908845:Day-To-Day",
+    "3908845:Out",
     "3917376:Day-To-Day",
     "3936099:Day-To-Day",
     "3945274:Day-To-Day",
@@ -59,6 +59,7 @@
     "4433621:Out",
     "4566434:Out",
     "4578893:Out",
+    "4591725:Out",
     "4592427:Out",
     "4592492:Out",
     "4592829:Out",
@@ -1154,10 +1155,10 @@
       "team": "DET",
       "tid": "8",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
-      "return_date": "2026-12-30"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
+      "return_date": "2027-01-05"
     },
     "4396971": {
       "last": "2026-12-26",
@@ -1323,6 +1324,17 @@
       "alerted": true,
       "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
       "return_date": "2026-12-30"
+    },
+    "4591725": {
+      "last": "2026-12-27",
+      "name": "Ryan Rollins",
+      "team": "MIL",
+      "tid": "15",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
+      "return_date": "2026-12-31"
     }
   },
   "mine_cache": {
@@ -1535,6 +1547,7 @@
     "4897262": "2026-12-29",
     "3936099": "2026-12-29",
     "4066650": "2026-12-29",
-    "3917376": "2026-12-29"
+    "3917376": "2026-12-29",
+    "4591725": "2026-12-29"
   }
 }
