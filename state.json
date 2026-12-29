@@ -115,8 +115,7 @@
     "6450:Out",
     "6580:Out",
     "6583:Day-To-Day",
-    "6589:Day-To-Day",
-    "6606:Out"
+    "6589:Day-To-Day"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
   "fix_offers": {
@@ -476,18 +475,6 @@
       "alerted": false,
       "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
       "return_date": "2027-02-03"
-    },
-    "6606": {
-      "last": "2026-11-26",
-      "name": "Damian Lillard",
-      "team": "POR",
-      "tid": "22",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA T",
-      "return_date": "2026-12-29",
-      "pre_alerted": true
     },
     "4578893": {
       "last": "2026-11-05",
