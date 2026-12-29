@@ -3,6 +3,7 @@
     "1966:Day-To-Day",
     "2490149:Out",
     "2990962:Out",
+    "3059318:Day-To-Day",
     "3102530:Day-To-Day",
     "3102531:Out",
     "3133628:Out",
@@ -18,7 +19,6 @@
     "4065654:Out",
     "4065663:Day-To-Day",
     "4065733:Out",
-    "4066211:Day-To-Day",
     "4066259:Out",
     "4066436:Out",
     "4066648:Day-To-Day",
@@ -1177,17 +1177,6 @@
       "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
       "return_date": "2026-12-29"
     },
-    "4066211": {
-      "last": "2026-12-26",
-      "name": "Robert Williams III",
-      "team": "POR",
-      "tid": "22",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
-      "return_date": "2026-12-29"
-    },
     "4280151": {
       "last": "2026-12-26",
       "name": "Corey Kispert",
@@ -1419,7 +1408,7 @@
     "5105806": "2026-12-29",
     "3934672": "2026-12-28",
     "5231919": "2026-12-29",
-    "3059318": "2026-12-28",
+    "3059318": "2026-12-29",
     "4432848": "2026-12-29",
     "5041953": "2026-12-29",
     "5041955": "2026-12-29",
