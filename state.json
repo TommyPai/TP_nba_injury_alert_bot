@@ -42,6 +42,7 @@
     "4431823:Out",
     "4432166:Out",
     "4432170:Out",
+    "4432171:Out",
     "4432247:Day-To-Day",
     "4432573:Out",
     "4432811:Out",
@@ -112,6 +113,7 @@
     "6442:Out",
     "6450:Out",
     "6580:Out",
+    "6589:Day-To-Day",
     "6606:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1297,6 +1299,17 @@
       "alerted": false,
       "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
       "return_date": "2026-12-31"
+    },
+    "4432171": {
+      "last": "",
+      "name": "Moses Moody",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
+      "return_date": "2027-01-15"
     }
   },
   "mine_cache": {
