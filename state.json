@@ -14,7 +14,7 @@
     "3213:Day-To-Day",
     "3907387:Out",
     "3908845:Out",
-    "3917376:Day-To-Day",
+    "3917376:Out",
     "3936099:Day-To-Day",
     "3945274:Day-To-Day",
     "3975:Day-To-Day",
@@ -1312,6 +1312,17 @@
       "alerted": false,
       "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",
       "return_date": "2027-01-15"
+    },
+    "3917376": {
+      "last": "2026-12-28",
+      "name": "Jaylen Brown",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
+      "return_date": "2026-12-30"
     }
   },
   "mine_cache": {
