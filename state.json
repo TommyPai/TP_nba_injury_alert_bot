@@ -76,6 +76,7 @@
     "4838721:Day-To-Day",
     "4871141:Out",
     "4873201:Out",
+    "4897262:Out",
     "4900671:Out",
     "4914336:Out",
     "4997537:Out",
@@ -1308,6 +1309,17 @@
       "alerted": false,
       "comment": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN.",
       "return_date": "2027-01-27"
+    },
+    "4897262": {
+      "last": "2026-12-28",
+      "name": "Will Richard",
+      "team": "GS",
+      "tid": "9",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Richard will start Monday's game against the Suns.",
+      "return_date": "2026-12-30"
     }
   },
   "mine_cache": {
@@ -1516,6 +1528,7 @@
     "5105565": "2026-12-29",
     "4838721": "2026-12-29",
     "4432586": "2026-12-28",
-    "5106060": "2026-12-29"
+    "5106060": "2026-12-29",
+    "4897262": "2026-12-29"
   }
 }
