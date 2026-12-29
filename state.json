@@ -1,7 +1,6 @@
 {
   "seen": [
     "1966:Day-To-Day",
-    "2490149:Out",
     "2990962:Out",
     "3059318:Day-To-Day",
     "3102530:Day-To-Day",
@@ -27,7 +26,6 @@
     "4066650:Day-To-Day",
     "4278067:Day-To-Day",
     "4278078:Out",
-    "4280151:Day-To-Day",
     "4348700:Out",
     "4395650:Out",
     "4395651:Out",
@@ -166,18 +164,6 @@
       "alerted": false,
       "comment": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
       "return_date": "2027-03-17"
-    },
-    "2490149": {
-      "last": "2026-11-16",
-      "name": "CJ McCollum",
-      "team": "ATL",
-      "tid": "1",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
-      "return_date": "2026-12-29",
-      "pre_alerted": true
     },
     "4712863": {
       "last": "",
@@ -1137,17 +1123,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-      "return_date": "2026-12-29"
-    },
-    "4280151": {
-      "last": "2026-12-26",
-      "name": "Corey Kispert",
-      "team": "ATL",
-      "tid": "1",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs.",
       "return_date": "2026-12-29"
     },
     "3149673": {
