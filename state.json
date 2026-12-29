@@ -8,7 +8,6 @@
     "3133628:Out",
     "3134907:Out",
     "3134916:Day-To-Day",
-    "3149673:Day-To-Day",
     "3155526:Out",
     "3213:Day-To-Day",
     "3907387:Out",
@@ -23,8 +22,6 @@
     "4066259:Out",
     "4066436:Out",
     "4066648:Out",
-    "4066650:Day-To-Day",
-    "4278067:Day-To-Day",
     "4278078:Out",
     "4348700:Out",
     "4395650:Out",
@@ -101,7 +98,6 @@
     "5105571:Out",
     "5105806:Out",
     "5106040:Out",
-    "5106060:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
     "5113969:Out",
@@ -1123,17 +1119,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-      "return_date": "2026-12-29"
-    },
-    "3149673": {
-      "last": "2026-12-26",
-      "name": "Pascal Siakam",
-      "team": "IND",
-      "tid": "11",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
       "return_date": "2026-12-29"
     },
     "3134916": {
