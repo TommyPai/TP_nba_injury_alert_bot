@@ -5,6 +5,7 @@
     "2990962:Out",
     "3059318:Day-To-Day",
     "3102530:Day-To-Day",
+    "3102531:Out",
     "3133628:Out",
     "3134907:Out",
     "3134916:Day-To-Day",
@@ -1310,6 +1311,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
+      "return_date": "2027-01-15"
+    },
+    "3102531": {
+      "last": "",
+      "name": "Kristaps Porzingis",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",
       "return_date": "2027-01-15"
     }
   },
