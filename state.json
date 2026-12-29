@@ -31,7 +31,6 @@
     "4395724:Day-To-Day",
     "4396818:Out",
     "4396907:Day-To-Day",
-    "4396971:Day-To-Day",
     "4396993:Out",
     "4397136:Day-To-Day",
     "4397183:Out",
@@ -55,7 +54,6 @@
     "4433188:Day-To-Day",
     "4433192:Day-To-Day",
     "4433247:Out",
-    "4433249:Out",
     "4433255:Out",
     "4433621:Out",
     "4566434:Out",
@@ -919,18 +917,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
-      "return_date": "2026-12-29"
-    },
-    "4433249": {
-      "last": "2026-12-22",
-      "name": "Moussa Diabate",
-      "team": "CHA",
-      "tid": "30",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
-      "return_date": "2026-12-29"
+      "return_date": ""
     },
     "4432847": {
       "last": "2026-12-22",
@@ -1097,17 +1084,6 @@
       "alerted": false,
       "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
       "return_date": "2027-01-05"
-    },
-    "4396971": {
-      "last": "2026-12-26",
-      "name": "Naz Reid",
-      "team": "CHA",
-      "tid": "30",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
-      "return_date": "2026-12-29"
     },
     "5104157": {
       "last": "2026-12-25",
