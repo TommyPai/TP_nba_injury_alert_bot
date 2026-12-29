@@ -26,7 +26,7 @@
     "4278078:Out",
     "4280151:Day-To-Day",
     "4348700:Out",
-    "4395650:Day-To-Day",
+    "4395650:Out",
     "4395651:Out",
     "4395723:Out",
     "4396818:Out",
@@ -1017,10 +1017,10 @@
       "team": "SAC",
       "tid": "23",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Black (ankle) won't play in Sunday's game against the Jazz.",
-      "return_date": "2026-12-29"
+      "return_date": "2026-12-31"
     },
     "5106040": {
       "last": "2026-11-15",
