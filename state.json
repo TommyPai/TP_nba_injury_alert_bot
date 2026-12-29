@@ -106,7 +106,6 @@
     "5174563:Day-To-Day",
     "5214637:Out",
     "5231919:Out",
-    "5239561:Out",
     "5279130:Out",
     "5279133:Out",
     "5289900:Out",
@@ -970,17 +969,6 @@
       "alerted": false,
       "comment": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
       "return_date": "2026-12-31"
-    },
-    "5239561": {
-      "last": "2026-12-22",
-      "name": "Jase Richardson",
-      "team": "ORL",
-      "tid": "19",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
-      "return_date": "2026-12-29"
     },
     "4683747": {
       "last": "2026-12-17",
