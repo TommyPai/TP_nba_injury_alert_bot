@@ -96,7 +96,7 @@
     "5106060:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
-    "5113969:Day-To-Day",
+    "5113969:Out",
     "5144126:Day-To-Day",
     "5174563:Day-To-Day",
     "5214637:Out",
@@ -1249,10 +1249,10 @@
       "team": "LAL",
       "tid": "13",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-      "return_date": "2026-12-29"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Carr (hip) is out for Tuesday's game against the Rockets.",
+      "return_date": "2026-12-31"
     },
     "5075626": {
       "last": "2026-12-27",
