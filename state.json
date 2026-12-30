@@ -387,7 +387,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
-      "return_date": "2027-01-02",
+      "return_date": "2027-01-07",
       "pre_alerted": true
     },
     "4432573": {
@@ -501,8 +501,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-      "return_date": "2027-01-03",
+      "comment": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets.",
+      "return_date": "2027-01-07",
       "pre_alerted": true
     },
     "4997537": {
@@ -594,8 +594,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-      "return_date": "2027-01-03",
+      "comment": "Johnson (hamstring) won't play Thursday against the Hornets.",
+      "return_date": "2027-01-06",
       "pre_alerted": true
     },
     "4431823": {
@@ -678,8 +678,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
-      "return_date": "2027-01-02",
+      "comment": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.",
+      "return_date": "2027-01-07",
       "pre_alerted": true
     },
     "6450": {
@@ -852,7 +852,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
+      "comment": "Brooks (knee) is out for Wednesday's game against the 76ers.",
       "return_date": "2027-01-08"
     },
     "4900671": {
@@ -908,7 +908,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
-      "return_date": "2027-01-02"
+      "return_date": "2027-01-07"
     },
     "4395650": {
       "last": "2026-12-22",
