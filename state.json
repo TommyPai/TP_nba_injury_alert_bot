@@ -3,7 +3,7 @@
     "1966:Day-To-Day",
     "2990962:Out",
     "3059318:Day-To-Day",
-    "3102530:Day-To-Day",
+    "3102530:Out",
     "3102531:Out",
     "3133628:Out",
     "3134907:Out",
@@ -17,7 +17,6 @@
     "3945274:Day-To-Day",
     "3975:Day-To-Day",
     "4065654:Out",
-    "4065663:Day-To-Day",
     "4065733:Out",
     "4066259:Out",
     "4066436:Out",
@@ -86,7 +85,6 @@
     "5061575:Out",
     "5061603:Out",
     "5101845:Out",
-    "5104157:Day-To-Day",
     "5105337:Day-To-Day",
     "5105462:Out",
     "5105550:Out",
@@ -1045,10 +1043,10 @@
       "team": "UTAH",
       "tid": "26",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
-      "return_date": "2026-12-30"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
+      "return_date": "2027-01-01"
     },
     "3134907": {
       "last": "2026-12-24",
@@ -1071,17 +1069,6 @@
       "alerted": false,
       "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
       "return_date": "2027-01-05"
-    },
-    "5104157": {
-      "last": "2026-12-25",
-      "name": "Victor Wembanyama",
-      "team": "SA",
-      "tid": "24",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-      "return_date": "2026-12-29"
     },
     "1966": {
       "last": "2026-12-25",
