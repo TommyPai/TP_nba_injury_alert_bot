@@ -29,7 +29,7 @@
     "4395650:Out",
     "4395651:Out",
     "4395723:Out",
-    "4395724:Day-To-Day",
+    "4395724:Out",
     "4396818:Out",
     "4396907:Out",
     "4396993:Out",
@@ -44,7 +44,6 @@
     "4432171:Out",
     "4432247:Out",
     "4432573:Out",
-    "4432586:Day-To-Day",
     "4432811:Out",
     "4432823:Out",
     "4432847:Out",
@@ -1288,6 +1287,17 @@
       "alerted": false,
       "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
       "return_date": "2026-12-31"
+    },
+    "4395724": {
+      "last": "2026-12-29",
+      "name": "Immanuel Quickley",
+      "team": "TOR",
+      "tid": "28",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
+      "return_date": "2027-01-01"
     }
   },
   "mine_cache": {
