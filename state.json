@@ -1,6 +1,5 @@
 {
   "seen": [
-    "1966:Day-To-Day",
     "2990962:Out",
     "3059318:Day-To-Day",
     "3102530:Out",
@@ -1067,17 +1066,6 @@
       "alerted": false,
       "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
       "return_date": "2027-01-05"
-    },
-    "1966": {
-      "last": "2026-12-25",
-      "name": "LeBron James",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "James (back) has been ruled out for Sunday's game against the Clippers.",
-      "return_date": "2026-12-29"
     },
     "4397882": {
       "last": "2026-12-27",
