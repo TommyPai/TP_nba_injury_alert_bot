@@ -1,6 +1,8 @@
 {
   "seen": [
+    "1966:Out",
     "2990962:Out",
+    "3059318:Out",
     "3102530:Out",
     "3102531:Out",
     "3133628:Out",
@@ -9,7 +11,6 @@
     "3155526:Out",
     "3907387:Out",
     "3908845:Out",
-    "3917376:Day-To-Day",
     "3936099:Out",
     "3975:Out",
     "4065654:Out",
@@ -1162,17 +1163,6 @@
       "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",
       "return_date": "2027-01-15"
     },
-    "3917376": {
-      "last": "2026-12-28",
-      "name": "Jaylen Brown",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
-      "return_date": "2026-12-30"
-    },
     "6583": {
       "last": "2026-12-27",
       "name": "Anthony Davis",
@@ -1249,6 +1239,28 @@
       "alerted": false,
       "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
       "return_date": "2027-01-02"
+    },
+    "3059318": {
+      "last": "2026-12-30",
+      "name": "Joel Embiid",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+      "return_date": "2027-01-01"
+    },
+    "1966": {
+      "last": "2026-12-30",
+      "name": "LeBron James",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+      "return_date": "2027-01-01"
     }
   },
   "mine_cache": {
