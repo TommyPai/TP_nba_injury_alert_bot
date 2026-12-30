@@ -4,7 +4,7 @@
     "3102530:Out",
     "3102531:Out",
     "3133628:Out",
-    "3134907:Out",
+    "3134907:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
     "3908845:Out",
@@ -51,7 +51,7 @@
     "4433621:Out",
     "4566434:Out",
     "4578893:Out",
-    "4591725:Out",
+    "4591725:Day-To-Day",
     "4592427:Out",
     "4592492:Out",
     "4592829:Out",
@@ -1038,8 +1038,8 @@
       "team": "MIL",
       "tid": "15",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
       "return_date": "2026-12-31"
     },
@@ -1126,8 +1126,8 @@
       "team": "MIL",
       "tid": "15",
       "pos": "G",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
       "return_date": "2026-12-31"
     },
@@ -1188,7 +1188,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798580431.4865499,
+    "t": 1798602635.700567,
     "ids": [
       "3138160",
       "3147657",
