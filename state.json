@@ -56,7 +56,6 @@
     "4433192:Day-To-Day",
     "4433247:Out",
     "4433255:Out",
-    "4433621:Out",
     "4566434:Out",
     "4578893:Out",
     "4591725:Out",
@@ -859,17 +858,6 @@
       "alerted": false,
       "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
       "return_date": "2027-01-02"
-    },
-    "4433621": {
-      "last": "2026-12-17",
-      "name": "Jalen Duren",
-      "team": "DET",
-      "tid": "8",
-      "pos": "C",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
-      "return_date": "2026-12-30"
     },
     "4900671": {
       "last": "2026-12-19",
