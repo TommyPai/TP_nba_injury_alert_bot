@@ -8,7 +8,7 @@
     "3102531:Out",
     "3133628:Out",
     "3134903:Day-To-Day",
-    "3134907:Day-To-Day",
+    "3134907:Out",
     "3137259:Day-To-Day",
     "3155526:Out",
     "3202:Out",
@@ -1052,10 +1052,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
-      "return_date": "2026-12-31"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
+      "return_date": "2027-01-01"
     },
     "3908845": {
       "last": "2026-12-24",
@@ -1290,7 +1290,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798643747.8548756,
+    "t": 1798667728.212874,
     "ids": [
       "3147657",
       "3934719",
