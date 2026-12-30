@@ -10,6 +10,7 @@
     "3134907:Day-To-Day",
     "3137259:Day-To-Day",
     "3155526:Out",
+    "3202:Out",
     "3907387:Out",
     "3908845:Out",
     "3936099:Out",
@@ -78,6 +79,7 @@
     "4712863:Out",
     "4838721:Day-To-Day",
     "4871141:Out",
+    "4871144:Day-To-Day",
     "4873201:Out",
     "4897262:Day-To-Day",
     "4900671:Out",
@@ -1262,6 +1264,17 @@
       "alerted": false,
       "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
       "return_date": "2027-01-01"
+    },
+    "3202": {
+      "last": "2026-12-30",
+      "name": "Kevin Durant",
+      "team": "HOU",
+      "tid": "10",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Durant registered 16 points (4-13 FG, 0-5 3Pt, 8-8 FT), three rebounds, five assists, one block and one steal across 33 minutes during Tuesday's 131-113 loss to the Lakers.",
+      "return_date": "2027-01-01"
     }
   },
   "mine_cache": {
@@ -1475,6 +1488,8 @@
     "4706557": "2026-12-30",
     "5105553": "2026-12-30",
     "4278104": "2026-12-30",
-    "4397077": "2026-12-30"
+    "4397077": "2026-12-30",
+    "4871144": "2026-12-30",
+    "3202": "2026-12-30"
   }
 }
