@@ -96,7 +96,7 @@
     "5106268:Out",
     "5107251:Out",
     "5113969:Day-To-Day",
-    "5144126:Day-To-Day",
+    "5144126:Out",
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
@@ -1024,7 +1024,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "George (groin) is questionable for Wednesday's game against Toronto.",
+      "comment": "George (groin) has been ruled out for Wednesday's game against Toronto.",
       "return_date": "2027-01-01"
     },
     "3102530": {
@@ -1202,6 +1202,17 @@
       "alerted": false,
       "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
       "return_date": "2026-12-31"
+    },
+    "5144126": {
+      "last": "2026-12-27",
+      "name": "Will Riley",
+      "team": "WSH",
+      "tid": "27",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+      "return_date": "2027-01-01"
     }
   },
   "mine_cache": {
