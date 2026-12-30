@@ -19,6 +19,7 @@
     "4066436:Out",
     "4066648:Out",
     "4278078:Out",
+    "4278104:Day-To-Day",
     "4348700:Out",
     "4395650:Out",
     "4395651:Out",
@@ -27,7 +28,7 @@
     "4396818:Out",
     "4396907:Out",
     "4396993:Out",
-    "4397136:Day-To-Day",
+    "4397136:Out",
     "4397183:Out",
     "4397189:Out",
     "4397882:Day-To-Day",
@@ -1191,6 +1192,17 @@
       "alerted": true,
       "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
       "return_date": "2026-12-30"
+    },
+    "4397136": {
+      "last": "2026-12-29",
+      "name": "Saddiq Bey",
+      "team": "NO",
+      "tid": "3",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
+      "return_date": "2026-12-31"
     }
   },
   "mine_cache": {
@@ -1402,6 +1414,7 @@
     "5037878": "2026-12-30",
     "5105841": "2026-12-30",
     "4706557": "2026-12-30",
-    "5105553": "2026-12-30"
+    "5105553": "2026-12-30",
+    "4278104": "2026-12-30"
   }
 }
