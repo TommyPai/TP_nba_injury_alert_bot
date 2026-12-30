@@ -2,6 +2,7 @@
   "seen": [
     "1966:Out",
     "2990962:Out",
+    "2991230:Out",
     "3059318:Out",
     "3102530:Out",
     "3102531:Out",
@@ -1273,7 +1274,18 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Durant registered 16 points (4-13 FG, 0-5 3Pt, 8-8 FT), three rebounds, five assists, one block and one steal across 33 minutes during Tuesday's 131-113 loss to the Lakers.",
+      "comment": "Durant (rest) is out for Wednesday's game against the Warriors.",
+      "return_date": "2027-01-01"
+    },
+    "2991230": {
+      "last": "2026-12-30",
+      "name": "Fred VanVleet",
+      "team": "HOU",
+      "tid": "10",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "VanVleet accumulated 22 points (8-20 FG, 6-15 3Pt), three rebounds, three assists and two steals over 34 minutes during Sunday's 108-106 loss to the Raptors.",
       "return_date": "2027-01-01"
     }
   },
@@ -1490,6 +1502,7 @@
     "4278104": "2026-12-30",
     "4397077": "2026-12-30",
     "4871144": "2026-12-30",
-    "3202": "2026-12-30"
+    "3202": "2026-12-30",
+    "2991230": "2026-12-30"
   }
 }
