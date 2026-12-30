@@ -62,7 +62,7 @@
     "4593016:Out",
     "4593803:Out",
     "4594268:Out",
-    "4594326:Day-To-Day",
+    "4594326:Out",
     "4594327:Out",
     "4596528:Day-To-Day",
     "4606840:Out",
@@ -1109,10 +1109,10 @@
       "team": "MEM",
       "tid": "29",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murray (back) is out for Sunday's game against the Lakers.",
-      "return_date": "2026-12-29"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
+      "return_date": "2027-01-03"
     },
     "3975": {
       "last": "2026-12-28",
