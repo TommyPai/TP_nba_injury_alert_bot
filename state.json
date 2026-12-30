@@ -17,6 +17,7 @@
     "4066259:Out",
     "4066436:Out",
     "4066648:Out",
+    "4066650:Day-To-Day",
     "4278067:Day-To-Day",
     "4278078:Out",
     "4278104:Day-To-Day",
@@ -499,7 +500,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-      "return_date": "2027-01-01",
+      "return_date": "2027-01-03",
       "pre_alerted": true
     },
     "4997537": {
@@ -1426,7 +1427,7 @@
     "5106060": "2026-12-29",
     "4897262": "2026-12-30",
     "3936099": "2026-12-30",
-    "4066650": "2026-12-29",
+    "4066650": "2026-12-30",
     "3917376": "2026-12-30",
     "4591725": "2026-12-30",
     "4395724": "2026-12-30",
