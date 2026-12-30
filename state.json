@@ -7,7 +7,7 @@
     "3102530:Out",
     "3102531:Out",
     "3133628:Out",
-    "3134903:Day-To-Day",
+    "3134903:Out",
     "3134907:Out",
     "3137259:Day-To-Day",
     "3155526:Out",
@@ -1272,6 +1272,17 @@
       "alerted": false,
       "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
       "return_date": "2027-01-01"
+    },
+    "3134903": {
+      "last": "2026-12-29",
+      "name": "Gary Payton II",
+      "team": "GS",
+      "tid": "9",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Payton (knee) is questionable for Wednesday's game against Houston.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
