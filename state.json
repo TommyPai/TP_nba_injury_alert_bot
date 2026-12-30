@@ -10,7 +10,7 @@
     "3907387:Out",
     "3908845:Out",
     "3917376:Day-To-Day",
-    "3936099:Day-To-Day",
+    "3936099:Out",
     "3975:Out",
     "4065654:Out",
     "4065733:Out",
@@ -1238,6 +1238,17 @@
       "alerted": false,
       "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
       "return_date": "2027-01-05"
+    },
+    "3936099": {
+      "last": "2026-12-29",
+      "name": "Derrick Jones Jr.",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
