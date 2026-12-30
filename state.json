@@ -48,7 +48,7 @@
     "4433076:Out",
     "4433134:Out",
     "4433188:Day-To-Day",
-    "4433192:Day-To-Day",
+    "4433192:Out",
     "4433247:Out",
     "4433255:Out",
     "4433621:Out",
@@ -1199,6 +1199,17 @@
       "alerted": false,
       "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
       "return_date": "2027-01-02"
+    },
+    "4433192": {
+      "last": "2026-12-27",
+      "name": "Tari Eason",
+      "team": "HOU",
+      "tid": "10",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+      "return_date": "2026-12-30"
     }
   },
   "mine_cache": {
