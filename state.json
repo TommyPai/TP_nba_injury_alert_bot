@@ -45,7 +45,7 @@
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
-    "4433188:Day-To-Day",
+    "4433188:Out",
     "4433192:Day-To-Day",
     "4433247:Out",
     "4433255:Out",
@@ -1212,6 +1212,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+      "return_date": "2027-01-01"
+    },
+    "4433188": {
+      "last": "2026-12-17",
+      "name": "Devin Carter",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
       "return_date": "2027-01-01"
     }
   },
