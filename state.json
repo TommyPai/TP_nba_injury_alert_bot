@@ -97,7 +97,7 @@
     "5107251:Out",
     "5113969:Day-To-Day",
     "5144126:Day-To-Day",
-    "5174563:Day-To-Day",
+    "5174563:Out",
     "5214637:Out",
     "5231919:Out",
     "5279130:Out",
@@ -220,7 +220,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
+      "comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
       "return_date": "2027-01-01",
       "pre_alerted": true
     },
@@ -1022,10 +1022,10 @@
       "team": "WSH",
       "tid": "27",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "George (groin) has been ruled out for Sunday's game at Cleveland.",
-      "return_date": "2026-12-30"
+      "status": "Out",
+      "alerted": false,
+      "comment": "George (groin) is questionable for Wednesday's game against Toronto.",
+      "return_date": "2027-01-01"
     },
     "3102530": {
       "last": "2026-12-24",
