@@ -1,5 +1,6 @@
 {
   "seen": [
+    "1966:Day-To-Day",
     "2990962:Out",
     "3059318:Day-To-Day",
     "3102530:Out",
@@ -12,7 +13,6 @@
     "3914044:Day-To-Day",
     "3917376:Out",
     "3936099:Day-To-Day",
-    "3945274:Day-To-Day",
     "3975:Out",
     "4065654:Out",
     "4065733:Out",
@@ -978,17 +978,6 @@
       "alerted": false,
       "comment": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
       "return_date": "2027-01-05"
-    },
-    "3945274": {
-      "last": "2026-12-24",
-      "name": "Luka Doncic",
-      "team": "LAL",
-      "tid": "13",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-      "return_date": "2026-12-29"
     },
     "4066648": {
       "last": "2026-12-24",
