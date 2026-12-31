@@ -35,7 +35,6 @@
     "4395723:Out",
     "4395724:Day-To-Day",
     "4396818:Out",
-    "4396907:Out",
     "4396993:Out",
     "4397077:Day-To-Day",
     "4397136:Day-To-Day",
@@ -977,17 +976,6 @@
       "alerted": false,
       "comment": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
       "return_date": "2027-01-02"
-    },
-    "4396907": {
-      "last": "2026-12-24",
-      "name": "Darius Garland",
-      "team": "LAC",
-      "tid": "12",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland.",
-      "return_date": ""
     },
     "4432247": {
       "last": "2026-12-24",
