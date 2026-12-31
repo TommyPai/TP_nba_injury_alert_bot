@@ -77,7 +77,6 @@
     "4871141:Out",
     "4871144:Day-To-Day",
     "4873201:Out",
-    "4897262:Day-To-Day",
     "4900671:Out",
     "4914336:Out",
     "4997537:Out",
@@ -1080,7 +1079,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
+      "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
       "return_date": "2027-01-02"
     },
     "4433247": {
@@ -1093,17 +1092,6 @@
       "alerted": false,
       "comment": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN.",
       "return_date": "2027-01-27"
-    },
-    "4897262": {
-      "last": "2026-12-28",
-      "name": "Will Richard",
-      "team": "GS",
-      "tid": "9",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-      "return_date": "2026-12-30"
     },
     "4591725": {
       "last": "2026-12-27",
