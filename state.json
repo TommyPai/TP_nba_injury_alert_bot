@@ -111,6 +111,7 @@
     "5107251:Out",
     "5124612:Day-To-Day",
     "5144126:Day-To-Day",
+    "5160992:Day-To-Day",
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
@@ -1001,7 +1002,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "George (groin) has been ruled out for Wednesday's game against Toronto.",
+      "comment": "George (right groin strain) is out for Friday's game against the Spurs.",
       "return_date": "2027-01-03"
     },
     "3102530": {
@@ -1588,6 +1589,7 @@
     "4433136": "2026-12-31",
     "3146557": "2026-12-31",
     "4277813": "2026-12-31",
-    "3934719": "2026-12-31"
+    "3934719": "2026-12-31",
+    "5160992": "2026-12-31"
   }
 }
