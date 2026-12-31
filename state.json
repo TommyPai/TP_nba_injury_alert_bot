@@ -55,7 +55,7 @@
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
-    "4433136:Day-To-Day",
+    "4433136:Out",
     "4433188:Day-To-Day",
     "4433192:Day-To-Day",
     "4433247:Out",
@@ -934,7 +934,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat.",
+      "comment": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
       "return_date": "2027-01-02",
       "pre_alerted": true
     },
@@ -1334,6 +1334,17 @@
       "alerted": false,
       "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
       "return_date": "2027-01-15"
+    },
+    "4433136": {
+      "last": "2026-12-30",
+      "name": "Walker Kessler",
+      "team": "LAL",
+      "tid": "13",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
