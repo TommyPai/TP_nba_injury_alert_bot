@@ -576,7 +576,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+      "comment": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
       "return_date": "2027-03-22"
     },
     "4065733": {
@@ -791,7 +791,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
+      "comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",
       "return_date": "2027-01-02",
       "pre_alerted": true
     },
@@ -1325,7 +1325,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
+      "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
       "return_date": "2027-01-01"
     }
   },
