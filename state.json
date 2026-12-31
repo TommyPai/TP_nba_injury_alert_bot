@@ -25,7 +25,7 @@
     "4065654:Out",
     "4065732:Out",
     "4065733:Out",
-    "4066218:Out",
+    "4066218:Day-To-Day",
     "4066259:Out",
     "4066436:Out",
     "4066648:Out",
@@ -1287,8 +1287,8 @@
       "team": "CHA",
       "tid": "30",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
       "return_date": "2027-01-02"
     },
@@ -1371,7 +1371,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798734343.7893248,
+    "t": 1798756242.8889515,
     "ids": [
       "3138160",
       "3147657",
