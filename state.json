@@ -1,6 +1,6 @@
 {
   "seen": [
-    "2528210:Day-To-Day",
+    "2528210:Out",
     "2581018:Day-To-Day",
     "2990962:Out",
     "3102530:Out",
@@ -1167,7 +1167,7 @@
       "pos": "PF",
       "status": "Out",
       "alerted": false,
-      "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
+      "comment": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",
       "return_date": "2027-01-05"
     },
     "3936099": {
@@ -1333,6 +1333,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
+      "return_date": "2027-01-02"
+    },
+    "2528210": {
+      "last": "2026-12-30",
+      "name": "Tim Hardaway Jr.",
+      "team": "MIA",
+      "tid": "14",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City.",
       "return_date": "2027-01-02"
     }
   },
