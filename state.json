@@ -2,7 +2,6 @@
   "seen": [
     "1966:Day-To-Day",
     "2528210:Day-To-Day",
-    "2530530:Day-To-Day",
     "2990962:Out",
     "2991230:Day-To-Day",
     "3059318:Day-To-Day",
@@ -12,6 +11,7 @@
     "3134903:Day-To-Day",
     "3134907:Out",
     "3137259:Out",
+    "3146557:Out",
     "3155526:Out",
     "3202:Day-To-Day",
     "3907387:Out",
@@ -25,9 +25,11 @@
     "4066259:Out",
     "4066436:Out",
     "4066648:Out",
+    "4277813:Day-To-Day",
     "4278078:Out",
     "4278104:Day-To-Day",
     "4348700:Out",
+    "4395628:Out",
     "4395650:Out",
     "4395651:Out",
     "4395723:Out",
@@ -110,7 +112,6 @@
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
-    "5254165:Day-To-Day",
     "5279130:Out",
     "5279133:Out",
     "5289900:Out",
@@ -1330,6 +1331,28 @@
       "alerted": false,
       "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
       "return_date": "2027-01-01"
+    },
+    "3146557": {
+      "last": "2026-12-30",
+      "name": "Jock Landale",
+      "team": "ATL",
+      "tid": "1",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
+      "return_date": "2027-01-02"
+    },
+    "4395628": {
+      "last": "2026-12-31",
+      "name": "Zion Williamson",
+      "team": "NO",
+      "tid": "3",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
@@ -1548,6 +1571,8 @@
     "4590360": "2026-12-31",
     "4702972": "2026-12-31",
     "2528210": "2026-12-31",
-    "4433136": "2026-12-31"
+    "4433136": "2026-12-31",
+    "3146557": "2026-12-31",
+    "4277813": "2026-12-31"
   }
 }
