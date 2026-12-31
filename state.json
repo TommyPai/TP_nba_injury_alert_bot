@@ -3,7 +3,6 @@
     "1966:Day-To-Day",
     "2528210:Day-To-Day",
     "2990962:Out",
-    "2991230:Day-To-Day",
     "3059318:Day-To-Day",
     "3102530:Out",
     "3102531:Out",
@@ -12,9 +11,9 @@
     "3134907:Out",
     "3134908:Day-To-Day",
     "3137259:Out",
+    "3138160:Day-To-Day",
     "3146557:Day-To-Day",
     "3155526:Out",
-    "3202:Day-To-Day",
     "3907387:Out",
     "3908845:Out",
     "3914044:Out",
@@ -30,6 +29,7 @@
     "4066436:Out",
     "4066648:Out",
     "4277813:Day-To-Day",
+    "4278049:Day-To-Day",
     "4278078:Out",
     "4278104:Day-To-Day",
     "4348700:Out",
@@ -1204,28 +1204,6 @@
       "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
       "return_date": "2027-01-01"
     },
-    "3202": {
-      "last": "2026-12-30",
-      "name": "Kevin Durant",
-      "team": "HOU",
-      "tid": "10",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Durant (rest) is out for Wednesday's game against the Warriors.",
-      "return_date": "2027-01-01"
-    },
-    "2991230": {
-      "last": "2026-12-30",
-      "name": "Fred VanVleet",
-      "team": "HOU",
-      "tid": "10",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
-      "return_date": "2027-01-01"
-    },
     "4278104": {
       "last": "2026-12-29",
       "name": "Michael Porter Jr.",
@@ -1590,6 +1568,8 @@
     "3146557": "2026-12-31",
     "4277813": "2026-12-31",
     "3934719": "2026-12-31",
-    "5160992": "2026-12-31"
+    "5160992": "2026-12-31",
+    "3138160": "2026-12-31",
+    "4278049": "2026-12-31"
   }
 }
