@@ -91,7 +91,7 @@
     "5041955:Out",
     "5061575:Out",
     "5061603:Out",
-    "5075626:Day-To-Day",
+    "5075626:Out",
     "5101845:Out",
     "5105337:Day-To-Day",
     "5105462:Out",
@@ -792,7 +792,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
-      "return_date": "2027-01-01",
+      "return_date": "2027-01-02",
       "pre_alerted": true
     },
     "4396993": {
@@ -1316,6 +1316,17 @@
       "alerted": false,
       "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
       "return_date": "2027-01-02"
+    },
+    "5075626": {
+      "last": "2026-12-30",
+      "name": "Baba Miller",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
+      "return_date": "2027-01-01"
     }
   },
   "mine_cache": {
