@@ -49,7 +49,7 @@
     "4433076:Out",
     "4433134:Out",
     "4433188:Out",
-    "4433192:Day-To-Day",
+    "4433192:Out",
     "4433247:Out",
     "4433255:Out",
     "4566434:Out",
@@ -1143,10 +1143,10 @@
       "team": "HOU",
       "tid": "10",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
-      "return_date": "2026-12-30"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors.",
+      "return_date": "2027-01-01"
     },
     "4397136": {
       "last": "2026-12-29",
