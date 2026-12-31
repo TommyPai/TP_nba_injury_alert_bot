@@ -19,7 +19,7 @@
     "3936099:Out",
     "3975:Day-To-Day",
     "4065654:Out",
-    "4065732:Day-To-Day",
+    "4065732:Out",
     "4065733:Out",
     "4066218:Out",
     "4066259:Out",
@@ -67,7 +67,6 @@
     "4593803:Out",
     "4594268:Out",
     "4594326:Day-To-Day",
-    "4594327:Out",
     "4596528:Day-To-Day",
     "4606840:Out",
     "4683688:Out",
@@ -578,7 +577,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
-      "return_date": "2027-03-02"
+      "return_date": "2027-03-22"
     },
     "4065733": {
       "last": "2026-12-06",
@@ -817,18 +816,6 @@
       "alerted": false,
       "comment": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
       "return_date": "2027-01-05",
-      "pre_alerted": true
-    },
-    "4594327": {
-      "last": "2026-12-17",
-      "name": "Keegan Murray",
-      "team": "SAC",
-      "tid": "23",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
-      "return_date": "2026-12-31",
       "pre_alerted": true
     },
     "4397183": {
@@ -1317,6 +1304,17 @@
       "status": "Out",
       "alerted": false,
       "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
+      "return_date": "2027-01-02"
+    },
+    "4065732": {
+      "last": "2026-12-30",
+      "name": "De'Andre Hunter",
+      "team": "SAC",
+      "tid": "23",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
       "return_date": "2027-01-02"
     }
   },
