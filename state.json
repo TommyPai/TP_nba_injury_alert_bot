@@ -1,8 +1,8 @@
 {
   "seen": [
     "2528210:Day-To-Day",
+    "2581018:Day-To-Day",
     "2990962:Out",
-    "3059318:Day-To-Day",
     "3102530:Out",
     "3102531:Out",
     "3133628:Out",
@@ -525,7 +525,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",
+      "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
       "return_date": "2027-01-05",
       "pre_alerted": true
     },
@@ -1181,17 +1181,6 @@
       "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
       "return_date": "2027-01-02"
     },
-    "3059318": {
-      "last": "2026-12-30",
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
-      "return_date": "2027-01-01"
-    },
     "4278104": {
       "last": "2026-12-29",
       "name": "Michael Porter Jr.",
@@ -1343,7 +1332,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
+      "comment": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports.",
       "return_date": "2027-01-02"
     }
   },
@@ -1569,6 +1558,7 @@
     "3934719": "2026-12-31",
     "5160992": "2026-12-31",
     "3138160": "2026-12-31",
-    "4278049": "2026-12-31"
+    "4278049": "2026-12-31",
+    "2581018": "2026-12-31"
   }
 }
