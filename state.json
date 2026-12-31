@@ -23,7 +23,7 @@
     "4066436:Out",
     "4066648:Out",
     "4278078:Out",
-    "4278104:Out",
+    "4278104:Day-To-Day",
     "4348700:Out",
     "4395650:Out",
     "4395651:Out",
@@ -33,7 +33,7 @@
     "4396907:Out",
     "4396993:Out",
     "4397077:Out",
-    "4397136:Out",
+    "4397136:Day-To-Day",
     "4397183:Out",
     "4397189:Out",
     "4431684:Out",
@@ -1153,8 +1153,8 @@
       "team": "NO",
       "tid": "3",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
       "return_date": "2026-12-31"
     },
@@ -1253,8 +1253,8 @@
       "team": "NO",
       "tid": "3",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
       "return_date": "2026-12-31"
     },
@@ -1304,7 +1304,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798667728.212874,
+    "t": 1798689930.6072776,
     "ids": [
       "3147657",
       "3934719",
