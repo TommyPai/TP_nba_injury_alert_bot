@@ -106,7 +106,6 @@
     "5106040:Out",
     "5106268:Out",
     "5107251:Out",
-    "5113969:Day-To-Day",
     "5124612:Day-To-Day",
     "5144126:Day-To-Day",
     "5174563:Out",
@@ -1044,17 +1043,6 @@
       "alerted": false,
       "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
       "return_date": "2027-01-05"
-    },
-    "5113969": {
-      "last": "2026-12-25",
-      "name": "Cameron Carr",
-      "team": "LAL",
-      "tid": "13",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Carr (hip) is out for Tuesday's game against the Rockets.",
-      "return_date": "2026-12-31"
     },
     "4594326": {
       "last": "2026-12-27",
