@@ -19,6 +19,7 @@
     "4065654:Out",
     "4065732:Day-To-Day",
     "4065733:Out",
+    "4066218:Out",
     "4066259:Out",
     "4066436:Out",
     "4066648:Out",
@@ -1301,6 +1302,17 @@
       "alerted": true,
       "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
       "return_date": "2027-01-01"
+    },
+    "4066218": {
+      "last": "2026-12-30",
+      "name": "Grant Williams",
+      "team": "CHA",
+      "tid": "30",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
@@ -1512,6 +1524,7 @@
     "2991230": "2026-12-31",
     "4065732": "2026-12-31",
     "5124612": "2026-12-31",
-    "4709138": "2026-12-31"
+    "4709138": "2026-12-31",
+    "4066218": "2026-12-31"
   }
 }
