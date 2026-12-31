@@ -9,7 +9,7 @@
     "3133628:Out",
     "3134903:Out",
     "3134907:Out",
-    "3137259:Day-To-Day",
+    "3137259:Out",
     "3155526:Out",
     "3202:Out",
     "3907387:Out",
@@ -17,6 +17,7 @@
     "3936099:Out",
     "3975:Out",
     "4065654:Out",
+    "4065732:Day-To-Day",
     "4065733:Out",
     "4066259:Out",
     "4066436:Out",
@@ -31,7 +32,7 @@
     "4396818:Out",
     "4396907:Out",
     "4396993:Out",
-    "4397077:Day-To-Day",
+    "4397077:Out",
     "4397136:Out",
     "4397183:Out",
     "4397189:Out",
@@ -115,7 +116,9 @@
     "6589:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
-  "fix_offers": {},
+  "fix_offers": {
+    "4397077": "2026-12-31T01:10:39.863411+00:00"
+  },
   "ellis_drop_done": true,
   "stream_chain": {
     "2026-11-09": "Jaylen Wells",
@@ -820,7 +823,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
+      "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
       "return_date": "2026-12-31",
       "pre_alerted": true
     },
@@ -1289,6 +1292,28 @@
       "alerted": false,
       "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
       "return_date": "2027-01-02"
+    },
+    "3137259": {
+      "last": "2026-12-30",
+      "name": "Gabe Vincent",
+      "team": "SAC",
+      "tid": "23",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
+      "return_date": "2027-01-15"
+    },
+    "4397077": {
+      "last": "2026-12-27",
+      "name": "Jaxson Hayes",
+      "team": "UTAH",
+      "tid": "26",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
+      "return_date": "2027-01-01"
     }
   },
   "mine_cache": {
@@ -1497,6 +1522,7 @@
     "4397077": "2026-12-31",
     "4871144": "2026-12-31",
     "3202": "2026-12-31",
-    "2991230": "2026-12-31"
+    "2991230": "2026-12-31",
+    "4065732": "2026-12-31"
   }
 }
