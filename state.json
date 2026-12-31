@@ -1,6 +1,5 @@
 {
   "seen": [
-    "1966:Day-To-Day",
     "2528210:Day-To-Day",
     "2990962:Out",
     "3059318:Day-To-Day",
@@ -239,7 +238,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
-      "return_date": "2027-01-02",
+      "return_date": "2027-01-04",
       "pre_alerted": true
     },
     "4432166": {
@@ -1191,17 +1190,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
-      "return_date": "2027-01-01"
-    },
-    "1966": {
-      "last": "2026-12-30",
-      "name": "LeBron James",
-      "team": "PHI",
-      "tid": "20",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
       "return_date": "2027-01-01"
     },
     "4278104": {
