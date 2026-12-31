@@ -2,6 +2,7 @@
   "seen": [
     "1966:Day-To-Day",
     "2528210:Day-To-Day",
+    "2530530:Day-To-Day",
     "2990962:Out",
     "2991230:Day-To-Day",
     "3059318:Day-To-Day",
@@ -27,7 +28,6 @@
     "4278078:Out",
     "4278104:Day-To-Day",
     "4348700:Out",
-    "4395628:Out",
     "4395650:Out",
     "4395651:Out",
     "4395723:Out",
@@ -51,6 +51,7 @@
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
+    "4433136:Day-To-Day",
     "4433188:Day-To-Day",
     "4433192:Day-To-Day",
     "4433247:Out",
@@ -109,6 +110,7 @@
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
+    "5254165:Day-To-Day",
     "5279130:Out",
     "5279133:Out",
     "5289900:Out",
@@ -1328,17 +1330,6 @@
       "alerted": false,
       "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
       "return_date": "2027-01-01"
-    },
-    "4395628": {
-      "last": "2026-12-31",
-      "name": "Zion Williamson",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
-      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
@@ -1556,6 +1547,7 @@
     "4433618": "2026-12-31",
     "4590360": "2026-12-31",
     "4702972": "2026-12-31",
-    "2528210": "2026-12-31"
+    "2528210": "2026-12-31",
+    "4433136": "2026-12-31"
   }
 }
