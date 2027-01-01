@@ -23,7 +23,7 @@
     "3975:Day-To-Day",
     "4065648:Day-To-Day",
     "4065654:Out",
-    "4065732:Out",
+    "4065732:Day-To-Day",
     "4065733:Out",
     "4066218:Day-To-Day",
     "4066259:Out",
@@ -1246,8 +1246,8 @@
       "team": "SAC",
       "tid": "23",
       "pos": "F",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
       "return_date": "2027-01-02"
     },
@@ -1385,7 +1385,7 @@
     }
   },
   "mine_cache": {
-    "t": 1798756242.8889515,
+    "t": 1798781439.2852325,
     "ids": [
       "3138160",
       "3147657",
