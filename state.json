@@ -84,7 +84,6 @@
     "4683688:Out",
     "4683692:Out",
     "4683747:Out",
-    "4698719:Out",
     "4701230:Out",
     "4701232:Out",
     "4702972:Day-To-Day",
@@ -841,18 +840,6 @@
       "alerted": false,
       "comment": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network.",
       "return_date": "2027-01-07",
-      "pre_alerted": true
-    },
-    "4698719": {
-      "last": "2026-12-18",
-      "name": "Trevon Brazile",
-      "team": "DEN",
-      "tid": "7",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
-      "return_date": "",
       "pre_alerted": true
     },
     "3155526": {
