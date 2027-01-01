@@ -92,6 +92,7 @@
     "4838721:Day-To-Day",
     "4845367:Out",
     "4871141:Out",
+    "4871145:Day-To-Day",
     "4873138:Out",
     "4873201:Out",
     "4900671:Out",
@@ -669,8 +670,8 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
-      "return_date": "2027-01-05",
+      "comment": "Lopez underwent successful surgery to repair a high-grade musculotendinous right hamstring injury and will miss the rest of the regular season, Michael Scotto of HoopsHype.com reports.",
+      "return_date": "2027-07-01",
       "pre_alerted": true
     },
     "4432848": {
@@ -1651,6 +1652,7 @@
     "3155942": "2027-01-01",
     "5106261": "2027-01-01",
     "4592479": "2027-01-01",
-    "2990992": "2027-01-01"
+    "2990992": "2027-01-01",
+    "4871145": "2027-01-01"
   }
 }
