@@ -42,7 +42,6 @@
     "4396818:Out",
     "4396993:Out",
     "4397077:Out",
-    "4397136:Day-To-Day",
     "4397183:Out",
     "4397189:Out",
     "4431684:Out",
@@ -1130,17 +1129,6 @@
       "alerted": true,
       "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
       "return_date": "2027-01-01"
-    },
-    "4397136": {
-      "last": "2026-12-29",
-      "name": "Saddiq Bey",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
-      "return_date": "2026-12-31"
     },
     "5144126": {
       "last": "2026-12-27",
