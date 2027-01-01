@@ -42,6 +42,7 @@
     "4395723:Out",
     "4395724:Day-To-Day",
     "4396818:Out",
+    "4396907:Out",
     "4396993:Out",
     "4397077:Out",
     "4397183:Out",
@@ -102,7 +103,7 @@
     "5041955:Out",
     "5061575:Out",
     "5061603:Out",
-    "5075626:Day-To-Day",
+    "5075626:Out",
     "5101845:Out",
     "5105337:Day-To-Day",
     "5105462:Out",
@@ -1247,10 +1248,10 @@
       "team": "LAC",
       "tid": "12",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-      "return_date": "2027-01-01"
+      "return_date": "2027-01-03"
     },
     "3146557": {
       "last": "2026-12-30",
@@ -1394,19 +1395,30 @@
       "alerted": false,
       "comment": "Castle is out for Friday's game against the Wizards due to rest.",
       "return_date": "2027-01-03"
+    },
+    "4396907": {
+      "last": "2026-12-31",
+      "name": "Darius Garland",
+      "team": "LAC",
+      "tid": "12",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland.",
+      "return_date": "2027-01-03"
     }
   },
   "mine_cache": {
-    "t": 1798781439.2852325,
+    "t": 1798827030.228292,
     "ids": [
-      "3138160",
+      "3064560",
       "3147657",
       "3934719",
       "4066328",
       "4277847",
+      "4277848",
       "4278053",
       "4395628",
-      "4397077",
       "4431767",
       "4432166",
       "4433249",
@@ -1527,7 +1539,7 @@
     "4348700": "2027-01-01",
     "4432639": "2026-12-27",
     "4278067": "2026-12-30",
-    "4396907": "2026-12-31",
+    "4396907": "2027-01-01",
     "5144126": "2027-01-01",
     "4278594": "2026-12-26",
     "3213": "2026-12-30",
