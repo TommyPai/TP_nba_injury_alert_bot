@@ -14,6 +14,7 @@
     "3146557:Day-To-Day",
     "3155526:Out",
     "3907387:Out",
+    "3907497:Day-To-Day",
     "3908845:Out",
     "3914044:Out",
     "3934719:Out",
@@ -1194,7 +1195,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Porter (illness) is questionable for Thursday's game against the Lakers.",
+      "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
       "return_date": "2027-01-02"
     },
     "4395724": {
@@ -1359,7 +1360,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
+      "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
       "return_date": "2027-01-02"
     },
     "4873138": {
@@ -1591,6 +1592,7 @@
     "2581018": "2027-01-01",
     "4351852": "2027-01-01",
     "4065648": "2027-01-01",
-    "4873138": "2027-01-01"
+    "4873138": "2027-01-01",
+    "3907497": "2027-01-01"
   }
 }
