@@ -13,7 +13,7 @@
     "3134908:Day-To-Day",
     "3137259:Out",
     "3138160:Day-To-Day",
-    "3146557:Day-To-Day",
+    "3146557:Out",
     "3155526:Out",
     "3907387:Out",
     "3907497:Day-To-Day",
@@ -1260,10 +1260,10 @@
       "team": "ATL",
       "tid": "1",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
-      "return_date": "2027-01-02"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Landale (knee) is listed as out ahead of Saturday's game against Dallas.",
+      "return_date": "2027-01-04"
     },
     "4395628": {
       "last": "2026-12-31",
