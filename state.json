@@ -69,7 +69,7 @@
     "4566434:Out",
     "4578893:Out",
     "4590360:Day-To-Day",
-    "4591725:Day-To-Day",
+    "4591725:Out",
     "4592427:Out",
     "4592479:Out",
     "4592492:Out",
@@ -79,6 +79,7 @@
     "4594268:Out",
     "4594326:Day-To-Day",
     "4596528:Day-To-Day",
+    "4601025:Day-To-Day",
     "4606840:Out",
     "4683688:Out",
     "4683692:Out",
@@ -1083,10 +1084,10 @@
       "team": "MIL",
       "tid": "15",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
-      "return_date": "2027-01-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.",
+      "return_date": "2027-01-03"
     },
     "4432171": {
       "last": "",
@@ -1655,6 +1656,7 @@
     "4592479": "2027-01-01",
     "2990992": "2027-01-01",
     "4871145": "2027-01-01",
-    "4066328": "2027-01-01"
+    "4066328": "2027-01-01",
+    "4601025": "2027-01-01"
   }
 }
