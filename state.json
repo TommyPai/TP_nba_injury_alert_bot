@@ -68,6 +68,7 @@
     "4590360:Day-To-Day",
     "4591725:Day-To-Day",
     "4592427:Out",
+    "4592479:Out",
     "4592492:Out",
     "4592829:Out",
     "4593016:Out",
@@ -87,6 +88,7 @@
     "4709138:Out",
     "4712863:Out",
     "4838721:Day-To-Day",
+    "4845367:Out",
     "4871141:Out",
     "4873138:Out",
     "4873201:Out",
@@ -606,7 +608,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Johnson (hamstring) won't play Thursday against the Hornets.",
+      "comment": "Johnson (hamstring) is out for Friday's game against the Wizards.",
       "return_date": "2027-01-06",
       "pre_alerted": true
     },
@@ -1369,6 +1371,28 @@
       "alerted": true,
       "comment": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
       "return_date": "2027-01-02"
+    },
+    "4592479": {
+      "last": "2026-12-31",
+      "name": "Julian Champagnie",
+      "team": "SA",
+      "tid": "24",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Champagnie ended Thursday's 115-93 win over the Hornets with 11 points (4-8 FG, 3-7 3Pt), two rebounds and two assists over 36 minutes.",
+      "return_date": "2027-01-03"
+    },
+    "4845367": {
+      "last": "2026-12-31",
+      "name": "Stephon Castle",
+      "team": "SA",
+      "tid": "24",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Castle is out for Friday's game against the Wizards due to rest.",
+      "return_date": "2027-01-03"
     }
   },
   "mine_cache": {
@@ -1540,7 +1564,7 @@
     "4280151": "2026-12-29",
     "3149673": "2026-12-29",
     "4396909": "2026-12-28",
-    "4845367": "2026-12-27",
+    "4845367": "2027-01-01",
     "4431785": "2026-12-28",
     "4594326": "2027-01-01",
     "5075626": "2027-01-01",
@@ -1591,6 +1615,7 @@
     "4873138": "2027-01-01",
     "3907497": "2027-01-01",
     "3155942": "2027-01-01",
-    "5106261": "2027-01-01"
+    "5106261": "2027-01-01",
+    "4592479": "2027-01-01"
   }
 }
