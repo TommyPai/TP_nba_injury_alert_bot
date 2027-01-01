@@ -19,6 +19,7 @@
     "3934719:Out",
     "3936099:Out",
     "3975:Day-To-Day",
+    "4065648:Day-To-Day",
     "4065654:Out",
     "4065732:Out",
     "4065733:Out",
@@ -26,11 +27,12 @@
     "4066259:Out",
     "4066436:Out",
     "4066648:Out",
-    "4277813:Day-To-Day",
+    "4277813:Out",
     "4278049:Day-To-Day",
     "4278078:Out",
-    "4278104:Day-To-Day",
+    "4278104:Out",
     "4348700:Out",
+    "4351852:Day-To-Day",
     "4395628:Out",
     "4395650:Out",
     "4395651:Out",
@@ -85,6 +87,7 @@
     "4712863:Out",
     "4838721:Day-To-Day",
     "4871141:Out",
+    "4873138:Out",
     "4873201:Out",
     "4900671:Out",
     "4914336:Out",
@@ -559,7 +562,7 @@
       "pos": "G",
       "status": "Out",
       "alerted": false,
-      "comment": "Green (ankle) was cleared to return to practice Saturday.",
+      "comment": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
       "return_date": "2027-01-04",
       "pre_alerted": true
     },
@@ -1014,7 +1017,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
+      "comment": "Nurkic (foot) has been ruled out for Friday's game against the Celtics.",
       "return_date": "2027-01-02"
     },
     "3134907": {
@@ -1189,10 +1192,10 @@
       "team": "NO",
       "tid": "3",
       "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
-      "return_date": "2026-12-31"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Porter (illness) is questionable for Thursday's game against the Lakers.",
+      "return_date": "2027-01-02"
     },
     "4395724": {
       "last": "2026-12-29",
@@ -1235,7 +1238,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
+      "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
       "return_date": "2027-01-02"
     },
     "4066218": {
@@ -1346,6 +1349,28 @@
       "status": "Out",
       "alerted": false,
       "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
+      "return_date": "2027-01-02"
+    },
+    "4277813": {
+      "last": "2026-12-31",
+      "name": "Herbert Jones",
+      "team": "NO",
+      "tid": "3",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
+      "return_date": "2027-01-02"
+    },
+    "4873138": {
+      "last": "2026-12-31",
+      "name": "Ace Bailey",
+      "team": "UTAH",
+      "tid": "26",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Bailey (hip) won't play in Friday's game against the Celtics.",
       "return_date": "2027-01-02"
     }
   },
@@ -1563,6 +1588,9 @@
     "5160992": "2027-01-01",
     "3138160": "2027-01-01",
     "4278049": "2027-01-01",
-    "2581018": "2027-01-01"
+    "2581018": "2027-01-01",
+    "4351852": "2027-01-01",
+    "4065648": "2027-01-01",
+    "4873138": "2027-01-01"
   }
 }
