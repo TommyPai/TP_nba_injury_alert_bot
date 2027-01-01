@@ -2,7 +2,7 @@
   "seen": [
     "2528210:Day-To-Day",
     "2528426:Day-To-Day",
-    "2581018:Day-To-Day",
+    "2581018:Out",
     "2990962:Out",
     "2990992:Day-To-Day",
     "3102530:Out",
@@ -119,7 +119,7 @@
     "5106261:Day-To-Day",
     "5106268:Out",
     "5107251:Out",
-    "5124612:Day-To-Day",
+    "5124612:Out",
     "5144126:Out",
     "5174563:Out",
     "5214637:Out",
@@ -852,7 +852,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
-      "return_date": "2027-01-05",
+      "return_date": "",
       "pre_alerted": true
     },
     "3155526": {
@@ -1430,6 +1430,28 @@
       "alerted": false,
       "comment": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
       "return_date": "2027-01-03"
+    },
+    "5124612": {
+      "last": "2026-12-31",
+      "name": "VJ Edgecombe",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+      "return_date": "2027-01-04"
+    },
+    "2581018": {
+      "last": "2026-12-31",
+      "name": "Kentavious Caldwell-Pope",
+      "team": "PHI",
+      "tid": "20",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
+      "return_date": "2027-01-04"
     }
   },
   "mine_cache": {
