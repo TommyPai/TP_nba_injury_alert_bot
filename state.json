@@ -60,7 +60,7 @@
     "4432907:Out",
     "4433076:Out",
     "4433134:Out",
-    "4433136:Out",
+    "4433136:Day-To-Day",
     "4433188:Out",
     "4433192:Day-To-Day",
     "4433247:Out",
@@ -1164,7 +1164,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+      "comment": "Jones (adductor) is listed as out for Saturday's game versus the Knicks.",
       "return_date": "2027-01-03"
     },
     "4278104": {
@@ -1305,8 +1305,8 @@
       "team": "LAL",
       "tid": "13",
       "pos": "C",
-      "status": "Out",
-      "alerted": false,
+      "status": "Day-To-Day",
+      "alerted": true,
       "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
       "return_date": "2027-01-02"
     },
