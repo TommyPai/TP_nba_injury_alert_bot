@@ -117,7 +117,7 @@
     "5106268:Out",
     "5107251:Out",
     "5124612:Day-To-Day",
-    "5144126:Day-To-Day",
+    "5144126:Out",
     "5174563:Out",
     "5214637:Out",
     "5231919:Out",
@@ -1125,10 +1125,10 @@
       "team": "WSH",
       "tid": "27",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
-      "return_date": "2027-01-01"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Riley (head) is listed as out for Friday's game against the Spurs.",
+      "return_date": "2027-01-03"
     },
     "4433188": {
       "last": "2026-12-17",
