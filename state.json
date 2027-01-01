@@ -125,7 +125,6 @@
     "6442:Out",
     "6450:Out",
     "6580:Out",
-    "6583:Day-To-Day",
     "6589:Out"
   ],
   "tg_commands": "[[\"daily\", \"👀 每日|自由球員關注名單\"], [\"weekly\", \"📅 每週|本週串流與對戰預測\"], [\"review\", \"🔍 戰況|本週到目前為止\"], [\"lastweek\", \"🔍 戰況|上週檢討\"], [\"injuries\", \"🚑 傷病|我的球員現況\"], [\"help\", \"ℹ️ 說明|所有功能與推播時間\"]]",
@@ -1105,17 +1104,6 @@
       "alerted": false,
       "comment": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN.",
       "return_date": "2027-01-15"
-    },
-    "6583": {
-      "last": "2026-12-27",
-      "name": "Anthony Davis",
-      "team": "GS",
-      "tid": "9",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-      "return_date": "2027-01-02"
     },
     "4433192": {
       "last": "2026-12-27",
