@@ -22,7 +22,7 @@
     "3934719:Day-To-Day",
     "3936099:Day-To-Day",
     "3975:Day-To-Day",
-    "4065648:Day-To-Day",
+    "4065648:Out",
     "4065654:Out",
     "4065732:Day-To-Day",
     "4065733:Out",
@@ -35,7 +35,7 @@
     "4278078:Out",
     "4278104:Day-To-Day",
     "4348700:Out",
-    "4351852:Day-To-Day",
+    "4351852:Out",
     "4395628:Day-To-Day",
     "4395650:Out",
     "4395651:Out",
@@ -60,7 +60,7 @@
     "4433076:Out",
     "4433134:Out",
     "4433136:Out",
-    "4433188:Day-To-Day",
+    "4433188:Out",
     "4433192:Day-To-Day",
     "4433247:Out",
     "4433255:Out",
@@ -1137,10 +1137,10 @@
       "team": "BOS",
       "tid": "2",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
-      "return_date": "2027-01-01",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+      "return_date": "2027-01-02",
       "pre_alerted": true
     },
     "6589": {
@@ -1406,6 +1406,28 @@
       "alerted": false,
       "comment": "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports.",
       "return_date": "2027-01-03"
+    },
+    "4351852": {
+      "last": "2026-12-31",
+      "name": "Mitchell Robinson",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+      "return_date": "2027-01-02"
+    },
+    "4065648": {
+      "last": "2026-12-31",
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "tid": "2",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
