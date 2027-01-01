@@ -1,6 +1,7 @@
 {
   "seen": [
     "2528210:Out",
+    "2528426:Out",
     "2581018:Day-To-Day",
     "2990962:Out",
     "3102530:Out",
@@ -1372,6 +1373,17 @@
       "alerted": false,
       "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
       "return_date": "2027-01-02"
+    },
+    "2528426": {
+      "last": "2026-12-31",
+      "name": "Jordan Clarkson",
+      "team": "NY",
+      "tid": "18",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Clarkson (foot) ended Friday's 93-91 loss to the Spurs with four points (2-4 FG) and two rebounds over 15 minutes.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
@@ -1443,7 +1455,7 @@
     "4997537": "2027-01-01",
     "4432907": "2027-01-01",
     "4606840": "2027-01-01",
-    "2528426": "2026-12-25",
+    "2528426": "2027-01-01",
     "4432811": "2027-01-01",
     "4431684": "2027-01-01",
     "4592829": "2027-01-01",
