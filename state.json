@@ -38,7 +38,7 @@
     "4395724:Day-To-Day",
     "4396818:Out",
     "4396993:Out",
-    "4397077:Day-To-Day",
+    "4397077:Out",
     "4397136:Day-To-Day",
     "4397183:Out",
     "4397189:Out",
@@ -1233,10 +1233,10 @@
       "team": "UTAH",
       "tid": "26",
       "pos": "C",
-      "status": "Day-To-Day",
-      "alerted": true,
+      "status": "Out",
+      "alerted": false,
       "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
-      "return_date": "2027-01-01"
+      "return_date": "2027-01-02"
     },
     "4066218": {
       "last": "2026-12-30",
