@@ -14,6 +14,7 @@
     "3137259:Out",
     "3138160:Day-To-Day",
     "3146557:Out",
+    "3149673:Out",
     "3155526:Out",
     "3899664:Day-To-Day",
     "3907387:Out",
@@ -1451,6 +1452,17 @@
       "alerted": false,
       "comment": "Swain (ankle) has been ruled out for Saturday's game against the Lakers.",
       "return_date": "2027-01-04"
+    },
+    "3149673": {
+      "last": "2026-12-31",
+      "name": "Pascal Siakam",
+      "team": "IND",
+      "tid": "11",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Siakam (personal) has been ruled out for Saturday's game against Minnesota.",
+      "return_date": "2027-01-04"
     }
   },
   "mine_cache": {
@@ -1618,7 +1630,7 @@
     "3134916": "2026-12-29",
     "4397882": "2026-12-30",
     "4280151": "2027-01-02",
-    "3149673": "2026-12-29",
+    "3149673": "2027-01-02",
     "4396909": "2026-12-28",
     "4845367": "2027-01-02",
     "4431785": "2026-12-28",
