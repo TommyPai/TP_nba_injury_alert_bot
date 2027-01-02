@@ -27,7 +27,7 @@
     "4065732:Day-To-Day",
     "4065733:Out",
     "4066259:Out",
-    "4066328:Day-To-Day",
+    "4066328:Out",
     "4066436:Out",
     "4066648:Out",
     "4251:Day-To-Day",
@@ -35,6 +35,7 @@
     "4278078:Out",
     "4278562:Day-To-Day",
     "4279888:Day-To-Day",
+    "4280151:Out",
     "4348700:Out",
     "4351852:Day-To-Day",
     "4395650:Out",
@@ -82,10 +83,9 @@
     "4606840:Out",
     "4683688:Out",
     "4683692:Out",
-    "4683747:Out",
     "4701230:Out",
     "4701232:Out",
-    "4701233:Day-To-Day",
+    "4701233:Out",
     "4702972:Day-To-Day",
     "4706557:Day-To-Day",
     "4709138:Out",
@@ -889,18 +889,6 @@
       "comment": "Shannon (wrist) is listed as questionable for Saturday's game versus the Pacers.",
       "return_date": "2027-01-02"
     },
-    "4683747": {
-      "last": "2026-12-17",
-      "name": "Jaylon Tyson",
-      "team": "CLE",
-      "tid": "5",
-      "pos": "G",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.",
-      "return_date": "2027-01-02",
-      "pre_alerted": true
-    },
     "4395650": {
       "last": "2026-12-22",
       "name": "Leaky Black",
@@ -1429,6 +1417,39 @@
       "status": "Out",
       "alerted": false,
       "comment": "Kalkbrenner (thigh) has been ruled out for Saturday's game against the Cavaliers.",
+      "return_date": "2027-01-03"
+    },
+    "4280151": {
+      "last": "2026-12-31",
+      "name": "Corey Kispert",
+      "team": "ATL",
+      "tid": "1",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kispert (personal) has been ruled out for Saturday's game against Dallas.",
+      "return_date": "2027-01-04"
+    },
+    "4066328": {
+      "last": "2026-12-31",
+      "name": "Jarrett Allen",
+      "team": "CLE",
+      "tid": "5",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.",
+      "return_date": "2027-01-02"
+    },
+    "4701233": {
+      "last": "2026-12-31",
+      "name": "Craig Porter Jr.",
+      "team": "CLE",
+      "tid": "5",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports.",
       "return_date": "2027-01-03"
     }
   },
