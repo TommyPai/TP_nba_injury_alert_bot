@@ -69,6 +69,7 @@
     "4433255:Out",
     "4433618:Day-To-Day",
     "4566434:Out",
+    "4576060:Out",
     "4578893:Out",
     "4590360:Day-To-Day",
     "4591725:Out",
@@ -1453,6 +1454,17 @@
       "alerted": false,
       "comment": "Dunn (suspension) won't play in Saturday's game versus the Knicks.",
       "return_date": "2027-01-03"
+    },
+    "4576060": {
+      "last": "2026-12-31",
+      "name": "Ryan Kalkbrenner",
+      "team": "CHA",
+      "tid": "30",
+      "pos": "C",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Kalkbrenner will come off the bench for Tuesday's game against the Magic.",
+      "return_date": "2027-01-03"
     }
   },
   "mine_cache": {
@@ -1685,6 +1697,7 @@
     "4398390": "2027-01-02",
     "5093267": "2027-01-02",
     "4251": "2027-01-02",
-    "4701233": "2027-01-02"
+    "4701233": "2027-01-02",
+    "4576060": "2027-01-02"
   }
 }
