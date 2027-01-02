@@ -92,6 +92,7 @@
     "4712863:Out",
     "4838721:Day-To-Day",
     "4845367:Day-To-Day",
+    "4848625:Out",
     "4871141:Out",
     "4871145:Day-To-Day",
     "4873138:Day-To-Day",
@@ -1439,7 +1440,7 @@
       "status": "Out",
       "alerted": false,
       "comment": "Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.",
-      "return_date": "2027-01-02"
+      "return_date": "2027-01-03"
     },
     "4701233": {
       "last": "2026-12-31",
@@ -1451,6 +1452,17 @@
       "alerted": false,
       "comment": "Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports.",
       "return_date": "2027-01-03"
+    },
+    "4848625": {
+      "last": "2026-12-24",
+      "name": "Dailyn Swain",
+      "team": "CHI",
+      "tid": "4",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Swain was recalled from the G League's Windy City Bulls on Saturday.",
+      "return_date": "2027-01-04"
     }
   },
   "mine_cache": {
@@ -1684,6 +1696,7 @@
     "5093267": "2027-01-02",
     "4251": "2027-01-02",
     "4701233": "2027-01-02",
-    "4576060": "2027-01-02"
+    "4576060": "2027-01-02",
+    "4848625": "2027-01-02"
   }
 }
