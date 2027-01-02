@@ -31,7 +31,6 @@
     "4066436:Out",
     "4066648:Out",
     "4251:Day-To-Day",
-    "4277813:Day-To-Day",
     "4278049:Day-To-Day",
     "4278078:Out",
     "4278562:Day-To-Day",
@@ -1254,17 +1253,6 @@
       "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
       "return_date": "2027-01-02"
     },
-    "4277813": {
-      "last": "2026-12-31",
-      "name": "Herbert Jones",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
-      "return_date": "2027-01-02"
-    },
     "4873138": {
       "last": "2026-12-31",
       "name": "Ace Bailey",
@@ -1438,7 +1426,7 @@
       "pos": "C",
       "status": "Out",
       "alerted": false,
-      "comment": "Kalkbrenner will come off the bench for Tuesday's game against the Magic.",
+      "comment": "Kalkbrenner (thigh) has been ruled out for Saturday's game against the Cavaliers.",
       "return_date": "2027-01-03"
     }
   },
