@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2528210:Day-To-Day",
     "2528426:Out",
     "2581018:Day-To-Day",
     "2990962:Out",
@@ -16,6 +15,7 @@
     "3138160:Day-To-Day",
     "3146557:Out",
     "3155526:Out",
+    "3899664:Day-To-Day",
     "3907387:Out",
     "3908845:Out",
     "3914044:Day-To-Day",
@@ -79,7 +79,6 @@
     "4594268:Out",
     "4594326:Day-To-Day",
     "4596528:Day-To-Day",
-    "4601025:Day-To-Day",
     "4606840:Out",
     "4683688:Out",
     "4683692:Out",
@@ -909,7 +908,7 @@
       "pos": "F",
       "status": "Out",
       "alerted": false,
-      "comment": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
+      "comment": "Lawal (ankle) has been ruled out for Saturday's game against Atlanta.",
       "return_date": "2027-01-04",
       "pre_alerted": true
     },
@@ -1231,17 +1230,6 @@
       "status": "Day-To-Day",
       "alerted": true,
       "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
-      "return_date": "2027-01-02"
-    },
-    "2528210": {
-      "last": "2026-12-30",
-      "name": "Tim Hardaway Jr.",
-      "team": "MIA",
-      "tid": "14",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
       "return_date": "2027-01-02"
     },
     "4873138": {
@@ -1697,6 +1685,7 @@
     "4251": "2027-01-02",
     "4701233": "2027-01-02",
     "4576060": "2027-01-02",
-    "4848625": "2027-01-02"
+    "4848625": "2027-01-02",
+    "3899664": "2027-01-02"
   }
 }
