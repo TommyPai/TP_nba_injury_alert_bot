@@ -31,12 +31,10 @@
     "4066436:Out",
     "4066648:Out",
     "4251:Day-To-Day",
-    "4277813:Day-To-Day",
     "4278049:Day-To-Day",
     "4278078:Out",
     "4278562:Day-To-Day",
     "4279888:Day-To-Day",
-    "4280151:Out",
     "4348700:Out",
     "4351852:Day-To-Day",
     "4395650:Out",
@@ -1432,17 +1430,6 @@
       "alerted": false,
       "comment": "Kalkbrenner (thigh) has been ruled out for Saturday's game against the Cavaliers.",
       "return_date": "2027-01-03"
-    },
-    "4280151": {
-      "last": "2026-12-31",
-      "name": "Corey Kispert",
-      "team": "ATL",
-      "tid": "1",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Kispert (personal) has been ruled out for Saturday's game against Dallas.",
-      "return_date": "2027-01-04"
     }
   },
   "mine_cache": {
