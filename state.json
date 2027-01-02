@@ -16,7 +16,6 @@
     "3146557:Out",
     "3155526:Out",
     "3907387:Out",
-    "3907497:Day-To-Day",
     "3908845:Out",
     "3914044:Day-To-Day",
     "3934719:Day-To-Day",
@@ -1318,17 +1317,6 @@
       "status": "Out",
       "alerted": false,
       "comment": "Bailey (hip) won't play in Friday's game against the Celtics.",
-      "return_date": "2027-01-02"
-    },
-    "3907497": {
-      "last": "2026-12-31",
-      "name": "Dejounte Murray",
-      "team": "PHX",
-      "tid": "21",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
       "return_date": "2027-01-02"
     },
     "2528426": {
