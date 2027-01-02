@@ -4,7 +4,7 @@
     "2528426:Out",
     "2581018:Out",
     "2990962:Out",
-    "2990992:Day-To-Day",
+    "2990992:Out",
     "3102530:Out",
     "3102531:Out",
     "3133628:Out",
@@ -1462,6 +1462,17 @@
       "alerted": false,
       "comment": "Flagg (arm) won't play in Friday's game against Houston.",
       "return_date": "2027-01-02"
+    },
+    "2990992": {
+      "last": "2026-12-31",
+      "name": "Marcus Smart",
+      "team": "HOU",
+      "tid": "10",
+      "pos": "G",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
+      "return_date": "2027-01-03"
     }
   },
   "mine_cache": {
