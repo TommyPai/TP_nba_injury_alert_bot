@@ -5,6 +5,7 @@
     "2581018:Out",
     "2990962:Out",
     "2990992:Out",
+    "2991139:Suspension",
     "3102530:Out",
     "3102531:Out",
     "3133628:Out",
@@ -33,6 +34,7 @@
     "4278049:Out",
     "4278078:Out",
     "4278104:Day-To-Day",
+    "4278562:Day-To-Day",
     "4279888:Day-To-Day",
     "4348700:Out",
     "4351852:Out",
@@ -1450,6 +1452,17 @@
       "alerted": false,
       "comment": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
       "return_date": "2027-01-03"
+    },
+    "2991139": {
+      "last": "2026-12-31",
+      "name": "Kris Dunn",
+      "team": "DEN",
+      "tid": "7",
+      "pos": "G",
+      "status": "Suspension",
+      "alerted": false,
+      "comment": "Dunn is in the starting lineup for Thursday's game versus the Timberwolves.",
+      "return_date": "2027-01-03"
     }
   },
   "mine_cache": {
@@ -1676,6 +1689,8 @@
     "4871145": "2027-01-02",
     "4066328": "2027-01-02",
     "4601025": "2027-01-02",
-    "4279888": "2027-01-02"
+    "4279888": "2027-01-02",
+    "2991139": "2027-01-02",
+    "4278562": "2027-01-02"
   }
 }
