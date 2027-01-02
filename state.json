@@ -1,7 +1,7 @@
 {
   "seen": [
     "2528210:Day-To-Day",
-    "2528426:Day-To-Day",
+    "2528426:Out",
     "2581018:Out",
     "2990962:Out",
     "2990992:Day-To-Day",
@@ -12,7 +12,7 @@
     "3134907:Out",
     "3134908:Out",
     "3137259:Out",
-    "3138160:Day-To-Day",
+    "3138160:Out",
     "3146557:Out",
     "3155526:Out",
     "3907387:Out",
@@ -32,7 +32,7 @@
     "4066436:Out",
     "4066648:Out",
     "4277813:Day-To-Day",
-    "4278049:Day-To-Day",
+    "4278049:Out",
     "4278078:Out",
     "4278104:Day-To-Day",
     "4348700:Out",
@@ -62,7 +62,6 @@
     "4433134:Out",
     "4433136:Day-To-Day",
     "4433188:Out",
-    "4433192:Day-To-Day",
     "4433247:Out",
     "4433255:Out",
     "4433618:Day-To-Day",
@@ -100,7 +99,7 @@
     "4914336:Out",
     "4997537:Out",
     "5037878:Day-To-Day",
-    "5041939:Day-To-Day",
+    "5041939:Out",
     "5041953:Out",
     "5041955:Out",
     "5061575:Out",
@@ -1100,17 +1099,6 @@
       "comment": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN.",
       "return_date": "2027-01-15"
     },
-    "4433192": {
-      "last": "2026-12-27",
-      "name": "Tari Eason",
-      "team": "HOU",
-      "tid": "10",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
-      "return_date": "2027-01-01"
-    },
     "5144126": {
       "last": "2026-12-27",
       "name": "Will Riley",
@@ -1349,10 +1337,10 @@
       "team": "NY",
       "tid": "18",
       "pos": "G",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
-      "return_date": "2027-01-02"
+      "status": "Out",
+      "alerted": false,
+      "comment": "Clarkson (foot) is out for Saturday's game versus the Nuggets.",
+      "return_date": "2027-01-04"
     },
     "4592479": {
       "last": "2026-12-31",
@@ -1441,6 +1429,39 @@
       "alerted": false,
       "comment": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
       "return_date": "2027-01-04"
+    },
+    "3138160": {
+      "last": "2026-12-30",
+      "name": "Caleb Martin",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
+      "return_date": "2027-01-02"
+    },
+    "4278049": {
+      "last": "2026-12-30",
+      "name": "Daniel Gafford",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
+      "return_date": "2027-01-02"
+    },
+    "5041939": {
+      "last": "2026-12-30",
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "tid": "6",
+      "pos": "F",
+      "status": "Out",
+      "alerted": false,
+      "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
+      "return_date": "2027-01-02"
     }
   },
   "mine_cache": {
