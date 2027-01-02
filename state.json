@@ -34,12 +34,10 @@
     "4277813:Day-To-Day",
     "4278049:Day-To-Day",
     "4278078:Out",
-    "4278104:Day-To-Day",
     "4278562:Day-To-Day",
     "4279888:Day-To-Day",
     "4348700:Out",
     "4351852:Day-To-Day",
-    "4395628:Day-To-Day",
     "4395650:Out",
     "4395651:Out",
     "4395723:Out",
@@ -47,7 +45,6 @@
     "4396907:Out",
     "4396993:Out",
     "4397077:Day-To-Day",
-    "4397136:Day-To-Day",
     "4397183:Out",
     "4397189:Out",
     "4398390:Day-To-Day",
@@ -1136,17 +1133,6 @@
       "comment": "Jones (adductor) is listed as out for Saturday's game versus the Knicks.",
       "return_date": "2027-01-03"
     },
-    "4278104": {
-      "last": "2026-12-29",
-      "name": "Michael Porter Jr.",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
-      "return_date": "2027-01-02"
-    },
     "3134903": {
       "last": "2026-12-29",
       "name": "Gary Payton II",
@@ -1212,17 +1198,6 @@
       "alerted": false,
       "comment": "Landale (knee) is listed as out ahead of Saturday's game against Dallas.",
       "return_date": "2027-01-04"
-    },
-    "4395628": {
-      "last": "2026-12-31",
-      "name": "Zion Williamson",
-      "team": "NO",
-      "tid": "3",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "alerted": true,
-      "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
-      "return_date": "2027-01-02"
     },
     "3914044": {
       "last": "2026-12-31",
