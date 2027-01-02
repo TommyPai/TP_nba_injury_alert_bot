@@ -100,7 +100,6 @@
     "4873201:Out",
     "4900671:Out",
     "4914336:Out",
-    "4997537:Out",
     "5037878:Day-To-Day",
     "5041939:Out",
     "5041953:Out",
@@ -522,18 +521,6 @@
       "alerted": false,
       "comment": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets.",
       "return_date": "2027-01-07",
-      "pre_alerted": true
-    },
-    "4997537": {
-      "last": "",
-      "name": "Tristan Vukcevic",
-      "team": "WSH",
-      "tid": "27",
-      "pos": "F",
-      "status": "Out",
-      "alerted": false,
-      "comment": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",
-      "return_date": "2027-01-05",
       "pre_alerted": true
     },
     "4432907": {
